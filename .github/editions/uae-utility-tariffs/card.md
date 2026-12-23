@@ -1,0 +1,34 @@
+<!--hf-->
+<p align="center"><a href="https://github.com/taza-ae/uae-utility-tariffs"><img src="img/cover.png" alt="UAE utility tariffs: electricity and water rates of the seven emirates side by side, each figure with its official page. By Taza." width="100%"></a></p>
+<!--/hf-->
+
+# UAE utility tariffs
+
+Residential **electricity and water tariffs of the seven emirates of the UAE, side by side**: slabs for UAE nationals
+and expatriates, fuel surcharges, VAT, sewerage fees and the fees charged on rent, each figure with the official
+page it was read from and the date it was checked, and a history of past tariffs.
+
+**The same flat, 1,500 kWh and 20 m³ in a month, costs an expatriate AED 730 in Dubai, AED 708 in Sharjah, AED 603
+in the four northern emirates and AED 592 in Abu Dhabi; a UAE national pays AED 147 for it in Abu Dhabi.** Utility
+bill with fuel surcharge, VAT and sewerage, without fees charged on rent; tariffs as published on 23 December 2026.
+
+**[Map of Dubai homes](https://taza.ae/)** ·
+[GitHub]({{GITHUB_URL}}) (bill function in Python and JavaScript, weekly check of the official pages) ·
+<!--hf-->[Kaggle edition](https://www.kaggle.com/datasets/{{KAGGLE_ID}}/uae-utility-tariffs)<!--/hf--><!--kaggle-->[Hugging Face edition](https://huggingface.co/datasets/{{HF_ID}}/uae-utility-tariffs)<!--/kaggle-->
+
+*Information from public sources, not advice. A utility's own page and your own bill prevail.*
+
+## This edition
+
+Synced from GitHub release [{{REF}}]({{RELEASE_URL}}). {{ROWS:tariffs.csv}} records in force, {{ROWS:history.csv}} versions in the history:
+
+{{TABLE:tariffs.csv:id=Record,customer=Customer,property=Home,value=Tariff,unit=Unit,checked=Read on}}
+
+Gallons are imperial gallons, 219.969 to the cubic metre. Abu Dhabi's bands are daily allowances. What is missing
+or uncertain (Dubai's rates for UAE nationals among them) is in `GAPS.md`.
+
+## How to credit
+
+> Source: Taza (https://taza.ae), uae-utility-tariffs
+
+Data and text CC BY 4.0. The official pages stay their publishers'; `SOURCES.md` lists each with its terms.

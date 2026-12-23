@@ -1,0 +1,83 @@
+{
+  "name": "uae-utility-tariffs",
+  "github": "taza-ae/uae-utility-tariffs",
+  "doi": "",
+  "title": "UAE Utility Tariffs with Official Sources",
+  "subtitle": "Electricity and water rates of the seven emirates side by side",
+  "pretty_name": "UAE utility tariffs",
+  "licence": {
+    "hf": {
+      "license": "cc-by-4.0"
+    },
+    "kaggle": "CC-BY-4.0",
+    "kaggle_fallback": "other"
+  },
+  "files": [
+    "tariffs.csv",
+    "history.csv",
+    "data/comparison.csv",
+    "SOURCES.md",
+    "DATA.md",
+    "GAPS.md",
+    "HISTORY.md",
+    "LICENSE.md",
+    "NOTICE",
+    "CHANGELOG.md",
+    "CITATION.cff",
+    "llms.txt"
+  ],
+  "kaggle_exclude": [],
+  "hf_images": [],
+  "cover": [
+    ".github/social-preview.png",
+    ".github/social-preview.jpg",
+    "img/cover.webp"
+  ],
+  "hf_tags": [
+    "uae",
+    "dubai",
+    "abu-dhabi",
+    "sharjah",
+    "electricity",
+    "water",
+    "tariffs",
+    "utilities",
+    "cost-of-living",
+    "energy",
+    "open-data",
+    "tabular"
+  ],
+  "hf_size": "n<1K",
+  "hf_configs": [
+    {
+      "config_name": "tariffs",
+      "data_files": "tariffs.csv",
+      "default": true
+    },
+    {
+      "config_name": "history",
+      "data_files": "history.csv"
+    },
+    {
+      "config_name": "comparison",
+      "data_files": "data/comparison.csv"
+    }
+  ],
+  "kaggle_keywords": [
+    "energy",
+    "electricity",
+    "finance",
+    "tabular",
+    "asia",
+    "middle east"
+  ],
+  "notebook_title": "UAE utility tariffs: starter notebook",
+  "credit_line": "Source: Taza (https://taza.ae), uae-utility-tariffs",
+  "notebook_tags": [
+    "energy",
+    "finance",
+    "economics",
+    "beginner",
+    "pandas"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+ "tariffs.csv": {
+  "description": "The residential tariff in force in each emirate: one row per record with its official page and the date checked.",
+  "columns": {
+   "id": "Record id, e.g. abudhabi.water.expatriate.flat; a tariff that changed has several rows with the same id",
+   "utility": "dewa, taqa_distribution, sewa, etihadwe, or the body that sets a fee",
+   "emirates": "Emirates the record applies to, separated by ;",
+   "service": "electricity, water, electricity_surcharge, water_surcharge, meter_charge, vat, sewerage, fee_on_rent",
+   "customer": "national (UAE national), expatriate, or any",
+   "property": "flat, villa or any",
+   "kind": "bands (slabs), rate, amount, share or none_published",
+   "value": "The figure; bands are written as ranges with their prices and the period they are counted over",
+   "unit": "AED per kWh, AED per m3, AED per imperial gallon, AED per month, or what a share is of",
+   "from": "First day in force (ISO date); empty when the page gives no start date",
+   "to": "First day no longer in force; empty when in force",
+   "source": "Source id in SOURCES.md",
+   "source_url": "The official page",
+   "where": "The table, row or sentence on that page",
+   "checked": "The day a person last read the figure on the page",
+   "note": "Conditions and doubts"
+  }
+ },
+ "history.csv": {
+  "description": "Every version of every record with the dates it applied.",
+  "columns": {
+   "id": "Record id, e.g. abudhabi.water.expatriate.flat; a tariff that changed has several rows with the same id",
+   "utility": "dewa, taqa_distribution, sewa, etihadwe, or the body that sets a fee",
+   "emirates": "Emirates the record applies to, separated by ;",
+   "service": "electricity, water, electricity_surcharge, water_surcharge, meter_charge, vat, sewerage, fee_on_rent",
+   "customer": "national (UAE national), expatriate, or any",
+   "property": "flat, villa or any",
+   "kind": "bands (slabs), rate, amount, share or none_published",
+   "value": "The figure; bands are written as ranges with their prices and the period they are counted over",
+   "unit": "AED per kWh, AED per m3, AED per imperial gallon, AED per month, or what a share is of",
+   "from": "First day in force (ISO date); empty when the page gives no start date",
+   "to": "First day no longer in force; empty when in force",
+   "source": "Source id in SOURCES.md",
+   "source_url": "The official page",
+   "where": "The table, row or sentence on that page",
+   "checked": "The day a person last read the figure on the page",
+   "note": "Conditions and doubts"
+  }
+ },
+ "comparison.csv": {
+  "description": "Three example homes priced on each emirate's tariff for nationals and expatriates.",
+  "columns": {
+   "home": "Example home: flat_small, flat_family or villa",
+   "property": "flat or villa",
+   "kwh": "Electricity used in the month, kWh",
+   "water_m3": "Water used in the month, cubic metres",
+   "emirate": "Emirate, or the four northern emirates together",
+   "customer": "expatriate or national",
+   "electricity_aed": "Electricity with fuel surcharge, AED",
+   "water_aed": "Water with fuel surcharge, AED",
+   "vat_aed": "VAT added on top, AED",
+   "utility_total_aed": "The utility's bill, AED",
+   "sewerage_aed": "Sewerage fee on the same bill, AED",
+   "fee_on_rent_aed": "A twelfth of the yearly fee on the example rent, AED",
+   "total_aed": "Everything, AED"
+  }
+ }
+}
