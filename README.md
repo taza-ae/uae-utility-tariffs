@@ -89,7 +89,7 @@ ut.compare(kwh=1500, water_m3=20, annual_rent=110000)           # every emirate,
 JavaScript (Node or a browser, no dependencies):
 
 ```js
-import { bill, compare } from "./js/index.js";
+const { bill, compare } = require("./js/index.js");   // in a page: js/data.js, then js/index.js, then UaeUtilityTariffs.bill
 bill({ emirate: "Sharjah", kwh: 3100, water_m3: 40 }).total;
 ```
 
