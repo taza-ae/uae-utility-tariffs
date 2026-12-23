@@ -1,0 +1,38 @@
+{
+  "name": "uae-utility-tariffs",
+  "version": "1.0.0",
+  "description": "Residential electricity and water tariffs of the seven emirates of the UAE with a bill function, each figure with its official source.",
+  "type": "module",
+  "main": "js/index.js",
+  "exports": "./js/index.js",
+  "files": [
+    "js/index.js",
+    "js/data.js",
+    "js/data.json",
+    "README.md",
+    "LICENSE.md",
+    "NOTICE"
+  ],
+  "scripts": {
+    "test": "node tests/test_js.mjs"
+  },
+  "keywords": [
+    "uae",
+    "dubai",
+    "abu-dhabi",
+    "sharjah",
+    "electricity",
+    "water",
+    "tariff",
+    "dewa",
+    "utility-bill",
+    "open-data"
+  ],
+  "author": "Taza <info@taza.ae> (https://taza.ae)",
+  "license": "MIT",
+  "homepage": "https://taza.ae/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/taza-ae/uae-utility-tariffs.git"
+  }
+}
