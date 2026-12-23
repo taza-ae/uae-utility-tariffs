@@ -1,0 +1,9274 @@
+{
+"cases": [
+{
+"input": {
+"emirate": "Abu Dhabi",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 0,
+"water_m3": 0,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 0.0,
+"water": 0.0,
+"vat": 0.0,
+"utility_total": 0.0,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 0.0
+},
+"lines": [
+[
+"abudhabi.electricity.expatriate.flat",
+0.0
+],
+[
+"abudhabi.water.expatriate.flat",
+0.0
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 350,
+"water_m3": 6,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 93.8,
+"water": 47.04,
+"vat": 0.0,
+"utility_total": 140.84,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 140.84
+},
+"lines": [
+[
+"abudhabi.electricity.expatriate.flat",
+93.8
+],
+[
+"abudhabi.water.expatriate.flat",
+47.04
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 600,
+"water_m3": 10,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 160.8,
+"water": 78.4,
+"vat": 0.0,
+"utility_total": 239.2,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 239.2
+},
+"lines": [
+[
+"abudhabi.electricity.expatriate.flat",
+160.8
+],
+[
+"abudhabi.water.expatriate.flat",
+78.4
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 2000,
+"water_m3": 27,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 587.8,
+"water": 227.1,
+"vat": 0.0,
+"utility_total": 814.9,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 814.9
+},
+"lines": [
+[
+"abudhabi.electricity.expatriate.flat",
+587.8
+],
+[
+"abudhabi.water.expatriate.flat",
+227.1
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 2001,
+"water_m3": 28,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 588.11,
+"water": 237.51,
+"vat": 0.0,
+"utility_total": 825.62,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 825.62
+},
+"lines": [
+[
+"abudhabi.electricity.expatriate.flat",
+588.11
+],
+[
+"abudhabi.water.expatriate.flat",
+237.51
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 4500,
+"water_m3": 55,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 1350.3,
+"water": 518.58,
+"vat": 0.0,
+"utility_total": 1868.88,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 1868.88
+},
+"lines": [
+[
+"abudhabi.electricity.expatriate.flat",
+1350.3
+],
+[
+"abudhabi.water.expatriate.flat",
+518.58
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 7300.5,
+"water_m3": 56.4,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 2204.45,
+"water": 533.15,
+"vat": 0.0,
+"utility_total": 2737.6,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 2737.6
+},
+"lines": [
+[
+"abudhabi.electricity.expatriate.flat",
+2204.45
+],
+[
+"abudhabi.water.expatriate.flat",
+533.15
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 12000,
+"water_m3": 180,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 3637.8,
+"water": 1819.83,
+"vat": 0.0,
+"utility_total": 5457.63,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 5457.63
+},
+"lines": [
+[
+"abudhabi.electricity.expatriate.flat",
+3637.8
+],
+[
+"abudhabi.water.expatriate.flat",
+1819.83
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 0,
+"water_m3": 0,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 0.0,
+"water": 0.0,
+"vat": 0.0,
+"utility_total": 0.0,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 0.0
+},
+"lines": [
+[
+"abudhabi.electricity.expatriate.villa",
+0.0
+],
+[
+"abudhabi.water.expatriate.villa",
+0.0
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 350,
+"water_m3": 6,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 93.8,
+"water": 47.04,
+"vat": 0.0,
+"utility_total": 140.84,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 140.84
+},
+"lines": [
+[
+"abudhabi.electricity.expatriate.villa",
+93.8
+],
+[
+"abudhabi.water.expatriate.villa",
+47.04
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 600,
+"water_m3": 10,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 160.8,
+"water": 78.4,
+"vat": 0.0,
+"utility_total": 239.2,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 239.2
+},
+"lines": [
+[
+"abudhabi.electricity.expatriate.villa",
+160.8
+],
+[
+"abudhabi.water.expatriate.villa",
+78.4
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 2000,
+"water_m3": 27,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 536.0,
+"water": 211.68,
+"vat": 0.0,
+"utility_total": 747.68,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 747.68
+},
+"lines": [
+[
+"abudhabi.electricity.expatriate.villa",
+536.0
+],
+[
+"abudhabi.water.expatriate.villa",
+211.68
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 2001,
+"water_m3": 28,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 536.27,
+"water": 219.52,
+"vat": 0.0,
+"utility_total": 755.79,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 755.79
+},
+"lines": [
+[
+"abudhabi.electricity.expatriate.villa",
+536.27
+],
+[
+"abudhabi.water.expatriate.villa",
+219.52
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 4500,
+"water_m3": 55,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 1206.0,
+"water": 431.2,
+"vat": 0.0,
+"utility_total": 1637.2,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 1637.2
+},
+"lines": [
+[
+"abudhabi.electricity.expatriate.villa",
+1206.0
+],
+[
+"abudhabi.water.expatriate.villa",
+431.2
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 7300.5,
+"water_m3": 56.4,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 2004.65,
+"water": 442.18,
+"vat": 0.0,
+"utility_total": 2446.83,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 2446.83
+},
+"lines": [
+[
+"abudhabi.electricity.expatriate.villa",
+2004.65
+],
+[
+"abudhabi.water.expatriate.villa",
+442.18
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 12000,
+"water_m3": 180,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 3438.0,
+"water": 1488.3,
+"vat": 0.0,
+"utility_total": 4926.3,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 4926.3
+},
+"lines": [
+[
+"abudhabi.electricity.expatriate.villa",
+3438.0
+],
+[
+"abudhabi.water.expatriate.villa",
+1488.3
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"customer": "national",
+"property": "flat",
+"kwh": 0,
+"water_m3": 0,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 0.0,
+"water": 0.0,
+"vat": 0.0,
+"utility_total": 0.0,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 0.0
+},
+"lines": [
+[
+"abudhabi.electricity.national.flat",
+0.0
+],
+[
+"abudhabi.water.national.flat",
+0.0
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"customer": "national",
+"property": "flat",
+"kwh": 350,
+"water_m3": 6,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 23.45,
+"water": 12.54,
+"vat": 0.0,
+"utility_total": 35.99,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 35.99
+},
+"lines": [
+[
+"abudhabi.electricity.national.flat",
+23.45
+],
+[
+"abudhabi.water.national.flat",
+12.54
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"customer": "national",
+"property": "flat",
+"kwh": 600,
+"water_m3": 10,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 40.2,
+"water": 20.9,
+"vat": 0.0,
+"utility_total": 61.1,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 61.1
+},
+"lines": [
+[
+"abudhabi.electricity.national.flat",
+40.2
+],
+[
+"abudhabi.water.national.flat",
+20.9
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"customer": "national",
+"property": "flat",
+"kwh": 2000,
+"water_m3": 27,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 142.8,
+"water": 59.49,
+"vat": 0.0,
+"utility_total": 202.29,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 202.29
+},
+"lines": [
+[
+"abudhabi.electricity.national.flat",
+142.8
+],
+[
+"abudhabi.water.national.flat",
+59.49
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"customer": "national",
+"property": "flat",
+"kwh": 2001,
+"water_m3": 28,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 142.88,
+"water": 62.09,
+"vat": 0.0,
+"utility_total": 204.97,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 204.97
+},
+"lines": [
+[
+"abudhabi.electricity.national.flat",
+142.88
+],
+[
+"abudhabi.water.national.flat",
+62.09
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"customer": "national",
+"property": "flat",
+"kwh": 4500,
+"water_m3": 55,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 330.3,
+"water": 132.29,
+"vat": 0.0,
+"utility_total": 462.59,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 462.59
+},
+"lines": [
+[
+"abudhabi.electricity.national.flat",
+330.3
+],
+[
+"abudhabi.water.national.flat",
+132.29
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"customer": "national",
+"property": "flat",
+"kwh": 7300.5,
+"water_m3": 56.4,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 540.34,
+"water": 135.93,
+"vat": 0.0,
+"utility_total": 676.27,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 676.27
+},
+"lines": [
+[
+"abudhabi.electricity.national.flat",
+540.34
+],
+[
+"abudhabi.water.national.flat",
+135.93
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"customer": "national",
+"property": "flat",
+"kwh": 12000,
+"water_m3": 180,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 892.8,
+"water": 457.29,
+"vat": 0.0,
+"utility_total": 1350.09,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 1350.09
+},
+"lines": [
+[
+"abudhabi.electricity.national.flat",
+892.8
+],
+[
+"abudhabi.water.national.flat",
+457.29
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"customer": "national",
+"property": "villa",
+"kwh": 0,
+"water_m3": 0,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 0.0,
+"water": 0.0,
+"vat": 0.0,
+"utility_total": 0.0,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 0.0
+},
+"lines": [
+[
+"abudhabi.electricity.national.villa",
+0.0
+],
+[
+"abudhabi.water.national.villa",
+0.0
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"customer": "national",
+"property": "villa",
+"kwh": 350,
+"water_m3": 6,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 23.45,
+"water": 12.54,
+"vat": 0.0,
+"utility_total": 35.99,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 35.99
+},
+"lines": [
+[
+"abudhabi.electricity.national.villa",
+23.45
+],
+[
+"abudhabi.water.national.villa",
+12.54
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"customer": "national",
+"property": "villa",
+"kwh": 600,
+"water_m3": 10,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 40.2,
+"water": 20.9,
+"vat": 0.0,
+"utility_total": 61.1,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 61.1
+},
+"lines": [
+[
+"abudhabi.electricity.national.villa",
+40.2
+],
+[
+"abudhabi.water.national.villa",
+20.9
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"customer": "national",
+"property": "villa",
+"kwh": 2000,
+"water_m3": 27,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 134.0,
+"water": 56.43,
+"vat": 0.0,
+"utility_total": 190.43,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 190.43
+},
+"lines": [
+[
+"abudhabi.electricity.national.villa",
+134.0
+],
+[
+"abudhabi.water.national.villa",
+56.43
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"customer": "national",
+"property": "villa",
+"kwh": 2001,
+"water_m3": 28,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 134.07,
+"water": 58.52,
+"vat": 0.0,
+"utility_total": 192.59,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 192.59
+},
+"lines": [
+[
+"abudhabi.electricity.national.villa",
+134.07
+],
+[
+"abudhabi.water.national.villa",
+58.52
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"customer": "national",
+"property": "villa",
+"kwh": 4500,
+"water_m3": 55,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 301.5,
+"water": 114.95,
+"vat": 0.0,
+"utility_total": 416.45,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 416.45
+},
+"lines": [
+[
+"abudhabi.electricity.national.villa",
+301.5
+],
+[
+"abudhabi.water.national.villa",
+114.95
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"customer": "national",
+"property": "villa",
+"kwh": 7300.5,
+"water_m3": 56.4,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 489.13,
+"water": 117.88,
+"vat": 0.0,
+"utility_total": 607.01,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 607.01
+},
+"lines": [
+[
+"abudhabi.electricity.national.villa",
+489.13
+],
+[
+"abudhabi.water.national.villa",
+117.88
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"customer": "national",
+"property": "villa",
+"kwh": 12000,
+"water_m3": 180,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 804.0,
+"water": 376.2,
+"vat": 0.0,
+"utility_total": 1180.2,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 1180.2
+},
+"lines": [
+[
+"abudhabi.electricity.national.villa",
+804.0
+],
+[
+"abudhabi.water.national.villa",
+376.2
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Dubai",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 0,
+"water_m3": 0,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 0.0,
+"water": 0.0,
+"vat": 0.0,
+"utility_total": 0.0,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 0.0
+},
+"lines": [
+[
+"dubai.electricity",
+0.0
+],
+[
+"dubai.water",
+0.0
+],
+[
+"dubai.electricity.fuel_surcharge",
+0.0
+],
+[
+"dubai.water.fuel_surcharge",
+0.0
+],
+[
+"dubai.sewerage",
+0.0
+]
+],
+"notes": 0
+},
+{
+"input": {
+"emirate": "Dubai",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 350,
+"water_m3": 6,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 101.5,
+"water": 52.8,
+"vat": 7.72,
+"utility_total": 162.02,
+"sewerage": 26.4,
+"municipality_fee": 0.0,
+"total": 188.42
+},
+"lines": [
+[
+"dubai.electricity",
+80.5
+],
+[
+"dubai.water",
+46.2
+],
+[
+"dubai.electricity.fuel_surcharge",
+21.0
+],
+[
+"dubai.water.fuel_surcharge",
+6.6
+],
+[
+"dubai.vat",
+7.72
+],
+[
+"dubai.sewerage",
+26.4
+]
+],
+"notes": 0
+},
+{
+"input": {
+"emirate": "Dubai",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 600,
+"water_m3": 10,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 174.0,
+"water": 88.0,
+"vat": 13.1,
+"utility_total": 275.1,
+"sewerage": 43.99,
+"municipality_fee": 0.0,
+"total": 319.09
+},
+"lines": [
+[
+"dubai.electricity",
+138.0
+],
+[
+"dubai.water",
+77.0
+],
+[
+"dubai.electricity.fuel_surcharge",
+36.0
+],
+[
+"dubai.water.fuel_surcharge",
+11.0
+],
+[
+"dubai.vat",
+13.1
+],
+[
+"dubai.sewerage",
+43.99
+]
+],
+"notes": 0
+},
+{
+"input": {
+"emirate": "Dubai",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 2000,
+"water_m3": 27,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 580.0,
+"water": 237.6,
+"vat": 40.88,
+"utility_total": 858.48,
+"sewerage": 118.78,
+"municipality_fee": 0.0,
+"total": 977.26
+},
+"lines": [
+[
+"dubai.electricity",
+460.0
+],
+[
+"dubai.water",
+207.9
+],
+[
+"dubai.electricity.fuel_surcharge",
+120.0
+],
+[
+"dubai.water.fuel_surcharge",
+29.7
+],
+[
+"dubai.vat",
+40.88
+],
+[
+"dubai.sewerage",
+118.78
+]
+],
+"notes": 0
+},
+{
+"input": {
+"emirate": "Dubai",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 2001,
+"water_m3": 28,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 580.34,
+"water": 247.5,
+"vat": 41.4,
+"utility_total": 869.24,
+"sewerage": 123.18,
+"municipality_fee": 0.0,
+"total": 992.42
+},
+"lines": [
+[
+"dubai.electricity",
+460.28
+],
+[
+"dubai.water",
+216.7
+],
+[
+"dubai.electricity.fuel_surcharge",
+120.06
+],
+[
+"dubai.water.fuel_surcharge",
+30.8
+],
+[
+"dubai.vat",
+41.4
+],
+[
+"dubai.sewerage",
+123.18
+]
+],
+"notes": 0
+},
+{
+"input": {
+"emirate": "Dubai",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 4500,
+"water_m3": 55,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 1450.0,
+"water": 516.12,
+"vat": 98.31,
+"utility_total": 2064.43,
+"sewerage": 241.97,
+"municipality_fee": 0.0,
+"total": 2306.4
+},
+"lines": [
+[
+"dubai.electricity",
+1180.0
+],
+[
+"dubai.water",
+455.62
+],
+[
+"dubai.electricity.fuel_surcharge",
+270.0
+],
+[
+"dubai.water.fuel_surcharge",
+60.5
+],
+[
+"dubai.vat",
+98.31
+],
+[
+"dubai.sewerage",
+241.97
+]
+],
+"notes": 0
+},
+{
+"input": {
+"emirate": "Dubai",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 7300.5,
+"water_m3": 56.4,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 2592.22,
+"water": 531.83,
+"vat": 156.2,
+"utility_total": 3280.25,
+"sewerage": 248.13,
+"municipality_fee": 0.0,
+"total": 3528.38
+},
+"lines": [
+[
+"dubai.electricity",
+2154.19
+],
+[
+"dubai.water",
+469.79
+],
+[
+"dubai.electricity.fuel_surcharge",
+438.03
+],
+[
+"dubai.water.fuel_surcharge",
+62.04
+],
+[
+"dubai.vat",
+156.2
+],
+[
+"dubai.sewerage",
+248.13
+]
+],
+"notes": 0
+},
+{
+"input": {
+"emirate": "Dubai",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 12000,
+"water_m3": 180,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 4660.0,
+"water": 1918.62,
+"vat": 328.93,
+"utility_total": 6907.55,
+"sewerage": 791.89,
+"municipality_fee": 0.0,
+"total": 7699.44
+},
+"lines": [
+[
+"dubai.electricity",
+3940.0
+],
+[
+"dubai.water",
+1720.62
+],
+[
+"dubai.electricity.fuel_surcharge",
+720.0
+],
+[
+"dubai.water.fuel_surcharge",
+198.0
+],
+[
+"dubai.vat",
+328.93
+],
+[
+"dubai.sewerage",
+791.89
+]
+],
+"notes": 0
+},
+{
+"input": {
+"emirate": "Dubai",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 0,
+"water_m3": 0,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 0.0,
+"water": 0.0,
+"vat": 0.0,
+"utility_total": 0.0,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 0.0
+},
+"lines": [
+[
+"dubai.electricity",
+0.0
+],
+[
+"dubai.water",
+0.0
+],
+[
+"dubai.electricity.fuel_surcharge",
+0.0
+],
+[
+"dubai.water.fuel_surcharge",
+0.0
+],
+[
+"dubai.sewerage",
+0.0
+]
+],
+"notes": 0
+},
+{
+"input": {
+"emirate": "Dubai",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 350,
+"water_m3": 6,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 101.5,
+"water": 52.8,
+"vat": 7.72,
+"utility_total": 162.02,
+"sewerage": 26.4,
+"municipality_fee": 0.0,
+"total": 188.42
+},
+"lines": [
+[
+"dubai.electricity",
+80.5
+],
+[
+"dubai.water",
+46.2
+],
+[
+"dubai.electricity.fuel_surcharge",
+21.0
+],
+[
+"dubai.water.fuel_surcharge",
+6.6
+],
+[
+"dubai.vat",
+7.72
+],
+[
+"dubai.sewerage",
+26.4
+]
+],
+"notes": 0
+},
+{
+"input": {
+"emirate": "Dubai",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 600,
+"water_m3": 10,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 174.0,
+"water": 88.0,
+"vat": 13.1,
+"utility_total": 275.1,
+"sewerage": 43.99,
+"municipality_fee": 0.0,
+"total": 319.09
+},
+"lines": [
+[
+"dubai.electricity",
+138.0
+],
+[
+"dubai.water",
+77.0
+],
+[
+"dubai.electricity.fuel_surcharge",
+36.0
+],
+[
+"dubai.water.fuel_surcharge",
+11.0
+],
+[
+"dubai.vat",
+13.1
+],
+[
+"dubai.sewerage",
+43.99
+]
+],
+"notes": 0
+},
+{
+"input": {
+"emirate": "Dubai",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 2000,
+"water_m3": 27,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 580.0,
+"water": 237.6,
+"vat": 40.88,
+"utility_total": 858.48,
+"sewerage": 118.78,
+"municipality_fee": 0.0,
+"total": 977.26
+},
+"lines": [
+[
+"dubai.electricity",
+460.0
+],
+[
+"dubai.water",
+207.9
+],
+[
+"dubai.electricity.fuel_surcharge",
+120.0
+],
+[
+"dubai.water.fuel_surcharge",
+29.7
+],
+[
+"dubai.vat",
+40.88
+],
+[
+"dubai.sewerage",
+118.78
+]
+],
+"notes": 0
+},
+{
+"input": {
+"emirate": "Dubai",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 2001,
+"water_m3": 28,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 580.34,
+"water": 247.5,
+"vat": 41.4,
+"utility_total": 869.24,
+"sewerage": 123.18,
+"municipality_fee": 0.0,
+"total": 992.42
+},
+"lines": [
+[
+"dubai.electricity",
+460.28
+],
+[
+"dubai.water",
+216.7
+],
+[
+"dubai.electricity.fuel_surcharge",
+120.06
+],
+[
+"dubai.water.fuel_surcharge",
+30.8
+],
+[
+"dubai.vat",
+41.4
+],
+[
+"dubai.sewerage",
+123.18
+]
+],
+"notes": 0
+},
+{
+"input": {
+"emirate": "Dubai",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 4500,
+"water_m3": 55,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 1450.0,
+"water": 516.12,
+"vat": 98.31,
+"utility_total": 2064.43,
+"sewerage": 241.97,
+"municipality_fee": 0.0,
+"total": 2306.4
+},
+"lines": [
+[
+"dubai.electricity",
+1180.0
+],
+[
+"dubai.water",
+455.62
+],
+[
+"dubai.electricity.fuel_surcharge",
+270.0
+],
+[
+"dubai.water.fuel_surcharge",
+60.5
+],
+[
+"dubai.vat",
+98.31
+],
+[
+"dubai.sewerage",
+241.97
+]
+],
+"notes": 0
+},
+{
+"input": {
+"emirate": "Dubai",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 7300.5,
+"water_m3": 56.4,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 2592.22,
+"water": 531.83,
+"vat": 156.2,
+"utility_total": 3280.25,
+"sewerage": 248.13,
+"municipality_fee": 0.0,
+"total": 3528.38
+},
+"lines": [
+[
+"dubai.electricity",
+2154.19
+],
+[
+"dubai.water",
+469.79
+],
+[
+"dubai.electricity.fuel_surcharge",
+438.03
+],
+[
+"dubai.water.fuel_surcharge",
+62.04
+],
+[
+"dubai.vat",
+156.2
+],
+[
+"dubai.sewerage",
+248.13
+]
+],
+"notes": 0
+},
+{
+"input": {
+"emirate": "Dubai",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 12000,
+"water_m3": 180,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 4660.0,
+"water": 1918.62,
+"vat": 328.93,
+"utility_total": 6907.55,
+"sewerage": 791.89,
+"municipality_fee": 0.0,
+"total": 7699.44
+},
+"lines": [
+[
+"dubai.electricity",
+3940.0
+],
+[
+"dubai.water",
+1720.62
+],
+[
+"dubai.electricity.fuel_surcharge",
+720.0
+],
+[
+"dubai.water.fuel_surcharge",
+198.0
+],
+[
+"dubai.vat",
+328.93
+],
+[
+"dubai.sewerage",
+791.89
+]
+],
+"notes": 0
+},
+{
+"input": {
+"emirate": "Dubai",
+"customer": "national",
+"property": "flat",
+"kwh": 0,
+"water_m3": 0,
+"on": "2026-12-23"
+},
+"error": true
+},
+{
+"input": {
+"emirate": "Dubai",
+"customer": "national",
+"property": "flat",
+"kwh": 350,
+"water_m3": 6,
+"on": "2026-12-23"
+},
+"error": true
+},
+{
+"input": {
+"emirate": "Dubai",
+"customer": "national",
+"property": "flat",
+"kwh": 600,
+"water_m3": 10,
+"on": "2026-12-23"
+},
+"error": true
+},
+{
+"input": {
+"emirate": "Dubai",
+"customer": "national",
+"property": "flat",
+"kwh": 2000,
+"water_m3": 27,
+"on": "2026-12-23"
+},
+"error": true
+},
+{
+"input": {
+"emirate": "Dubai",
+"customer": "national",
+"property": "flat",
+"kwh": 2001,
+"water_m3": 28,
+"on": "2026-12-23"
+},
+"error": true
+},
+{
+"input": {
+"emirate": "Dubai",
+"customer": "national",
+"property": "flat",
+"kwh": 4500,
+"water_m3": 55,
+"on": "2026-12-23"
+},
+"error": true
+},
+{
+"input": {
+"emirate": "Dubai",
+"customer": "national",
+"property": "flat",
+"kwh": 7300.5,
+"water_m3": 56.4,
+"on": "2026-12-23"
+},
+"error": true
+},
+{
+"input": {
+"emirate": "Dubai",
+"customer": "national",
+"property": "flat",
+"kwh": 12000,
+"water_m3": 180,
+"on": "2026-12-23"
+},
+"error": true
+},
+{
+"input": {
+"emirate": "Dubai",
+"customer": "national",
+"property": "villa",
+"kwh": 0,
+"water_m3": 0,
+"on": "2026-12-23"
+},
+"error": true
+},
+{
+"input": {
+"emirate": "Dubai",
+"customer": "national",
+"property": "villa",
+"kwh": 350,
+"water_m3": 6,
+"on": "2026-12-23"
+},
+"error": true
+},
+{
+"input": {
+"emirate": "Dubai",
+"customer": "national",
+"property": "villa",
+"kwh": 600,
+"water_m3": 10,
+"on": "2026-12-23"
+},
+"error": true
+},
+{
+"input": {
+"emirate": "Dubai",
+"customer": "national",
+"property": "villa",
+"kwh": 2000,
+"water_m3": 27,
+"on": "2026-12-23"
+},
+"error": true
+},
+{
+"input": {
+"emirate": "Dubai",
+"customer": "national",
+"property": "villa",
+"kwh": 2001,
+"water_m3": 28,
+"on": "2026-12-23"
+},
+"error": true
+},
+{
+"input": {
+"emirate": "Dubai",
+"customer": "national",
+"property": "villa",
+"kwh": 4500,
+"water_m3": 55,
+"on": "2026-12-23"
+},
+"error": true
+},
+{
+"input": {
+"emirate": "Dubai",
+"customer": "national",
+"property": "villa",
+"kwh": 7300.5,
+"water_m3": 56.4,
+"on": "2026-12-23"
+},
+"error": true
+},
+{
+"input": {
+"emirate": "Dubai",
+"customer": "national",
+"property": "villa",
+"kwh": 12000,
+"water_m3": 180,
+"on": "2026-12-23"
+},
+"error": true
+},
+{
+"input": {
+"emirate": "Sharjah",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 0,
+"water_m3": 0,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 0.0,
+"water": 0.0,
+"vat": 0.0,
+"utility_total": 0.0,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 0.0
+},
+"lines": [
+[
+"sharjah.electricity",
+0.0
+],
+[
+"sharjah.water",
+0.0
+],
+[
+"sharjah.electricity.fuel_surcharge",
+0.0
+],
+[
+"sharjah.water.fuel_surcharge",
+0.0
+],
+[
+"sharjah.sewerage",
+0.0
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Sharjah",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 350,
+"water_m3": 6,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 101.5,
+"water": 52.79,
+"vat": 7.71,
+"utility_total": 162.0,
+"sewerage": 19.8,
+"municipality_fee": 0.0,
+"total": 181.8
+},
+"lines": [
+[
+"sharjah.electricity",
+80.5
+],
+[
+"sharjah.water",
+46.19
+],
+[
+"sharjah.electricity.fuel_surcharge",
+21.0
+],
+[
+"sharjah.water.fuel_surcharge",
+6.6
+],
+[
+"sharjah.vat",
+7.71
+],
+[
+"sharjah.sewerage",
+19.8
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Sharjah",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 600,
+"water_m3": 10,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 174.0,
+"water": 87.99,
+"vat": 13.1,
+"utility_total": 275.09,
+"sewerage": 33.0,
+"municipality_fee": 0.0,
+"total": 308.09
+},
+"lines": [
+[
+"sharjah.electricity",
+138.0
+],
+[
+"sharjah.water",
+76.99
+],
+[
+"sharjah.electricity.fuel_surcharge",
+36.0
+],
+[
+"sharjah.water.fuel_surcharge",
+11.0
+],
+[
+"sharjah.vat",
+13.1
+],
+[
+"sharjah.sewerage",
+33.0
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Sharjah",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 2000,
+"water_m3": 27,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 580.0,
+"water": 237.57,
+"vat": 40.88,
+"utility_total": 858.45,
+"sewerage": 89.09,
+"municipality_fee": 0.0,
+"total": 947.54
+},
+"lines": [
+[
+"sharjah.electricity",
+460.0
+],
+[
+"sharjah.water",
+207.87
+],
+[
+"sharjah.electricity.fuel_surcharge",
+120.0
+],
+[
+"sharjah.water.fuel_surcharge",
+29.7
+],
+[
+"sharjah.vat",
+40.88
+],
+[
+"sharjah.sewerage",
+89.09
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Sharjah",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 2001,
+"water_m3": 28,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 580.34,
+"water": 247.17,
+"vat": 41.38,
+"utility_total": 868.89,
+"sewerage": 92.39,
+"municipality_fee": 0.0,
+"total": 961.28
+},
+"lines": [
+[
+"sharjah.electricity",
+460.28
+],
+[
+"sharjah.water",
+216.37
+],
+[
+"sharjah.electricity.fuel_surcharge",
+120.06
+],
+[
+"sharjah.water.fuel_surcharge",
+30.8
+],
+[
+"sharjah.vat",
+41.38
+],
+[
+"sharjah.sewerage",
+92.39
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Sharjah",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 4500,
+"water_m3": 55,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 1450.0,
+"water": 515.01,
+"vat": 98.25,
+"utility_total": 2063.26,
+"sewerage": 181.47,
+"municipality_fee": 0.0,
+"total": 2244.73
+},
+"lines": [
+[
+"sharjah.electricity",
+1180.0
+],
+[
+"sharjah.water",
+454.52
+],
+[
+"sharjah.electricity.fuel_surcharge",
+270.0
+],
+[
+"sharjah.water.fuel_surcharge",
+60.49
+],
+[
+"sharjah.vat",
+98.25
+],
+[
+"sharjah.sewerage",
+181.47
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Sharjah",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 7300.5,
+"water_m3": 56.4,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 2592.22,
+"water": 530.72,
+"vat": 156.15,
+"utility_total": 3279.09,
+"sewerage": 186.09,
+"municipality_fee": 0.0,
+"total": 3465.18
+},
+"lines": [
+[
+"sharjah.electricity",
+2154.19
+],
+[
+"sharjah.water",
+468.69
+],
+[
+"sharjah.electricity.fuel_surcharge",
+438.03
+],
+[
+"sharjah.water.fuel_surcharge",
+62.03
+],
+[
+"sharjah.vat",
+156.15
+],
+[
+"sharjah.sewerage",
+186.09
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Sharjah",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 12000,
+"water_m3": 180,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 4660.0,
+"water": 1917.31,
+"vat": 328.87,
+"utility_total": 6906.18,
+"sewerage": 593.92,
+"municipality_fee": 0.0,
+"total": 7500.1
+},
+"lines": [
+[
+"sharjah.electricity",
+3940.0
+],
+[
+"sharjah.water",
+1719.34
+],
+[
+"sharjah.electricity.fuel_surcharge",
+720.0
+],
+[
+"sharjah.water.fuel_surcharge",
+197.97
+],
+[
+"sharjah.vat",
+328.87
+],
+[
+"sharjah.sewerage",
+593.92
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Sharjah",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 0,
+"water_m3": 0,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 0.0,
+"water": 0.0,
+"vat": 0.0,
+"utility_total": 0.0,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 0.0
+},
+"lines": [
+[
+"sharjah.electricity",
+0.0
+],
+[
+"sharjah.water",
+0.0
+],
+[
+"sharjah.electricity.fuel_surcharge",
+0.0
+],
+[
+"sharjah.water.fuel_surcharge",
+0.0
+],
+[
+"sharjah.sewerage",
+0.0
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Sharjah",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 350,
+"water_m3": 6,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 101.5,
+"water": 52.79,
+"vat": 7.71,
+"utility_total": 162.0,
+"sewerage": 19.8,
+"municipality_fee": 0.0,
+"total": 181.8
+},
+"lines": [
+[
+"sharjah.electricity",
+80.5
+],
+[
+"sharjah.water",
+46.19
+],
+[
+"sharjah.electricity.fuel_surcharge",
+21.0
+],
+[
+"sharjah.water.fuel_surcharge",
+6.6
+],
+[
+"sharjah.vat",
+7.71
+],
+[
+"sharjah.sewerage",
+19.8
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Sharjah",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 600,
+"water_m3": 10,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 174.0,
+"water": 87.99,
+"vat": 13.1,
+"utility_total": 275.09,
+"sewerage": 33.0,
+"municipality_fee": 0.0,
+"total": 308.09
+},
+"lines": [
+[
+"sharjah.electricity",
+138.0
+],
+[
+"sharjah.water",
+76.99
+],
+[
+"sharjah.electricity.fuel_surcharge",
+36.0
+],
+[
+"sharjah.water.fuel_surcharge",
+11.0
+],
+[
+"sharjah.vat",
+13.1
+],
+[
+"sharjah.sewerage",
+33.0
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Sharjah",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 2000,
+"water_m3": 27,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 580.0,
+"water": 237.57,
+"vat": 40.88,
+"utility_total": 858.45,
+"sewerage": 89.09,
+"municipality_fee": 0.0,
+"total": 947.54
+},
+"lines": [
+[
+"sharjah.electricity",
+460.0
+],
+[
+"sharjah.water",
+207.87
+],
+[
+"sharjah.electricity.fuel_surcharge",
+120.0
+],
+[
+"sharjah.water.fuel_surcharge",
+29.7
+],
+[
+"sharjah.vat",
+40.88
+],
+[
+"sharjah.sewerage",
+89.09
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Sharjah",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 2001,
+"water_m3": 28,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 580.34,
+"water": 247.17,
+"vat": 41.38,
+"utility_total": 868.89,
+"sewerage": 92.39,
+"municipality_fee": 0.0,
+"total": 961.28
+},
+"lines": [
+[
+"sharjah.electricity",
+460.28
+],
+[
+"sharjah.water",
+216.37
+],
+[
+"sharjah.electricity.fuel_surcharge",
+120.06
+],
+[
+"sharjah.water.fuel_surcharge",
+30.8
+],
+[
+"sharjah.vat",
+41.38
+],
+[
+"sharjah.sewerage",
+92.39
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Sharjah",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 4500,
+"water_m3": 55,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 1450.0,
+"water": 515.01,
+"vat": 98.25,
+"utility_total": 2063.26,
+"sewerage": 181.47,
+"municipality_fee": 0.0,
+"total": 2244.73
+},
+"lines": [
+[
+"sharjah.electricity",
+1180.0
+],
+[
+"sharjah.water",
+454.52
+],
+[
+"sharjah.electricity.fuel_surcharge",
+270.0
+],
+[
+"sharjah.water.fuel_surcharge",
+60.49
+],
+[
+"sharjah.vat",
+98.25
+],
+[
+"sharjah.sewerage",
+181.47
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Sharjah",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 7300.5,
+"water_m3": 56.4,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 2592.22,
+"water": 530.72,
+"vat": 156.15,
+"utility_total": 3279.09,
+"sewerage": 186.09,
+"municipality_fee": 0.0,
+"total": 3465.18
+},
+"lines": [
+[
+"sharjah.electricity",
+2154.19
+],
+[
+"sharjah.water",
+468.69
+],
+[
+"sharjah.electricity.fuel_surcharge",
+438.03
+],
+[
+"sharjah.water.fuel_surcharge",
+62.03
+],
+[
+"sharjah.vat",
+156.15
+],
+[
+"sharjah.sewerage",
+186.09
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Sharjah",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 12000,
+"water_m3": 180,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 4660.0,
+"water": 1917.31,
+"vat": 328.87,
+"utility_total": 6906.18,
+"sewerage": 593.92,
+"municipality_fee": 0.0,
+"total": 7500.1
+},
+"lines": [
+[
+"sharjah.electricity",
+3940.0
+],
+[
+"sharjah.water",
+1719.34
+],
+[
+"sharjah.electricity.fuel_surcharge",
+720.0
+],
+[
+"sharjah.water.fuel_surcharge",
+197.97
+],
+[
+"sharjah.vat",
+328.87
+],
+[
+"sharjah.sewerage",
+593.92
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Sharjah",
+"customer": "national",
+"property": "flat",
+"kwh": 0,
+"water_m3": 0,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 0.0,
+"water": 0.0,
+"vat": 0.0,
+"utility_total": 0.0,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 0.0
+},
+"lines": [
+[
+"sharjah.electricity",
+0.0
+],
+[
+"sharjah.water",
+0.0
+],
+[
+"sharjah.electricity.fuel_surcharge",
+0.0
+],
+[
+"sharjah.water.fuel_surcharge",
+0.0
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Sharjah",
+"customer": "national",
+"property": "flat",
+"kwh": 350,
+"water_m3": 6,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 101.5,
+"water": 52.79,
+"vat": 7.71,
+"utility_total": 162.0,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 162.0
+},
+"lines": [
+[
+"sharjah.electricity",
+80.5
+],
+[
+"sharjah.water",
+46.19
+],
+[
+"sharjah.electricity.fuel_surcharge",
+21.0
+],
+[
+"sharjah.water.fuel_surcharge",
+6.6
+],
+[
+"sharjah.vat",
+7.71
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Sharjah",
+"customer": "national",
+"property": "flat",
+"kwh": 600,
+"water_m3": 10,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 174.0,
+"water": 87.99,
+"vat": 13.1,
+"utility_total": 275.09,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 275.09
+},
+"lines": [
+[
+"sharjah.electricity",
+138.0
+],
+[
+"sharjah.water",
+76.99
+],
+[
+"sharjah.electricity.fuel_surcharge",
+36.0
+],
+[
+"sharjah.water.fuel_surcharge",
+11.0
+],
+[
+"sharjah.vat",
+13.1
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Sharjah",
+"customer": "national",
+"property": "flat",
+"kwh": 2000,
+"water_m3": 27,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 580.0,
+"water": 237.57,
+"vat": 40.88,
+"utility_total": 858.45,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 858.45
+},
+"lines": [
+[
+"sharjah.electricity",
+460.0
+],
+[
+"sharjah.water",
+207.87
+],
+[
+"sharjah.electricity.fuel_surcharge",
+120.0
+],
+[
+"sharjah.water.fuel_surcharge",
+29.7
+],
+[
+"sharjah.vat",
+40.88
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Sharjah",
+"customer": "national",
+"property": "flat",
+"kwh": 2001,
+"water_m3": 28,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 580.34,
+"water": 247.17,
+"vat": 41.38,
+"utility_total": 868.89,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 868.89
+},
+"lines": [
+[
+"sharjah.electricity",
+460.28
+],
+[
+"sharjah.water",
+216.37
+],
+[
+"sharjah.electricity.fuel_surcharge",
+120.06
+],
+[
+"sharjah.water.fuel_surcharge",
+30.8
+],
+[
+"sharjah.vat",
+41.38
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Sharjah",
+"customer": "national",
+"property": "flat",
+"kwh": 4500,
+"water_m3": 55,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 1450.0,
+"water": 515.01,
+"vat": 98.25,
+"utility_total": 2063.26,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 2063.26
+},
+"lines": [
+[
+"sharjah.electricity",
+1180.0
+],
+[
+"sharjah.water",
+454.52
+],
+[
+"sharjah.electricity.fuel_surcharge",
+270.0
+],
+[
+"sharjah.water.fuel_surcharge",
+60.49
+],
+[
+"sharjah.vat",
+98.25
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Sharjah",
+"customer": "national",
+"property": "flat",
+"kwh": 7300.5,
+"water_m3": 56.4,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 2592.22,
+"water": 530.72,
+"vat": 156.15,
+"utility_total": 3279.09,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 3279.09
+},
+"lines": [
+[
+"sharjah.electricity",
+2154.19
+],
+[
+"sharjah.water",
+468.69
+],
+[
+"sharjah.electricity.fuel_surcharge",
+438.03
+],
+[
+"sharjah.water.fuel_surcharge",
+62.03
+],
+[
+"sharjah.vat",
+156.15
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Sharjah",
+"customer": "national",
+"property": "flat",
+"kwh": 12000,
+"water_m3": 180,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 4660.0,
+"water": 1917.31,
+"vat": 328.87,
+"utility_total": 6906.18,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 6906.18
+},
+"lines": [
+[
+"sharjah.electricity",
+3940.0
+],
+[
+"sharjah.water",
+1719.34
+],
+[
+"sharjah.electricity.fuel_surcharge",
+720.0
+],
+[
+"sharjah.water.fuel_surcharge",
+197.97
+],
+[
+"sharjah.vat",
+328.87
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Sharjah",
+"customer": "national",
+"property": "villa",
+"kwh": 0,
+"water_m3": 0,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 0.0,
+"water": 0.0,
+"vat": 0.0,
+"utility_total": 0.0,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 0.0
+},
+"lines": [
+[
+"sharjah.electricity",
+0.0
+],
+[
+"sharjah.water",
+0.0
+],
+[
+"sharjah.electricity.fuel_surcharge",
+0.0
+],
+[
+"sharjah.water.fuel_surcharge",
+0.0
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Sharjah",
+"customer": "national",
+"property": "villa",
+"kwh": 350,
+"water_m3": 6,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 101.5,
+"water": 52.79,
+"vat": 7.71,
+"utility_total": 162.0,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 162.0
+},
+"lines": [
+[
+"sharjah.electricity",
+80.5
+],
+[
+"sharjah.water",
+46.19
+],
+[
+"sharjah.electricity.fuel_surcharge",
+21.0
+],
+[
+"sharjah.water.fuel_surcharge",
+6.6
+],
+[
+"sharjah.vat",
+7.71
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Sharjah",
+"customer": "national",
+"property": "villa",
+"kwh": 600,
+"water_m3": 10,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 174.0,
+"water": 87.99,
+"vat": 13.1,
+"utility_total": 275.09,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 275.09
+},
+"lines": [
+[
+"sharjah.electricity",
+138.0
+],
+[
+"sharjah.water",
+76.99
+],
+[
+"sharjah.electricity.fuel_surcharge",
+36.0
+],
+[
+"sharjah.water.fuel_surcharge",
+11.0
+],
+[
+"sharjah.vat",
+13.1
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Sharjah",
+"customer": "national",
+"property": "villa",
+"kwh": 2000,
+"water_m3": 27,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 580.0,
+"water": 237.57,
+"vat": 40.88,
+"utility_total": 858.45,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 858.45
+},
+"lines": [
+[
+"sharjah.electricity",
+460.0
+],
+[
+"sharjah.water",
+207.87
+],
+[
+"sharjah.electricity.fuel_surcharge",
+120.0
+],
+[
+"sharjah.water.fuel_surcharge",
+29.7
+],
+[
+"sharjah.vat",
+40.88
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Sharjah",
+"customer": "national",
+"property": "villa",
+"kwh": 2001,
+"water_m3": 28,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 580.34,
+"water": 247.17,
+"vat": 41.38,
+"utility_total": 868.89,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 868.89
+},
+"lines": [
+[
+"sharjah.electricity",
+460.28
+],
+[
+"sharjah.water",
+216.37
+],
+[
+"sharjah.electricity.fuel_surcharge",
+120.06
+],
+[
+"sharjah.water.fuel_surcharge",
+30.8
+],
+[
+"sharjah.vat",
+41.38
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Sharjah",
+"customer": "national",
+"property": "villa",
+"kwh": 4500,
+"water_m3": 55,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 1450.0,
+"water": 515.01,
+"vat": 98.25,
+"utility_total": 2063.26,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 2063.26
+},
+"lines": [
+[
+"sharjah.electricity",
+1180.0
+],
+[
+"sharjah.water",
+454.52
+],
+[
+"sharjah.electricity.fuel_surcharge",
+270.0
+],
+[
+"sharjah.water.fuel_surcharge",
+60.49
+],
+[
+"sharjah.vat",
+98.25
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Sharjah",
+"customer": "national",
+"property": "villa",
+"kwh": 7300.5,
+"water_m3": 56.4,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 2592.22,
+"water": 530.72,
+"vat": 156.15,
+"utility_total": 3279.09,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 3279.09
+},
+"lines": [
+[
+"sharjah.electricity",
+2154.19
+],
+[
+"sharjah.water",
+468.69
+],
+[
+"sharjah.electricity.fuel_surcharge",
+438.03
+],
+[
+"sharjah.water.fuel_surcharge",
+62.03
+],
+[
+"sharjah.vat",
+156.15
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Sharjah",
+"customer": "national",
+"property": "villa",
+"kwh": 12000,
+"water_m3": 180,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 4660.0,
+"water": 1917.31,
+"vat": 328.87,
+"utility_total": 6906.18,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 6906.18
+},
+"lines": [
+[
+"sharjah.electricity",
+3940.0
+],
+[
+"sharjah.water",
+1719.34
+],
+[
+"sharjah.electricity.fuel_surcharge",
+720.0
+],
+[
+"sharjah.water.fuel_surcharge",
+197.97
+],
+[
+"sharjah.vat",
+328.87
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Ajman",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 0,
+"water_m3": 0,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 0.0,
+"water": 0.0,
+"vat": 0.0,
+"utility_total": 0.0,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 0.0
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+0.0
+],
+[
+"northern.water.expatriate",
+0.0
+],
+[
+"northern.electricity.fuel_surcharge",
+0.0
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Ajman",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 350,
+"water_m3": 6,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 98.0,
+"water": 46.2,
+"vat": 7.21,
+"utility_total": 151.41,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 151.41
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+80.5
+],
+[
+"northern.water.expatriate",
+46.2
+],
+[
+"northern.electricity.fuel_surcharge",
+17.5
+],
+[
+"northern.vat",
+7.21
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Ajman",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 600,
+"water_m3": 10,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 168.0,
+"water": 77.0,
+"vat": 12.25,
+"utility_total": 257.25,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 257.25
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+138.0
+],
+[
+"northern.water.expatriate",
+77.0
+],
+[
+"northern.electricity.fuel_surcharge",
+30.0
+],
+[
+"northern.vat",
+12.25
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Ajman",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 2000,
+"water_m3": 27,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 560.0,
+"water": 207.9,
+"vat": 38.4,
+"utility_total": 806.3,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 806.3
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+460.0
+],
+[
+"northern.water.expatriate",
+207.9
+],
+[
+"northern.electricity.fuel_surcharge",
+100.0
+],
+[
+"northern.vat",
+38.4
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Ajman",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 2001,
+"water_m3": 28,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 560.33,
+"water": 216.7,
+"vat": 38.85,
+"utility_total": 815.88,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 815.88
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+460.28
+],
+[
+"northern.water.expatriate",
+216.7
+],
+[
+"northern.electricity.fuel_surcharge",
+100.05
+],
+[
+"northern.vat",
+38.85
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Ajman",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 4500,
+"water_m3": 55,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 1405.0,
+"water": 454.3,
+"vat": 92.97,
+"utility_total": 1952.27,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 1952.27
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+1180.0
+],
+[
+"northern.water.expatriate",
+454.3
+],
+[
+"northern.electricity.fuel_surcharge",
+225.0
+],
+[
+"northern.vat",
+92.97
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Ajman",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 7300.5,
+"water_m3": 56.4,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 2519.22,
+"water": 468.47,
+"vat": 149.38,
+"utility_total": 3137.07,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 3137.07
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+2154.19
+],
+[
+"northern.water.expatriate",
+468.47
+],
+[
+"northern.electricity.fuel_surcharge",
+365.03
+],
+[
+"northern.vat",
+149.38
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Ajman",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 12000,
+"water_m3": 180,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 4540.0,
+"water": 1719.3,
+"vat": 312.97,
+"utility_total": 6572.27,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 6572.27
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+3940.0
+],
+[
+"northern.water.expatriate",
+1719.3
+],
+[
+"northern.electricity.fuel_surcharge",
+600.0
+],
+[
+"northern.vat",
+312.97
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Ajman",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 0,
+"water_m3": 0,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 0.0,
+"water": 0.0,
+"vat": 0.0,
+"utility_total": 0.0,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 0.0
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+0.0
+],
+[
+"northern.water.expatriate",
+0.0
+],
+[
+"northern.electricity.fuel_surcharge",
+0.0
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Ajman",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 350,
+"water_m3": 6,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 98.0,
+"water": 46.2,
+"vat": 7.21,
+"utility_total": 151.41,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 151.41
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+80.5
+],
+[
+"northern.water.expatriate",
+46.2
+],
+[
+"northern.electricity.fuel_surcharge",
+17.5
+],
+[
+"northern.vat",
+7.21
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Ajman",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 600,
+"water_m3": 10,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 168.0,
+"water": 77.0,
+"vat": 12.25,
+"utility_total": 257.25,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 257.25
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+138.0
+],
+[
+"northern.water.expatriate",
+77.0
+],
+[
+"northern.electricity.fuel_surcharge",
+30.0
+],
+[
+"northern.vat",
+12.25
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Ajman",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 2000,
+"water_m3": 27,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 560.0,
+"water": 207.9,
+"vat": 38.4,
+"utility_total": 806.3,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 806.3
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+460.0
+],
+[
+"northern.water.expatriate",
+207.9
+],
+[
+"northern.electricity.fuel_surcharge",
+100.0
+],
+[
+"northern.vat",
+38.4
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Ajman",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 2001,
+"water_m3": 28,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 560.33,
+"water": 216.7,
+"vat": 38.85,
+"utility_total": 815.88,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 815.88
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+460.28
+],
+[
+"northern.water.expatriate",
+216.7
+],
+[
+"northern.electricity.fuel_surcharge",
+100.05
+],
+[
+"northern.vat",
+38.85
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Ajman",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 4500,
+"water_m3": 55,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 1405.0,
+"water": 454.3,
+"vat": 92.97,
+"utility_total": 1952.27,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 1952.27
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+1180.0
+],
+[
+"northern.water.expatriate",
+454.3
+],
+[
+"northern.electricity.fuel_surcharge",
+225.0
+],
+[
+"northern.vat",
+92.97
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Ajman",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 7300.5,
+"water_m3": 56.4,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 2519.22,
+"water": 468.47,
+"vat": 149.38,
+"utility_total": 3137.07,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 3137.07
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+2154.19
+],
+[
+"northern.water.expatriate",
+468.47
+],
+[
+"northern.electricity.fuel_surcharge",
+365.03
+],
+[
+"northern.vat",
+149.38
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Ajman",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 12000,
+"water_m3": 180,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 4540.0,
+"water": 1719.3,
+"vat": 312.97,
+"utility_total": 6572.27,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 6572.27
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+3940.0
+],
+[
+"northern.water.expatriate",
+1719.3
+],
+[
+"northern.electricity.fuel_surcharge",
+600.0
+],
+[
+"northern.vat",
+312.97
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Ajman",
+"customer": "national",
+"property": "flat",
+"kwh": 0,
+"water_m3": 0,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 0.0,
+"water": 0.0,
+"vat": 0.0,
+"utility_total": 0.0,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 0.0
+},
+"lines": [
+[
+"northern.electricity.national",
+0.0
+],
+[
+"northern.water.national",
+0.0
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Ajman",
+"customer": "national",
+"property": "flat",
+"kwh": 350,
+"water_m3": 6,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 26.25,
+"water": 19.8,
+"vat": 2.3,
+"utility_total": 48.35,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 48.35
+},
+"lines": [
+[
+"northern.electricity.national",
+26.25
+],
+[
+"northern.water.national",
+19.8
+],
+[
+"northern.vat",
+2.3
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Ajman",
+"customer": "national",
+"property": "flat",
+"kwh": 600,
+"water_m3": 10,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 45.0,
+"water": 33.0,
+"vat": 3.9,
+"utility_total": 81.9,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 81.9
+},
+"lines": [
+[
+"northern.electricity.national",
+45.0
+],
+[
+"northern.water.national",
+33.0
+],
+[
+"northern.vat",
+3.9
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Ajman",
+"customer": "national",
+"property": "flat",
+"kwh": 2000,
+"water_m3": 27,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 150.0,
+"water": 89.1,
+"vat": 11.96,
+"utility_total": 251.06,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 251.06
+},
+"lines": [
+[
+"northern.electricity.national",
+150.0
+],
+[
+"northern.water.national",
+89.1
+],
+[
+"northern.vat",
+11.96
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Ajman",
+"customer": "national",
+"property": "flat",
+"kwh": 2001,
+"water_m3": 28,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 150.08,
+"water": 92.4,
+"vat": 12.12,
+"utility_total": 254.6,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 254.6
+},
+"lines": [
+[
+"northern.electricity.national",
+150.08
+],
+[
+"northern.water.national",
+92.4
+],
+[
+"northern.vat",
+12.12
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Ajman",
+"customer": "national",
+"property": "flat",
+"kwh": 4500,
+"water_m3": 55,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 337.5,
+"water": 181.5,
+"vat": 25.95,
+"utility_total": 544.95,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 544.95
+},
+"lines": [
+[
+"northern.electricity.national",
+337.5
+],
+[
+"northern.water.national",
+181.5
+],
+[
+"northern.vat",
+25.95
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Ajman",
+"customer": "national",
+"property": "flat",
+"kwh": 7300.5,
+"water_m3": 56.4,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 547.54,
+"water": 186.12,
+"vat": 36.68,
+"utility_total": 770.34,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 770.34
+},
+"lines": [
+[
+"northern.electricity.national",
+547.54
+],
+[
+"northern.water.national",
+186.12
+],
+[
+"northern.vat",
+36.68
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Ajman",
+"customer": "national",
+"property": "flat",
+"kwh": 12000,
+"water_m3": 180,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 900.0,
+"water": 594.0,
+"vat": 74.7,
+"utility_total": 1568.7,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 1568.7
+},
+"lines": [
+[
+"northern.electricity.national",
+900.0
+],
+[
+"northern.water.national",
+594.0
+],
+[
+"northern.vat",
+74.7
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Ajman",
+"customer": "national",
+"property": "villa",
+"kwh": 0,
+"water_m3": 0,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 0.0,
+"water": 0.0,
+"vat": 0.0,
+"utility_total": 0.0,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 0.0
+},
+"lines": [
+[
+"northern.electricity.national",
+0.0
+],
+[
+"northern.water.national",
+0.0
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Ajman",
+"customer": "national",
+"property": "villa",
+"kwh": 350,
+"water_m3": 6,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 26.25,
+"water": 19.8,
+"vat": 2.3,
+"utility_total": 48.35,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 48.35
+},
+"lines": [
+[
+"northern.electricity.national",
+26.25
+],
+[
+"northern.water.national",
+19.8
+],
+[
+"northern.vat",
+2.3
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Ajman",
+"customer": "national",
+"property": "villa",
+"kwh": 600,
+"water_m3": 10,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 45.0,
+"water": 33.0,
+"vat": 3.9,
+"utility_total": 81.9,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 81.9
+},
+"lines": [
+[
+"northern.electricity.national",
+45.0
+],
+[
+"northern.water.national",
+33.0
+],
+[
+"northern.vat",
+3.9
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Ajman",
+"customer": "national",
+"property": "villa",
+"kwh": 2000,
+"water_m3": 27,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 150.0,
+"water": 89.1,
+"vat": 11.96,
+"utility_total": 251.06,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 251.06
+},
+"lines": [
+[
+"northern.electricity.national",
+150.0
+],
+[
+"northern.water.national",
+89.1
+],
+[
+"northern.vat",
+11.96
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Ajman",
+"customer": "national",
+"property": "villa",
+"kwh": 2001,
+"water_m3": 28,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 150.08,
+"water": 92.4,
+"vat": 12.12,
+"utility_total": 254.6,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 254.6
+},
+"lines": [
+[
+"northern.electricity.national",
+150.08
+],
+[
+"northern.water.national",
+92.4
+],
+[
+"northern.vat",
+12.12
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Ajman",
+"customer": "national",
+"property": "villa",
+"kwh": 4500,
+"water_m3": 55,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 337.5,
+"water": 181.5,
+"vat": 25.95,
+"utility_total": 544.95,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 544.95
+},
+"lines": [
+[
+"northern.electricity.national",
+337.5
+],
+[
+"northern.water.national",
+181.5
+],
+[
+"northern.vat",
+25.95
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Ajman",
+"customer": "national",
+"property": "villa",
+"kwh": 7300.5,
+"water_m3": 56.4,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 547.54,
+"water": 186.12,
+"vat": 36.68,
+"utility_total": 770.34,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 770.34
+},
+"lines": [
+[
+"northern.electricity.national",
+547.54
+],
+[
+"northern.water.national",
+186.12
+],
+[
+"northern.vat",
+36.68
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Ajman",
+"customer": "national",
+"property": "villa",
+"kwh": 12000,
+"water_m3": 180,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 900.0,
+"water": 594.0,
+"vat": 74.7,
+"utility_total": 1568.7,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 1568.7
+},
+"lines": [
+[
+"northern.electricity.national",
+900.0
+],
+[
+"northern.water.national",
+594.0
+],
+[
+"northern.vat",
+74.7
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Umm Al Quwain",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 0,
+"water_m3": 0,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 0.0,
+"water": 0.0,
+"vat": 0.0,
+"utility_total": 0.0,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 0.0
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+0.0
+],
+[
+"northern.water.expatriate",
+0.0
+],
+[
+"northern.electricity.fuel_surcharge",
+0.0
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Umm Al Quwain",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 350,
+"water_m3": 6,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 98.0,
+"water": 46.2,
+"vat": 7.21,
+"utility_total": 151.41,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 151.41
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+80.5
+],
+[
+"northern.water.expatriate",
+46.2
+],
+[
+"northern.electricity.fuel_surcharge",
+17.5
+],
+[
+"northern.vat",
+7.21
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Umm Al Quwain",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 600,
+"water_m3": 10,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 168.0,
+"water": 77.0,
+"vat": 12.25,
+"utility_total": 257.25,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 257.25
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+138.0
+],
+[
+"northern.water.expatriate",
+77.0
+],
+[
+"northern.electricity.fuel_surcharge",
+30.0
+],
+[
+"northern.vat",
+12.25
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Umm Al Quwain",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 2000,
+"water_m3": 27,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 560.0,
+"water": 207.9,
+"vat": 38.4,
+"utility_total": 806.3,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 806.3
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+460.0
+],
+[
+"northern.water.expatriate",
+207.9
+],
+[
+"northern.electricity.fuel_surcharge",
+100.0
+],
+[
+"northern.vat",
+38.4
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Umm Al Quwain",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 2001,
+"water_m3": 28,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 560.33,
+"water": 216.7,
+"vat": 38.85,
+"utility_total": 815.88,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 815.88
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+460.28
+],
+[
+"northern.water.expatriate",
+216.7
+],
+[
+"northern.electricity.fuel_surcharge",
+100.05
+],
+[
+"northern.vat",
+38.85
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Umm Al Quwain",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 4500,
+"water_m3": 55,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 1405.0,
+"water": 454.3,
+"vat": 92.97,
+"utility_total": 1952.27,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 1952.27
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+1180.0
+],
+[
+"northern.water.expatriate",
+454.3
+],
+[
+"northern.electricity.fuel_surcharge",
+225.0
+],
+[
+"northern.vat",
+92.97
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Umm Al Quwain",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 7300.5,
+"water_m3": 56.4,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 2519.22,
+"water": 468.47,
+"vat": 149.38,
+"utility_total": 3137.07,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 3137.07
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+2154.19
+],
+[
+"northern.water.expatriate",
+468.47
+],
+[
+"northern.electricity.fuel_surcharge",
+365.03
+],
+[
+"northern.vat",
+149.38
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Umm Al Quwain",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 12000,
+"water_m3": 180,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 4540.0,
+"water": 1719.3,
+"vat": 312.97,
+"utility_total": 6572.27,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 6572.27
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+3940.0
+],
+[
+"northern.water.expatriate",
+1719.3
+],
+[
+"northern.electricity.fuel_surcharge",
+600.0
+],
+[
+"northern.vat",
+312.97
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Umm Al Quwain",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 0,
+"water_m3": 0,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 0.0,
+"water": 0.0,
+"vat": 0.0,
+"utility_total": 0.0,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 0.0
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+0.0
+],
+[
+"northern.water.expatriate",
+0.0
+],
+[
+"northern.electricity.fuel_surcharge",
+0.0
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Umm Al Quwain",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 350,
+"water_m3": 6,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 98.0,
+"water": 46.2,
+"vat": 7.21,
+"utility_total": 151.41,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 151.41
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+80.5
+],
+[
+"northern.water.expatriate",
+46.2
+],
+[
+"northern.electricity.fuel_surcharge",
+17.5
+],
+[
+"northern.vat",
+7.21
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Umm Al Quwain",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 600,
+"water_m3": 10,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 168.0,
+"water": 77.0,
+"vat": 12.25,
+"utility_total": 257.25,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 257.25
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+138.0
+],
+[
+"northern.water.expatriate",
+77.0
+],
+[
+"northern.electricity.fuel_surcharge",
+30.0
+],
+[
+"northern.vat",
+12.25
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Umm Al Quwain",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 2000,
+"water_m3": 27,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 560.0,
+"water": 207.9,
+"vat": 38.4,
+"utility_total": 806.3,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 806.3
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+460.0
+],
+[
+"northern.water.expatriate",
+207.9
+],
+[
+"northern.electricity.fuel_surcharge",
+100.0
+],
+[
+"northern.vat",
+38.4
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Umm Al Quwain",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 2001,
+"water_m3": 28,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 560.33,
+"water": 216.7,
+"vat": 38.85,
+"utility_total": 815.88,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 815.88
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+460.28
+],
+[
+"northern.water.expatriate",
+216.7
+],
+[
+"northern.electricity.fuel_surcharge",
+100.05
+],
+[
+"northern.vat",
+38.85
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Umm Al Quwain",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 4500,
+"water_m3": 55,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 1405.0,
+"water": 454.3,
+"vat": 92.97,
+"utility_total": 1952.27,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 1952.27
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+1180.0
+],
+[
+"northern.water.expatriate",
+454.3
+],
+[
+"northern.electricity.fuel_surcharge",
+225.0
+],
+[
+"northern.vat",
+92.97
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Umm Al Quwain",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 7300.5,
+"water_m3": 56.4,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 2519.22,
+"water": 468.47,
+"vat": 149.38,
+"utility_total": 3137.07,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 3137.07
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+2154.19
+],
+[
+"northern.water.expatriate",
+468.47
+],
+[
+"northern.electricity.fuel_surcharge",
+365.03
+],
+[
+"northern.vat",
+149.38
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Umm Al Quwain",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 12000,
+"water_m3": 180,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 4540.0,
+"water": 1719.3,
+"vat": 312.97,
+"utility_total": 6572.27,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 6572.27
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+3940.0
+],
+[
+"northern.water.expatriate",
+1719.3
+],
+[
+"northern.electricity.fuel_surcharge",
+600.0
+],
+[
+"northern.vat",
+312.97
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Umm Al Quwain",
+"customer": "national",
+"property": "flat",
+"kwh": 0,
+"water_m3": 0,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 0.0,
+"water": 0.0,
+"vat": 0.0,
+"utility_total": 0.0,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 0.0
+},
+"lines": [
+[
+"northern.electricity.national",
+0.0
+],
+[
+"northern.water.national",
+0.0
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Umm Al Quwain",
+"customer": "national",
+"property": "flat",
+"kwh": 350,
+"water_m3": 6,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 26.25,
+"water": 19.8,
+"vat": 2.3,
+"utility_total": 48.35,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 48.35
+},
+"lines": [
+[
+"northern.electricity.national",
+26.25
+],
+[
+"northern.water.national",
+19.8
+],
+[
+"northern.vat",
+2.3
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Umm Al Quwain",
+"customer": "national",
+"property": "flat",
+"kwh": 600,
+"water_m3": 10,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 45.0,
+"water": 33.0,
+"vat": 3.9,
+"utility_total": 81.9,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 81.9
+},
+"lines": [
+[
+"northern.electricity.national",
+45.0
+],
+[
+"northern.water.national",
+33.0
+],
+[
+"northern.vat",
+3.9
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Umm Al Quwain",
+"customer": "national",
+"property": "flat",
+"kwh": 2000,
+"water_m3": 27,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 150.0,
+"water": 89.1,
+"vat": 11.96,
+"utility_total": 251.06,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 251.06
+},
+"lines": [
+[
+"northern.electricity.national",
+150.0
+],
+[
+"northern.water.national",
+89.1
+],
+[
+"northern.vat",
+11.96
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Umm Al Quwain",
+"customer": "national",
+"property": "flat",
+"kwh": 2001,
+"water_m3": 28,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 150.08,
+"water": 92.4,
+"vat": 12.12,
+"utility_total": 254.6,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 254.6
+},
+"lines": [
+[
+"northern.electricity.national",
+150.08
+],
+[
+"northern.water.national",
+92.4
+],
+[
+"northern.vat",
+12.12
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Umm Al Quwain",
+"customer": "national",
+"property": "flat",
+"kwh": 4500,
+"water_m3": 55,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 337.5,
+"water": 181.5,
+"vat": 25.95,
+"utility_total": 544.95,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 544.95
+},
+"lines": [
+[
+"northern.electricity.national",
+337.5
+],
+[
+"northern.water.national",
+181.5
+],
+[
+"northern.vat",
+25.95
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Umm Al Quwain",
+"customer": "national",
+"property": "flat",
+"kwh": 7300.5,
+"water_m3": 56.4,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 547.54,
+"water": 186.12,
+"vat": 36.68,
+"utility_total": 770.34,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 770.34
+},
+"lines": [
+[
+"northern.electricity.national",
+547.54
+],
+[
+"northern.water.national",
+186.12
+],
+[
+"northern.vat",
+36.68
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Umm Al Quwain",
+"customer": "national",
+"property": "flat",
+"kwh": 12000,
+"water_m3": 180,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 900.0,
+"water": 594.0,
+"vat": 74.7,
+"utility_total": 1568.7,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 1568.7
+},
+"lines": [
+[
+"northern.electricity.national",
+900.0
+],
+[
+"northern.water.national",
+594.0
+],
+[
+"northern.vat",
+74.7
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Umm Al Quwain",
+"customer": "national",
+"property": "villa",
+"kwh": 0,
+"water_m3": 0,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 0.0,
+"water": 0.0,
+"vat": 0.0,
+"utility_total": 0.0,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 0.0
+},
+"lines": [
+[
+"northern.electricity.national",
+0.0
+],
+[
+"northern.water.national",
+0.0
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Umm Al Quwain",
+"customer": "national",
+"property": "villa",
+"kwh": 350,
+"water_m3": 6,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 26.25,
+"water": 19.8,
+"vat": 2.3,
+"utility_total": 48.35,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 48.35
+},
+"lines": [
+[
+"northern.electricity.national",
+26.25
+],
+[
+"northern.water.national",
+19.8
+],
+[
+"northern.vat",
+2.3
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Umm Al Quwain",
+"customer": "national",
+"property": "villa",
+"kwh": 600,
+"water_m3": 10,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 45.0,
+"water": 33.0,
+"vat": 3.9,
+"utility_total": 81.9,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 81.9
+},
+"lines": [
+[
+"northern.electricity.national",
+45.0
+],
+[
+"northern.water.national",
+33.0
+],
+[
+"northern.vat",
+3.9
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Umm Al Quwain",
+"customer": "national",
+"property": "villa",
+"kwh": 2000,
+"water_m3": 27,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 150.0,
+"water": 89.1,
+"vat": 11.96,
+"utility_total": 251.06,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 251.06
+},
+"lines": [
+[
+"northern.electricity.national",
+150.0
+],
+[
+"northern.water.national",
+89.1
+],
+[
+"northern.vat",
+11.96
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Umm Al Quwain",
+"customer": "national",
+"property": "villa",
+"kwh": 2001,
+"water_m3": 28,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 150.08,
+"water": 92.4,
+"vat": 12.12,
+"utility_total": 254.6,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 254.6
+},
+"lines": [
+[
+"northern.electricity.national",
+150.08
+],
+[
+"northern.water.national",
+92.4
+],
+[
+"northern.vat",
+12.12
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Umm Al Quwain",
+"customer": "national",
+"property": "villa",
+"kwh": 4500,
+"water_m3": 55,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 337.5,
+"water": 181.5,
+"vat": 25.95,
+"utility_total": 544.95,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 544.95
+},
+"lines": [
+[
+"northern.electricity.national",
+337.5
+],
+[
+"northern.water.national",
+181.5
+],
+[
+"northern.vat",
+25.95
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Umm Al Quwain",
+"customer": "national",
+"property": "villa",
+"kwh": 7300.5,
+"water_m3": 56.4,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 547.54,
+"water": 186.12,
+"vat": 36.68,
+"utility_total": 770.34,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 770.34
+},
+"lines": [
+[
+"northern.electricity.national",
+547.54
+],
+[
+"northern.water.national",
+186.12
+],
+[
+"northern.vat",
+36.68
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Umm Al Quwain",
+"customer": "national",
+"property": "villa",
+"kwh": 12000,
+"water_m3": 180,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 900.0,
+"water": 594.0,
+"vat": 74.7,
+"utility_total": 1568.7,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 1568.7
+},
+"lines": [
+[
+"northern.electricity.national",
+900.0
+],
+[
+"northern.water.national",
+594.0
+],
+[
+"northern.vat",
+74.7
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Ras Al Khaimah",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 0,
+"water_m3": 0,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 0.0,
+"water": 0.0,
+"vat": 0.0,
+"utility_total": 0.0,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 0.0
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+0.0
+],
+[
+"northern.water.expatriate",
+0.0
+],
+[
+"northern.electricity.fuel_surcharge",
+0.0
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Ras Al Khaimah",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 350,
+"water_m3": 6,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 98.0,
+"water": 46.2,
+"vat": 7.21,
+"utility_total": 151.41,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 151.41
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+80.5
+],
+[
+"northern.water.expatriate",
+46.2
+],
+[
+"northern.electricity.fuel_surcharge",
+17.5
+],
+[
+"northern.vat",
+7.21
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Ras Al Khaimah",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 600,
+"water_m3": 10,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 168.0,
+"water": 77.0,
+"vat": 12.25,
+"utility_total": 257.25,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 257.25
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+138.0
+],
+[
+"northern.water.expatriate",
+77.0
+],
+[
+"northern.electricity.fuel_surcharge",
+30.0
+],
+[
+"northern.vat",
+12.25
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Ras Al Khaimah",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 2000,
+"water_m3": 27,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 560.0,
+"water": 207.9,
+"vat": 38.4,
+"utility_total": 806.3,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 806.3
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+460.0
+],
+[
+"northern.water.expatriate",
+207.9
+],
+[
+"northern.electricity.fuel_surcharge",
+100.0
+],
+[
+"northern.vat",
+38.4
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Ras Al Khaimah",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 2001,
+"water_m3": 28,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 560.33,
+"water": 216.7,
+"vat": 38.85,
+"utility_total": 815.88,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 815.88
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+460.28
+],
+[
+"northern.water.expatriate",
+216.7
+],
+[
+"northern.electricity.fuel_surcharge",
+100.05
+],
+[
+"northern.vat",
+38.85
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Ras Al Khaimah",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 4500,
+"water_m3": 55,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 1405.0,
+"water": 454.3,
+"vat": 92.97,
+"utility_total": 1952.27,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 1952.27
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+1180.0
+],
+[
+"northern.water.expatriate",
+454.3
+],
+[
+"northern.electricity.fuel_surcharge",
+225.0
+],
+[
+"northern.vat",
+92.97
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Ras Al Khaimah",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 7300.5,
+"water_m3": 56.4,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 2519.22,
+"water": 468.47,
+"vat": 149.38,
+"utility_total": 3137.07,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 3137.07
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+2154.19
+],
+[
+"northern.water.expatriate",
+468.47
+],
+[
+"northern.electricity.fuel_surcharge",
+365.03
+],
+[
+"northern.vat",
+149.38
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Ras Al Khaimah",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 12000,
+"water_m3": 180,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 4540.0,
+"water": 1719.3,
+"vat": 312.97,
+"utility_total": 6572.27,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 6572.27
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+3940.0
+],
+[
+"northern.water.expatriate",
+1719.3
+],
+[
+"northern.electricity.fuel_surcharge",
+600.0
+],
+[
+"northern.vat",
+312.97
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Ras Al Khaimah",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 0,
+"water_m3": 0,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 0.0,
+"water": 0.0,
+"vat": 0.0,
+"utility_total": 0.0,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 0.0
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+0.0
+],
+[
+"northern.water.expatriate",
+0.0
+],
+[
+"northern.electricity.fuel_surcharge",
+0.0
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Ras Al Khaimah",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 350,
+"water_m3": 6,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 98.0,
+"water": 46.2,
+"vat": 7.21,
+"utility_total": 151.41,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 151.41
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+80.5
+],
+[
+"northern.water.expatriate",
+46.2
+],
+[
+"northern.electricity.fuel_surcharge",
+17.5
+],
+[
+"northern.vat",
+7.21
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Ras Al Khaimah",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 600,
+"water_m3": 10,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 168.0,
+"water": 77.0,
+"vat": 12.25,
+"utility_total": 257.25,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 257.25
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+138.0
+],
+[
+"northern.water.expatriate",
+77.0
+],
+[
+"northern.electricity.fuel_surcharge",
+30.0
+],
+[
+"northern.vat",
+12.25
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Ras Al Khaimah",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 2000,
+"water_m3": 27,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 560.0,
+"water": 207.9,
+"vat": 38.4,
+"utility_total": 806.3,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 806.3
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+460.0
+],
+[
+"northern.water.expatriate",
+207.9
+],
+[
+"northern.electricity.fuel_surcharge",
+100.0
+],
+[
+"northern.vat",
+38.4
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Ras Al Khaimah",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 2001,
+"water_m3": 28,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 560.33,
+"water": 216.7,
+"vat": 38.85,
+"utility_total": 815.88,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 815.88
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+460.28
+],
+[
+"northern.water.expatriate",
+216.7
+],
+[
+"northern.electricity.fuel_surcharge",
+100.05
+],
+[
+"northern.vat",
+38.85
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Ras Al Khaimah",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 4500,
+"water_m3": 55,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 1405.0,
+"water": 454.3,
+"vat": 92.97,
+"utility_total": 1952.27,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 1952.27
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+1180.0
+],
+[
+"northern.water.expatriate",
+454.3
+],
+[
+"northern.electricity.fuel_surcharge",
+225.0
+],
+[
+"northern.vat",
+92.97
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Ras Al Khaimah",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 7300.5,
+"water_m3": 56.4,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 2519.22,
+"water": 468.47,
+"vat": 149.38,
+"utility_total": 3137.07,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 3137.07
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+2154.19
+],
+[
+"northern.water.expatriate",
+468.47
+],
+[
+"northern.electricity.fuel_surcharge",
+365.03
+],
+[
+"northern.vat",
+149.38
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Ras Al Khaimah",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 12000,
+"water_m3": 180,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 4540.0,
+"water": 1719.3,
+"vat": 312.97,
+"utility_total": 6572.27,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 6572.27
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+3940.0
+],
+[
+"northern.water.expatriate",
+1719.3
+],
+[
+"northern.electricity.fuel_surcharge",
+600.0
+],
+[
+"northern.vat",
+312.97
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Ras Al Khaimah",
+"customer": "national",
+"property": "flat",
+"kwh": 0,
+"water_m3": 0,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 0.0,
+"water": 0.0,
+"vat": 0.0,
+"utility_total": 0.0,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 0.0
+},
+"lines": [
+[
+"northern.electricity.national",
+0.0
+],
+[
+"northern.water.national",
+0.0
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Ras Al Khaimah",
+"customer": "national",
+"property": "flat",
+"kwh": 350,
+"water_m3": 6,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 26.25,
+"water": 19.8,
+"vat": 2.3,
+"utility_total": 48.35,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 48.35
+},
+"lines": [
+[
+"northern.electricity.national",
+26.25
+],
+[
+"northern.water.national",
+19.8
+],
+[
+"northern.vat",
+2.3
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Ras Al Khaimah",
+"customer": "national",
+"property": "flat",
+"kwh": 600,
+"water_m3": 10,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 45.0,
+"water": 33.0,
+"vat": 3.9,
+"utility_total": 81.9,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 81.9
+},
+"lines": [
+[
+"northern.electricity.national",
+45.0
+],
+[
+"northern.water.national",
+33.0
+],
+[
+"northern.vat",
+3.9
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Ras Al Khaimah",
+"customer": "national",
+"property": "flat",
+"kwh": 2000,
+"water_m3": 27,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 150.0,
+"water": 89.1,
+"vat": 11.96,
+"utility_total": 251.06,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 251.06
+},
+"lines": [
+[
+"northern.electricity.national",
+150.0
+],
+[
+"northern.water.national",
+89.1
+],
+[
+"northern.vat",
+11.96
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Ras Al Khaimah",
+"customer": "national",
+"property": "flat",
+"kwh": 2001,
+"water_m3": 28,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 150.08,
+"water": 92.4,
+"vat": 12.12,
+"utility_total": 254.6,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 254.6
+},
+"lines": [
+[
+"northern.electricity.national",
+150.08
+],
+[
+"northern.water.national",
+92.4
+],
+[
+"northern.vat",
+12.12
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Ras Al Khaimah",
+"customer": "national",
+"property": "flat",
+"kwh": 4500,
+"water_m3": 55,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 337.5,
+"water": 181.5,
+"vat": 25.95,
+"utility_total": 544.95,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 544.95
+},
+"lines": [
+[
+"northern.electricity.national",
+337.5
+],
+[
+"northern.water.national",
+181.5
+],
+[
+"northern.vat",
+25.95
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Ras Al Khaimah",
+"customer": "national",
+"property": "flat",
+"kwh": 7300.5,
+"water_m3": 56.4,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 547.54,
+"water": 186.12,
+"vat": 36.68,
+"utility_total": 770.34,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 770.34
+},
+"lines": [
+[
+"northern.electricity.national",
+547.54
+],
+[
+"northern.water.national",
+186.12
+],
+[
+"northern.vat",
+36.68
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Ras Al Khaimah",
+"customer": "national",
+"property": "flat",
+"kwh": 12000,
+"water_m3": 180,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 900.0,
+"water": 594.0,
+"vat": 74.7,
+"utility_total": 1568.7,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 1568.7
+},
+"lines": [
+[
+"northern.electricity.national",
+900.0
+],
+[
+"northern.water.national",
+594.0
+],
+[
+"northern.vat",
+74.7
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Ras Al Khaimah",
+"customer": "national",
+"property": "villa",
+"kwh": 0,
+"water_m3": 0,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 0.0,
+"water": 0.0,
+"vat": 0.0,
+"utility_total": 0.0,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 0.0
+},
+"lines": [
+[
+"northern.electricity.national",
+0.0
+],
+[
+"northern.water.national",
+0.0
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Ras Al Khaimah",
+"customer": "national",
+"property": "villa",
+"kwh": 350,
+"water_m3": 6,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 26.25,
+"water": 19.8,
+"vat": 2.3,
+"utility_total": 48.35,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 48.35
+},
+"lines": [
+[
+"northern.electricity.national",
+26.25
+],
+[
+"northern.water.national",
+19.8
+],
+[
+"northern.vat",
+2.3
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Ras Al Khaimah",
+"customer": "national",
+"property": "villa",
+"kwh": 600,
+"water_m3": 10,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 45.0,
+"water": 33.0,
+"vat": 3.9,
+"utility_total": 81.9,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 81.9
+},
+"lines": [
+[
+"northern.electricity.national",
+45.0
+],
+[
+"northern.water.national",
+33.0
+],
+[
+"northern.vat",
+3.9
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Ras Al Khaimah",
+"customer": "national",
+"property": "villa",
+"kwh": 2000,
+"water_m3": 27,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 150.0,
+"water": 89.1,
+"vat": 11.96,
+"utility_total": 251.06,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 251.06
+},
+"lines": [
+[
+"northern.electricity.national",
+150.0
+],
+[
+"northern.water.national",
+89.1
+],
+[
+"northern.vat",
+11.96
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Ras Al Khaimah",
+"customer": "national",
+"property": "villa",
+"kwh": 2001,
+"water_m3": 28,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 150.08,
+"water": 92.4,
+"vat": 12.12,
+"utility_total": 254.6,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 254.6
+},
+"lines": [
+[
+"northern.electricity.national",
+150.08
+],
+[
+"northern.water.national",
+92.4
+],
+[
+"northern.vat",
+12.12
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Ras Al Khaimah",
+"customer": "national",
+"property": "villa",
+"kwh": 4500,
+"water_m3": 55,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 337.5,
+"water": 181.5,
+"vat": 25.95,
+"utility_total": 544.95,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 544.95
+},
+"lines": [
+[
+"northern.electricity.national",
+337.5
+],
+[
+"northern.water.national",
+181.5
+],
+[
+"northern.vat",
+25.95
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Ras Al Khaimah",
+"customer": "national",
+"property": "villa",
+"kwh": 7300.5,
+"water_m3": 56.4,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 547.54,
+"water": 186.12,
+"vat": 36.68,
+"utility_total": 770.34,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 770.34
+},
+"lines": [
+[
+"northern.electricity.national",
+547.54
+],
+[
+"northern.water.national",
+186.12
+],
+[
+"northern.vat",
+36.68
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Ras Al Khaimah",
+"customer": "national",
+"property": "villa",
+"kwh": 12000,
+"water_m3": 180,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 900.0,
+"water": 594.0,
+"vat": 74.7,
+"utility_total": 1568.7,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 1568.7
+},
+"lines": [
+[
+"northern.electricity.national",
+900.0
+],
+[
+"northern.water.national",
+594.0
+],
+[
+"northern.vat",
+74.7
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Fujairah",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 0,
+"water_m3": 0,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 0.0,
+"water": 0.0,
+"vat": 0.0,
+"utility_total": 0.0,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 0.0
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+0.0
+],
+[
+"northern.water.expatriate",
+0.0
+],
+[
+"northern.electricity.fuel_surcharge",
+0.0
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Fujairah",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 350,
+"water_m3": 6,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 98.0,
+"water": 46.2,
+"vat": 7.21,
+"utility_total": 151.41,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 151.41
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+80.5
+],
+[
+"northern.water.expatriate",
+46.2
+],
+[
+"northern.electricity.fuel_surcharge",
+17.5
+],
+[
+"northern.vat",
+7.21
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Fujairah",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 600,
+"water_m3": 10,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 168.0,
+"water": 77.0,
+"vat": 12.25,
+"utility_total": 257.25,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 257.25
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+138.0
+],
+[
+"northern.water.expatriate",
+77.0
+],
+[
+"northern.electricity.fuel_surcharge",
+30.0
+],
+[
+"northern.vat",
+12.25
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Fujairah",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 2000,
+"water_m3": 27,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 560.0,
+"water": 207.9,
+"vat": 38.4,
+"utility_total": 806.3,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 806.3
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+460.0
+],
+[
+"northern.water.expatriate",
+207.9
+],
+[
+"northern.electricity.fuel_surcharge",
+100.0
+],
+[
+"northern.vat",
+38.4
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Fujairah",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 2001,
+"water_m3": 28,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 560.33,
+"water": 216.7,
+"vat": 38.85,
+"utility_total": 815.88,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 815.88
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+460.28
+],
+[
+"northern.water.expatriate",
+216.7
+],
+[
+"northern.electricity.fuel_surcharge",
+100.05
+],
+[
+"northern.vat",
+38.85
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Fujairah",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 4500,
+"water_m3": 55,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 1405.0,
+"water": 454.3,
+"vat": 92.97,
+"utility_total": 1952.27,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 1952.27
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+1180.0
+],
+[
+"northern.water.expatriate",
+454.3
+],
+[
+"northern.electricity.fuel_surcharge",
+225.0
+],
+[
+"northern.vat",
+92.97
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Fujairah",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 7300.5,
+"water_m3": 56.4,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 2519.22,
+"water": 468.47,
+"vat": 149.38,
+"utility_total": 3137.07,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 3137.07
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+2154.19
+],
+[
+"northern.water.expatriate",
+468.47
+],
+[
+"northern.electricity.fuel_surcharge",
+365.03
+],
+[
+"northern.vat",
+149.38
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Fujairah",
+"customer": "expatriate",
+"property": "flat",
+"kwh": 12000,
+"water_m3": 180,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 4540.0,
+"water": 1719.3,
+"vat": 312.97,
+"utility_total": 6572.27,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 6572.27
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+3940.0
+],
+[
+"northern.water.expatriate",
+1719.3
+],
+[
+"northern.electricity.fuel_surcharge",
+600.0
+],
+[
+"northern.vat",
+312.97
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Fujairah",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 0,
+"water_m3": 0,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 0.0,
+"water": 0.0,
+"vat": 0.0,
+"utility_total": 0.0,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 0.0
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+0.0
+],
+[
+"northern.water.expatriate",
+0.0
+],
+[
+"northern.electricity.fuel_surcharge",
+0.0
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Fujairah",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 350,
+"water_m3": 6,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 98.0,
+"water": 46.2,
+"vat": 7.21,
+"utility_total": 151.41,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 151.41
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+80.5
+],
+[
+"northern.water.expatriate",
+46.2
+],
+[
+"northern.electricity.fuel_surcharge",
+17.5
+],
+[
+"northern.vat",
+7.21
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Fujairah",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 600,
+"water_m3": 10,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 168.0,
+"water": 77.0,
+"vat": 12.25,
+"utility_total": 257.25,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 257.25
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+138.0
+],
+[
+"northern.water.expatriate",
+77.0
+],
+[
+"northern.electricity.fuel_surcharge",
+30.0
+],
+[
+"northern.vat",
+12.25
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Fujairah",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 2000,
+"water_m3": 27,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 560.0,
+"water": 207.9,
+"vat": 38.4,
+"utility_total": 806.3,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 806.3
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+460.0
+],
+[
+"northern.water.expatriate",
+207.9
+],
+[
+"northern.electricity.fuel_surcharge",
+100.0
+],
+[
+"northern.vat",
+38.4
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Fujairah",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 2001,
+"water_m3": 28,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 560.33,
+"water": 216.7,
+"vat": 38.85,
+"utility_total": 815.88,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 815.88
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+460.28
+],
+[
+"northern.water.expatriate",
+216.7
+],
+[
+"northern.electricity.fuel_surcharge",
+100.05
+],
+[
+"northern.vat",
+38.85
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Fujairah",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 4500,
+"water_m3": 55,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 1405.0,
+"water": 454.3,
+"vat": 92.97,
+"utility_total": 1952.27,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 1952.27
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+1180.0
+],
+[
+"northern.water.expatriate",
+454.3
+],
+[
+"northern.electricity.fuel_surcharge",
+225.0
+],
+[
+"northern.vat",
+92.97
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Fujairah",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 7300.5,
+"water_m3": 56.4,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 2519.22,
+"water": 468.47,
+"vat": 149.38,
+"utility_total": 3137.07,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 3137.07
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+2154.19
+],
+[
+"northern.water.expatriate",
+468.47
+],
+[
+"northern.electricity.fuel_surcharge",
+365.03
+],
+[
+"northern.vat",
+149.38
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Fujairah",
+"customer": "expatriate",
+"property": "villa",
+"kwh": 12000,
+"water_m3": 180,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 4540.0,
+"water": 1719.3,
+"vat": 312.97,
+"utility_total": 6572.27,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 6572.27
+},
+"lines": [
+[
+"northern.electricity.expatriate",
+3940.0
+],
+[
+"northern.water.expatriate",
+1719.3
+],
+[
+"northern.electricity.fuel_surcharge",
+600.0
+],
+[
+"northern.vat",
+312.97
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Fujairah",
+"customer": "national",
+"property": "flat",
+"kwh": 0,
+"water_m3": 0,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 0.0,
+"water": 0.0,
+"vat": 0.0,
+"utility_total": 0.0,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 0.0
+},
+"lines": [
+[
+"northern.electricity.national",
+0.0
+],
+[
+"northern.water.national",
+0.0
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Fujairah",
+"customer": "national",
+"property": "flat",
+"kwh": 350,
+"water_m3": 6,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 26.25,
+"water": 19.8,
+"vat": 2.3,
+"utility_total": 48.35,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 48.35
+},
+"lines": [
+[
+"northern.electricity.national",
+26.25
+],
+[
+"northern.water.national",
+19.8
+],
+[
+"northern.vat",
+2.3
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Fujairah",
+"customer": "national",
+"property": "flat",
+"kwh": 600,
+"water_m3": 10,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 45.0,
+"water": 33.0,
+"vat": 3.9,
+"utility_total": 81.9,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 81.9
+},
+"lines": [
+[
+"northern.electricity.national",
+45.0
+],
+[
+"northern.water.national",
+33.0
+],
+[
+"northern.vat",
+3.9
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Fujairah",
+"customer": "national",
+"property": "flat",
+"kwh": 2000,
+"water_m3": 27,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 150.0,
+"water": 89.1,
+"vat": 11.96,
+"utility_total": 251.06,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 251.06
+},
+"lines": [
+[
+"northern.electricity.national",
+150.0
+],
+[
+"northern.water.national",
+89.1
+],
+[
+"northern.vat",
+11.96
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Fujairah",
+"customer": "national",
+"property": "flat",
+"kwh": 2001,
+"water_m3": 28,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 150.08,
+"water": 92.4,
+"vat": 12.12,
+"utility_total": 254.6,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 254.6
+},
+"lines": [
+[
+"northern.electricity.national",
+150.08
+],
+[
+"northern.water.national",
+92.4
+],
+[
+"northern.vat",
+12.12
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Fujairah",
+"customer": "national",
+"property": "flat",
+"kwh": 4500,
+"water_m3": 55,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 337.5,
+"water": 181.5,
+"vat": 25.95,
+"utility_total": 544.95,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 544.95
+},
+"lines": [
+[
+"northern.electricity.national",
+337.5
+],
+[
+"northern.water.national",
+181.5
+],
+[
+"northern.vat",
+25.95
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Fujairah",
+"customer": "national",
+"property": "flat",
+"kwh": 7300.5,
+"water_m3": 56.4,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 547.54,
+"water": 186.12,
+"vat": 36.68,
+"utility_total": 770.34,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 770.34
+},
+"lines": [
+[
+"northern.electricity.national",
+547.54
+],
+[
+"northern.water.national",
+186.12
+],
+[
+"northern.vat",
+36.68
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Fujairah",
+"customer": "national",
+"property": "flat",
+"kwh": 12000,
+"water_m3": 180,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 900.0,
+"water": 594.0,
+"vat": 74.7,
+"utility_total": 1568.7,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 1568.7
+},
+"lines": [
+[
+"northern.electricity.national",
+900.0
+],
+[
+"northern.water.national",
+594.0
+],
+[
+"northern.vat",
+74.7
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Fujairah",
+"customer": "national",
+"property": "villa",
+"kwh": 0,
+"water_m3": 0,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 0.0,
+"water": 0.0,
+"vat": 0.0,
+"utility_total": 0.0,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 0.0
+},
+"lines": [
+[
+"northern.electricity.national",
+0.0
+],
+[
+"northern.water.national",
+0.0
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Fujairah",
+"customer": "national",
+"property": "villa",
+"kwh": 350,
+"water_m3": 6,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 26.25,
+"water": 19.8,
+"vat": 2.3,
+"utility_total": 48.35,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 48.35
+},
+"lines": [
+[
+"northern.electricity.national",
+26.25
+],
+[
+"northern.water.national",
+19.8
+],
+[
+"northern.vat",
+2.3
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Fujairah",
+"customer": "national",
+"property": "villa",
+"kwh": 600,
+"water_m3": 10,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 45.0,
+"water": 33.0,
+"vat": 3.9,
+"utility_total": 81.9,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 81.9
+},
+"lines": [
+[
+"northern.electricity.national",
+45.0
+],
+[
+"northern.water.national",
+33.0
+],
+[
+"northern.vat",
+3.9
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Fujairah",
+"customer": "national",
+"property": "villa",
+"kwh": 2000,
+"water_m3": 27,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 150.0,
+"water": 89.1,
+"vat": 11.96,
+"utility_total": 251.06,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 251.06
+},
+"lines": [
+[
+"northern.electricity.national",
+150.0
+],
+[
+"northern.water.national",
+89.1
+],
+[
+"northern.vat",
+11.96
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Fujairah",
+"customer": "national",
+"property": "villa",
+"kwh": 2001,
+"water_m3": 28,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 150.08,
+"water": 92.4,
+"vat": 12.12,
+"utility_total": 254.6,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 254.6
+},
+"lines": [
+[
+"northern.electricity.national",
+150.08
+],
+[
+"northern.water.national",
+92.4
+],
+[
+"northern.vat",
+12.12
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Fujairah",
+"customer": "national",
+"property": "villa",
+"kwh": 4500,
+"water_m3": 55,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 337.5,
+"water": 181.5,
+"vat": 25.95,
+"utility_total": 544.95,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 544.95
+},
+"lines": [
+[
+"northern.electricity.national",
+337.5
+],
+[
+"northern.water.national",
+181.5
+],
+[
+"northern.vat",
+25.95
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Fujairah",
+"customer": "national",
+"property": "villa",
+"kwh": 7300.5,
+"water_m3": 56.4,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 547.54,
+"water": 186.12,
+"vat": 36.68,
+"utility_total": 770.34,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 770.34
+},
+"lines": [
+[
+"northern.electricity.national",
+547.54
+],
+[
+"northern.water.national",
+186.12
+],
+[
+"northern.vat",
+36.68
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Fujairah",
+"customer": "national",
+"property": "villa",
+"kwh": 12000,
+"water_m3": 180,
+"on": "2026-12-23"
+},
+"result": {
+"electricity": 900.0,
+"water": 594.0,
+"vat": 74.7,
+"utility_total": 1568.7,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 1568.7
+},
+"lines": [
+[
+"northern.electricity.national",
+900.0
+],
+[
+"northern.water.national",
+594.0
+],
+[
+"northern.vat",
+74.7
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2014-06-01"
+},
+"result": {
+"electricity": 390.0,
+"water": 68.2,
+"vat": 0.0,
+"utility_total": 458.2,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 458.2
+},
+"lines": [
+[
+"abudhabi.electricity.expatriate.any",
+390.0
+],
+[
+"abudhabi.water.expatriate.any",
+68.2
+]
+],
+"notes": 1
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2014-06-01",
+"customer": "national",
+"property": "villa"
+},
+"result": {
+"electricity": 130.0,
+"water": 0.0,
+"vat": 0.0,
+"utility_total": 130.0,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 130.0
+},
+"lines": [
+[
+"abudhabi.electricity.national.any",
+130.0
+],
+[
+"abudhabi.water.national.any",
+0.0
+]
+],
+"notes": 1
+},
+{
+"input": {
+"emirate": "Dubai",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2014-06-01"
+},
+"error": true
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2015-06-01"
+},
+"result": {
+"electricity": 762.0,
+"water": 223.95,
+"vat": 0.0,
+"utility_total": 985.95,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 985.95
+},
+"lines": [
+[
+"abudhabi.electricity.expatriate.flat",
+762.0
+],
+[
+"abudhabi.water.expatriate.flat",
+223.95
+]
+],
+"notes": 1
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2015-06-01",
+"customer": "national",
+"property": "villa"
+},
+"result": {
+"electricity": 130.0,
+"water": 52.7,
+"vat": 0.0,
+"utility_total": 182.7,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 182.7
+},
+"lines": [
+[
+"abudhabi.electricity.national.villa",
+130.0
+],
+[
+"abudhabi.water.national.villa",
+52.7
+]
+],
+"notes": 1
+},
+{
+"input": {
+"emirate": "Dubai",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2015-06-01"
+},
+"error": true
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2016-06-01"
+},
+"result": {
+"electricity": 762.0,
+"water": 230.45,
+"vat": 0.0,
+"utility_total": 992.45,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 992.45
+},
+"lines": [
+[
+"abudhabi.electricity.expatriate.flat",
+762.0
+],
+[
+"abudhabi.water.expatriate.flat",
+230.45
+]
+],
+"notes": 1
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2016-06-01",
+"customer": "national",
+"property": "villa"
+},
+"result": {
+"electricity": 130.0,
+"water": 52.7,
+"vat": 0.0,
+"utility_total": 182.7,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 182.7
+},
+"lines": [
+[
+"abudhabi.electricity.national.villa",
+130.0
+],
+[
+"abudhabi.water.national.villa",
+52.7
+]
+],
+"notes": 1
+},
+{
+"input": {
+"emirate": "Dubai",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2016-06-01"
+},
+"error": true
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2017-06-01"
+},
+"result": {
+"electricity": 770.8,
+"water": 268.74,
+"vat": 0.0,
+"utility_total": 1039.54,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 1039.54
+},
+"lines": [
+[
+"abudhabi.electricity.expatriate.flat",
+770.8
+],
+[
+"abudhabi.water.expatriate.flat",
+268.74
+]
+],
+"notes": 1
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2017-06-01",
+"customer": "national",
+"property": "villa"
+},
+"result": {
+"electricity": 174.2,
+"water": 64.79,
+"vat": 0.0,
+"utility_total": 238.99,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 238.99
+},
+"lines": [
+[
+"abudhabi.electricity.national.villa",
+174.2
+],
+[
+"abudhabi.water.national.villa",
+64.79
+]
+],
+"notes": 1
+},
+{
+"input": {
+"emirate": "Dubai",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2017-06-01"
+},
+"error": true
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2018-01-01"
+},
+"result": {
+"electricity": 770.8,
+"water": 268.74,
+"vat": 0.0,
+"utility_total": 1039.54,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 1039.54
+},
+"lines": [
+[
+"abudhabi.electricity.expatriate.flat",
+770.8
+],
+[
+"abudhabi.water.expatriate.flat",
+268.74
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2018-01-01",
+"customer": "national",
+"property": "villa"
+},
+"result": {
+"electricity": 174.2,
+"water": 64.79,
+"vat": 0.0,
+"utility_total": 238.99,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 238.99
+},
+"lines": [
+[
+"abudhabi.electricity.national.villa",
+174.2
+],
+[
+"abudhabi.water.national.villa",
+64.79
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Dubai",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2018-01-01"
+},
+"error": true
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2019-12-31"
+},
+"result": {
+"electricity": 770.8,
+"water": 268.74,
+"vat": 0.0,
+"utility_total": 1039.54,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 1039.54
+},
+"lines": [
+[
+"abudhabi.electricity.expatriate.flat",
+770.8
+],
+[
+"abudhabi.water.expatriate.flat",
+268.74
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2019-12-31",
+"customer": "national",
+"property": "villa"
+},
+"result": {
+"electricity": 174.2,
+"water": 64.79,
+"vat": 0.0,
+"utility_total": 238.99,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 238.99
+},
+"lines": [
+[
+"abudhabi.electricity.national.villa",
+174.2
+],
+[
+"abudhabi.water.national.villa",
+64.79
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Dubai",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2019-12-31"
+},
+"result": {
+"electricity": 797.0,
+"water": 283.67,
+"vat": 54.03,
+"utility_total": 1134.7,
+"sewerage": 68.19,
+"municipality_fee": 0.0,
+"total": 1202.89
+},
+"lines": [
+[
+"dubai.electricity",
+628.0
+],
+[
+"dubai.water",
+242.76
+],
+[
+"dubai.electricity.fuel_surcharge",
+169.0
+],
+[
+"dubai.water.fuel_surcharge",
+40.91
+],
+[
+"dubai.vat",
+54.03
+],
+[
+"dubai.sewerage",
+68.19
+]
+],
+"notes": 0
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2021-03-01"
+},
+"result": {
+"electricity": 770.8,
+"water": 268.74,
+"vat": 0.0,
+"utility_total": 1039.54,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 1039.54
+},
+"lines": [
+[
+"abudhabi.electricity.expatriate.flat",
+770.8
+],
+[
+"abudhabi.water.expatriate.flat",
+268.74
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2021-03-01",
+"customer": "national",
+"property": "villa"
+},
+"result": {
+"electricity": 174.2,
+"water": 64.79,
+"vat": 0.0,
+"utility_total": 238.99,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 238.99
+},
+"lines": [
+[
+"abudhabi.electricity.national.villa",
+174.2
+],
+[
+"abudhabi.water.national.villa",
+64.79
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Dubai",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2021-03-01"
+},
+"result": {
+"electricity": 758.0,
+"water": 270.04,
+"vat": 51.4,
+"utility_total": 1079.44,
+"sewerage": 68.19,
+"municipality_fee": 0.0,
+"total": 1147.63
+},
+"lines": [
+[
+"dubai.electricity",
+628.0
+],
+[
+"dubai.water",
+242.76
+],
+[
+"dubai.electricity.fuel_surcharge",
+130.0
+],
+[
+"dubai.water.fuel_surcharge",
+27.28
+],
+[
+"dubai.vat",
+51.4
+],
+[
+"dubai.sewerage",
+68.19
+]
+],
+"notes": 0
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2023-01-01"
+},
+"result": {
+"electricity": 770.8,
+"water": 268.74,
+"vat": 0.0,
+"utility_total": 1039.54,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 1039.54
+},
+"lines": [
+[
+"abudhabi.electricity.expatriate.flat",
+770.8
+],
+[
+"abudhabi.water.expatriate.flat",
+268.74
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2023-01-01",
+"customer": "national",
+"property": "villa"
+},
+"result": {
+"electricity": 174.2,
+"water": 64.79,
+"vat": 0.0,
+"utility_total": 238.99,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 238.99
+},
+"lines": [
+[
+"abudhabi.electricity.national.villa",
+174.2
+],
+[
+"abudhabi.water.national.villa",
+64.79
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Dubai",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2023-01-01"
+},
+"result": {
+"electricity": 784.0,
+"water": 276.86,
+"vat": 53.04,
+"utility_total": 1113.9,
+"sewerage": 68.19,
+"municipality_fee": 0.0,
+"total": 1182.09
+},
+"lines": [
+[
+"dubai.electricity",
+628.0
+],
+[
+"dubai.water",
+242.76
+],
+[
+"dubai.electricity.fuel_surcharge",
+156.0
+],
+[
+"dubai.water.fuel_surcharge",
+34.1
+],
+[
+"dubai.vat",
+53.04
+],
+[
+"dubai.sewerage",
+68.19
+]
+],
+"notes": 0
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2025-02-28"
+},
+"result": {
+"electricity": 770.8,
+"water": 268.74,
+"vat": 0.0,
+"utility_total": 1039.54,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 1039.54
+},
+"lines": [
+[
+"abudhabi.electricity.expatriate.flat",
+770.8
+],
+[
+"abudhabi.water.expatriate.flat",
+268.74
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2025-02-28",
+"customer": "national",
+"property": "villa"
+},
+"result": {
+"electricity": 174.2,
+"water": 64.79,
+"vat": 0.0,
+"utility_total": 238.99,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 238.99
+},
+"lines": [
+[
+"abudhabi.electricity.national.villa",
+174.2
+],
+[
+"abudhabi.water.national.villa",
+64.79
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Dubai",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2025-02-28"
+},
+"result": {
+"electricity": 784.0,
+"water": 276.86,
+"vat": 53.04,
+"utility_total": 1113.9,
+"sewerage": 102.29,
+"municipality_fee": 0.0,
+"total": 1216.19
+},
+"lines": [
+[
+"dubai.electricity",
+628.0
+],
+[
+"dubai.water",
+242.76
+],
+[
+"dubai.electricity.fuel_surcharge",
+156.0
+],
+[
+"dubai.water.fuel_surcharge",
+34.1
+],
+[
+"dubai.vat",
+53.04
+],
+[
+"dubai.sewerage",
+102.29
+]
+],
+"notes": 0
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2025-03-01"
+},
+"result": {
+"electricity": 770.8,
+"water": 268.74,
+"vat": 0.0,
+"utility_total": 1039.54,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 1039.54
+},
+"lines": [
+[
+"abudhabi.electricity.expatriate.flat",
+770.8
+],
+[
+"abudhabi.water.expatriate.flat",
+268.74
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2025-03-01",
+"customer": "national",
+"property": "villa"
+},
+"result": {
+"electricity": 174.2,
+"water": 64.79,
+"vat": 0.0,
+"utility_total": 238.99,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 238.99
+},
+"lines": [
+[
+"abudhabi.electricity.national.villa",
+174.2
+],
+[
+"abudhabi.water.national.villa",
+64.79
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Dubai",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2025-03-01"
+},
+"result": {
+"electricity": 784.0,
+"water": 277.2,
+"vat": 53.06,
+"utility_total": 1114.26,
+"sewerage": 102.29,
+"municipality_fee": 0.0,
+"total": 1216.55
+},
+"lines": [
+[
+"dubai.electricity",
+628.0
+],
+[
+"dubai.water",
+243.1
+],
+[
+"dubai.electricity.fuel_surcharge",
+156.0
+],
+[
+"dubai.water.fuel_surcharge",
+34.1
+],
+[
+"dubai.vat",
+53.06
+],
+[
+"dubai.sewerage",
+102.29
+]
+],
+"notes": 0
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2025-12-31"
+},
+"result": {
+"electricity": 770.8,
+"water": 268.74,
+"vat": 0.0,
+"utility_total": 1039.54,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 1039.54
+},
+"lines": [
+[
+"abudhabi.electricity.expatriate.flat",
+770.8
+],
+[
+"abudhabi.water.expatriate.flat",
+268.74
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2025-12-31",
+"customer": "national",
+"property": "villa"
+},
+"result": {
+"electricity": 174.2,
+"water": 64.79,
+"vat": 0.0,
+"utility_total": 238.99,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 238.99
+},
+"lines": [
+[
+"abudhabi.electricity.national.villa",
+174.2
+],
+[
+"abudhabi.water.national.villa",
+64.79
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Dubai",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2025-12-31"
+},
+"result": {
+"electricity": 784.0,
+"water": 277.2,
+"vat": 53.06,
+"utility_total": 1114.26,
+"sewerage": 102.29,
+"municipality_fee": 0.0,
+"total": 1216.55
+},
+"lines": [
+[
+"dubai.electricity",
+628.0
+],
+[
+"dubai.water",
+243.1
+],
+[
+"dubai.electricity.fuel_surcharge",
+156.0
+],
+[
+"dubai.water.fuel_surcharge",
+34.1
+],
+[
+"dubai.vat",
+53.06
+],
+[
+"dubai.sewerage",
+102.29
+]
+],
+"notes": 0
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2026-01-01"
+},
+"result": {
+"electricity": 770.8,
+"water": 268.74,
+"vat": 0.0,
+"utility_total": 1039.54,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 1039.54
+},
+"lines": [
+[
+"abudhabi.electricity.expatriate.flat",
+770.8
+],
+[
+"abudhabi.water.expatriate.flat",
+268.74
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2026-01-01",
+"customer": "national",
+"property": "villa"
+},
+"result": {
+"electricity": 174.2,
+"water": 64.79,
+"vat": 0.0,
+"utility_total": 238.99,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 238.99
+},
+"lines": [
+[
+"abudhabi.electricity.national.villa",
+174.2
+],
+[
+"abudhabi.water.national.villa",
+64.79
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Dubai",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2026-01-01"
+},
+"result": {
+"electricity": 784.0,
+"water": 277.2,
+"vat": 53.06,
+"utility_total": 1114.26,
+"sewerage": 136.38,
+"municipality_fee": 0.0,
+"total": 1250.64
+},
+"lines": [
+[
+"dubai.electricity",
+628.0
+],
+[
+"dubai.water",
+243.1
+],
+[
+"dubai.electricity.fuel_surcharge",
+156.0
+],
+[
+"dubai.water.fuel_surcharge",
+34.1
+],
+[
+"dubai.vat",
+53.06
+],
+[
+"dubai.sewerage",
+136.38
+]
+],
+"notes": 0
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2027-01-01"
+},
+"result": {
+"electricity": 770.8,
+"water": 268.74,
+"vat": 0.0,
+"utility_total": 1039.54,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 1039.54
+},
+"lines": [
+[
+"abudhabi.electricity.expatriate.flat",
+770.8
+],
+[
+"abudhabi.water.expatriate.flat",
+268.74
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2027-01-01",
+"customer": "national",
+"property": "villa"
+},
+"result": {
+"electricity": 174.2,
+"water": 64.79,
+"vat": 0.0,
+"utility_total": 238.99,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 238.99
+},
+"lines": [
+[
+"abudhabi.electricity.national.villa",
+174.2
+],
+[
+"abudhabi.water.national.villa",
+64.79
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Dubai",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2027-01-01"
+},
+"result": {
+"electricity": 784.0,
+"water": 277.2,
+"vat": 53.06,
+"utility_total": 1114.26,
+"sewerage": 190.93,
+"municipality_fee": 0.0,
+"total": 1305.19
+},
+"lines": [
+[
+"dubai.electricity",
+628.0
+],
+[
+"dubai.water",
+243.1
+],
+[
+"dubai.electricity.fuel_surcharge",
+156.0
+],
+[
+"dubai.water.fuel_surcharge",
+34.1
+],
+[
+"dubai.vat",
+53.06
+],
+[
+"dubai.sewerage",
+190.93
+]
+],
+"notes": 0
+},
+{
+"input": {
+"emirate": "Dubai",
+"kwh": 1200,
+"water_m3": 18,
+"on": "2026-12-13"
+},
+"result": {
+"electricity": 348.0,
+"water": 158.4,
+"vat": 25.32,
+"utility_total": 531.72,
+"sewerage": 79.19,
+"municipality_fee": 0.0,
+"total": 610.91
+},
+"lines": [
+[
+"dubai.electricity",
+276.0
+],
+[
+"dubai.water",
+138.6
+],
+[
+"dubai.electricity.fuel_surcharge",
+72.0
+],
+[
+"dubai.water.fuel_surcharge",
+19.8
+],
+[
+"dubai.vat",
+25.32
+],
+[
+"dubai.sewerage",
+79.19
+]
+],
+"notes": 0
+},
+{
+"input": {
+"emirate": "Dubai",
+"kwh": 1200,
+"water_m3": 18,
+"on": "2026-12-13",
+"include_meter_charges": true,
+"annual_rent": 85000
+},
+"result": {
+"electricity": 353.0,
+"water": 163.4,
+"vat": 25.82,
+"utility_total": 542.22,
+"sewerage": 79.19,
+"municipality_fee": 354.17,
+"total": 975.58
+},
+"lines": [
+[
+"dubai.electricity",
+276.0
+],
+[
+"dubai.water",
+138.6
+],
+[
+"dubai.electricity.fuel_surcharge",
+72.0
+],
+[
+"dubai.water.fuel_surcharge",
+19.8
+],
+[
+"dubai.electricity.meter_charge",
+5.0
+],
+[
+"dubai.water.meter_charge",
+5.0
+],
+[
+"dubai.vat",
+25.82
+],
+[
+"dubai.sewerage",
+79.19
+],
+[
+"dubai.housing_fee",
+354.17
+]
+],
+"notes": 0
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"kwh": 900,
+"water_m3": 25,
+"days": 31,
+"on": "2026-12-23",
+"annual_rent": 120000
+},
+"result": {
+"electricity": 251.56,
+"water": 204.48,
+"vat": 0.0,
+"utility_total": 456.04,
+"sewerage": 0.0,
+"municipality_fee": 500.0,
+"total": 956.04
+},
+"lines": [
+[
+"abudhabi.electricity.expatriate.flat",
+251.56
+],
+[
+"abudhabi.water.expatriate.flat",
+204.48
+],
+[
+"abudhabi.municipality_fee",
+500.0
+]
+],
+"notes": 3
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"kwh": 900,
+"water_m3": 25,
+"days": 28,
+"on": "2026-12-23",
+"abu_dhabi_vat": "on_top"
+},
+"result": {
+"electricity": 253.78,
+"water": 209.88,
+"vat": 23.18,
+"utility_total": 486.84,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 486.84
+},
+"lines": [
+[
+"abudhabi.electricity.expatriate.flat",
+253.78
+],
+[
+"abudhabi.water.expatriate.flat",
+209.88
+],
+[
+"abudhabi.vat",
+23.18
+]
+],
+"notes": 1
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"customer": "national",
+"kwh": 900,
+"water_m3": 25,
+"on": "2026-12-23",
+"annual_rent": 120000
+},
+"result": {
+"electricity": 60.3,
+"water": 54.29,
+"vat": 0.0,
+"utility_total": 114.59,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 114.59
+},
+"lines": [
+[
+"abudhabi.electricity.national.flat",
+60.3
+],
+[
+"abudhabi.water.national.flat",
+54.29
+]
+],
+"notes": 2
+},
+{
+"input": {
+"emirate": "Sharjah",
+"kwh": 3100,
+"water_m3": 40,
+"on": "2025-03-31"
+},
+"result": {
+"electricity": 954.0,
+"water": 365.94,
+"vat": 66.0,
+"utility_total": 1385.94,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 1385.94
+},
+"lines": [
+[
+"sharjah.electricity",
+768.0
+],
+[
+"sharjah.water",
+321.95
+],
+[
+"sharjah.electricity.fuel_surcharge",
+186.0
+],
+[
+"sharjah.water.fuel_surcharge",
+43.99
+],
+[
+"sharjah.vat",
+66.0
+]
+],
+"notes": 4
+},
+{
+"input": {
+"emirate": "Sharjah",
+"kwh": 3100,
+"water_m3": 40,
+"on": "2025-04-01",
+"annual_rent": 60000
+},
+"result": {
+"electricity": 954.0,
+"water": 365.94,
+"vat": 66.0,
+"utility_total": 1385.94,
+"sewerage": 131.98,
+"municipality_fee": 0.0,
+"total": 1517.92
+},
+"lines": [
+[
+"sharjah.electricity",
+768.0
+],
+[
+"sharjah.water",
+321.95
+],
+[
+"sharjah.electricity.fuel_surcharge",
+186.0
+],
+[
+"sharjah.water.fuel_surcharge",
+43.99
+],
+[
+"sharjah.vat",
+66.0
+],
+[
+"sharjah.sewerage",
+131.98
+]
+],
+"notes": 5
+},
+{
+"input": {
+"emirate": "Fujairah",
+"customer": "national",
+"kwh": 8000,
+"water_m3": 70,
+"on": "2026-12-23",
+"annual_rent": 60000
+},
+"result": {
+"electricity": 600.0,
+"water": 231.0,
+"vat": 41.55,
+"utility_total": 872.55,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 872.55
+},
+"lines": [
+[
+"northern.electricity.national",
+600.0
+],
+[
+"northern.water.national",
+231.0
+],
+[
+"northern.vat",
+41.55
+]
+],
+"notes": 5
+}
+]
+}
