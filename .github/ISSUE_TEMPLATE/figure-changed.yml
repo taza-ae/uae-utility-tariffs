@@ -1,0 +1,31 @@
+name: A figure changed or looks wrong
+description: A tariff or fee that differs from the official source, or a source page that moved.
+title: "[figure] "
+labels: ["figure"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Please link the official page that shows the current figure.
+        Do not post your bill, account number or other personal details here; issues are public.
+  - type: input
+    id: record
+    attributes:
+      label: Record id or table
+      description: For example "sharjah.water" (see tariffs.csv).
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official source
+      description: Link to the utility's page or the law, and the date you read it.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What it says now
+      description: The new figure, and since when it applies if the source says so.
+    validations:
+      required: true

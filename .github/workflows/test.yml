@@ -1,0 +1,23 @@
+name: tests
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Records are valid and the built files are up to date
+        run: python3 tools/build.py --check
+      - name: Python
+        run: python3 -m unittest discover -s tests -v
+      - name: JavaScript
+        run: node tests/test_js.mjs
