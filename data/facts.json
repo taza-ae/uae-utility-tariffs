@@ -1,0 +1,263 @@
+{
+ "priced_on": "2026-12-23",
+ "homes": {
+  "flat_small": {
+   "property": "flat",
+   "kwh": 600,
+   "water_m3": 10,
+   "yearly_rent_aed": 60000,
+   "bills": [
+    {
+     "emirate": "Abu Dhabi",
+     "customer": "expatriate",
+     "electricity": 160.8,
+     "water": 78.4,
+     "vat": 0.0,
+     "utility_total": 239.2,
+     "sewerage": 0.0,
+     "municipality_fee": 250.0,
+     "total": 489.2
+    },
+    {
+     "emirate": "Abu Dhabi",
+     "customer": "national",
+     "electricity": 40.2,
+     "water": 20.9,
+     "vat": 0.0,
+     "utility_total": 61.1,
+     "sewerage": 0.0,
+     "municipality_fee": 0.0,
+     "total": 61.1
+    },
+    {
+     "emirate": "Dubai",
+     "customer": "expatriate",
+     "electricity": 174.0,
+     "water": 88.0,
+     "vat": 13.1,
+     "utility_total": 275.1,
+     "sewerage": 43.99,
+     "municipality_fee": 250.0,
+     "total": 569.09
+    },
+    {
+     "emirate": "Sharjah",
+     "customer": "expatriate",
+     "electricity": 174.0,
+     "water": 87.99,
+     "vat": 13.1,
+     "utility_total": 275.09,
+     "sewerage": 33.0,
+     "municipality_fee": 0.0,
+     "total": 308.09
+    },
+    {
+     "emirate": "Sharjah",
+     "customer": "national",
+     "electricity": 174.0,
+     "water": 87.99,
+     "vat": 13.1,
+     "utility_total": 275.09,
+     "sewerage": 0.0,
+     "municipality_fee": 0.0,
+     "total": 275.09
+    },
+    {
+     "emirate": "Ajman, Umm Al Quwain, Ras Al Khaimah, Fujairah",
+     "customer": "expatriate",
+     "electricity": 168.0,
+     "water": 77.0,
+     "vat": 12.25,
+     "utility_total": 257.25,
+     "sewerage": 0.0,
+     "municipality_fee": 0.0,
+     "total": 257.25
+    },
+    {
+     "emirate": "Ajman, Umm Al Quwain, Ras Al Khaimah, Fujairah",
+     "customer": "national",
+     "electricity": 45.0,
+     "water": 33.0,
+     "vat": 3.9,
+     "utility_total": 81.9,
+     "sewerage": 0.0,
+     "municipality_fee": 0.0,
+     "total": 81.9
+    }
+   ]
+  },
+  "flat_family": {
+   "property": "flat",
+   "kwh": 1500,
+   "water_m3": 20,
+   "yearly_rent_aed": 110000,
+   "bills": [
+    {
+     "emirate": "Abu Dhabi",
+     "customer": "expatriate",
+     "electricity": 435.3,
+     "water": 156.8,
+     "vat": 0.0,
+     "utility_total": 592.1,
+     "sewerage": 0.0,
+     "municipality_fee": 458.33,
+     "total": 1050.43
+    },
+    {
+     "emirate": "Abu Dhabi",
+     "customer": "national",
+     "electricity": 105.3,
+     "water": 41.8,
+     "vat": 0.0,
+     "utility_total": 147.1,
+     "sewerage": 0.0,
+     "municipality_fee": 0.0,
+     "total": 147.1
+    },
+    {
+     "emirate": "Dubai",
+     "customer": "expatriate",
+     "electricity": 435.0,
+     "water": 176.0,
+     "vat": 30.55,
+     "utility_total": 641.55,
+     "sewerage": 87.99,
+     "municipality_fee": 458.33,
+     "total": 1187.87
+    },
+    {
+     "emirate": "Sharjah",
+     "customer": "expatriate",
+     "electricity": 435.0,
+     "water": 175.98,
+     "vat": 30.55,
+     "utility_total": 641.53,
+     "sewerage": 65.99,
+     "municipality_fee": 0.0,
+     "total": 707.52
+    },
+    {
+     "emirate": "Sharjah",
+     "customer": "national",
+     "electricity": 435.0,
+     "water": 175.98,
+     "vat": 30.55,
+     "utility_total": 641.53,
+     "sewerage": 0.0,
+     "municipality_fee": 0.0,
+     "total": 641.53
+    },
+    {
+     "emirate": "Ajman, Umm Al Quwain, Ras Al Khaimah, Fujairah",
+     "customer": "expatriate",
+     "electricity": 420.0,
+     "water": 154.0,
+     "vat": 28.7,
+     "utility_total": 602.7,
+     "sewerage": 0.0,
+     "municipality_fee": 0.0,
+     "total": 602.7
+    },
+    {
+     "emirate": "Ajman, Umm Al Quwain, Ras Al Khaimah, Fujairah",
+     "customer": "national",
+     "electricity": 112.5,
+     "water": 66.0,
+     "vat": 8.93,
+     "utility_total": 187.43,
+     "sewerage": 0.0,
+     "municipality_fee": 0.0,
+     "total": 187.43
+    }
+   ]
+  },
+  "villa": {
+   "property": "villa",
+   "kwh": 5000,
+   "water_m3": 60,
+   "yearly_rent_aed": 250000,
+   "bills": [
+    {
+     "emirate": "Abu Dhabi",
+     "customer": "expatriate",
+     "electricity": 1340.0,
+     "water": 470.4,
+     "vat": 0.0,
+     "utility_total": 1810.4,
+     "sewerage": 0.0,
+     "municipality_fee": 1041.67,
+     "total": 2852.07
+    },
+    {
+     "emirate": "Abu Dhabi",
+     "customer": "national",
+     "electricity": 335.0,
+     "water": 125.4,
+     "vat": 0.0,
+     "utility_total": 460.4,
+     "sewerage": 0.0,
+     "municipality_fee": 0.0,
+     "total": 460.4
+    },
+    {
+     "emirate": "Dubai",
+     "customer": "expatriate",
+     "electricity": 1640.0,
+     "water": 572.22,
+     "vat": 110.61,
+     "utility_total": 2322.83,
+     "sewerage": 263.96,
+     "municipality_fee": 1041.67,
+     "total": 3628.46
+    },
+    {
+     "emirate": "Sharjah",
+     "customer": "expatriate",
+     "electricity": 1640.0,
+     "water": 571.1,
+     "vat": 110.56,
+     "utility_total": 2321.66,
+     "sewerage": 197.97,
+     "municipality_fee": 0.0,
+     "total": 2519.63
+    },
+    {
+     "emirate": "Sharjah",
+     "customer": "national",
+     "electricity": 1640.0,
+     "water": 571.1,
+     "vat": 110.56,
+     "utility_total": 2321.66,
+     "sewerage": 0.0,
+     "municipality_fee": 0.0,
+     "total": 2321.66
+    },
+    {
+     "emirate": "Ajman, Umm Al Quwain, Ras Al Khaimah, Fujairah",
+     "customer": "expatriate",
+     "electricity": 1590.0,
+     "water": 504.9,
+     "vat": 104.75,
+     "utility_total": 2199.65,
+     "sewerage": 0.0,
+     "municipality_fee": 0.0,
+     "total": 2199.65
+    },
+    {
+     "emirate": "Ajman, Umm Al Quwain, Ras Al Khaimah, Fujairah",
+     "customer": "national",
+     "electricity": 375.0,
+     "water": 198.0,
+     "vat": 28.65,
+     "utility_total": 601.65,
+     "sewerage": 0.0,
+     "municipality_fee": 0.0,
+     "total": 601.65
+    }
+   ]
+  }
+ },
+ "records": 61,
+ "records_in_force": 32,
+ "sources": 15
+}
