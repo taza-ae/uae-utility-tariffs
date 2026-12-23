@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Source: Taza (https://taza.ae), uae-utility-tariffs. If you use this data, please cite it as below and link to https://taza.ae."
+type: dataset
+title: "UAE utility tariffs: electricity and water rates of the seven emirates, with official sources"
+abstract: >-
+  Residential electricity and water tariffs of the seven emirates of the UAE side by side (Dubai, Abu Dhabi, Sharjah and the four northern emirates served by the federal utility): slabs for UAE nationals and expatriates, fuel surcharges, VAT, sewerage fees and fees charged on rent, each figure with its official page and the date checked; a history of past tariffs documented from official sources; a bill function in Python and JavaScript with a shared test suite; and a weekly check that flags when an official page changes.
+authors:
+  - name: "Taza"
+    website: "https://taza.ae/"
+    email: "info@taza.ae"
+version: "1.0.0"
+date-released: "2026-12-23"
+url: "https://taza.ae/"
+repository-code: "https://github.com/taza-ae/uae-utility-tariffs"
+license:
+  - CC-BY-4.0
+  - MIT
+keywords:
+  - UAE
+  - Dubai
+  - Abu Dhabi
+  - Sharjah
+  - electricity tariff
+  - water tariff
+  - DEWA
+  - SEWA
+  - utility bill
+  - cost of living
+  - open data
