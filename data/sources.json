@@ -1,0 +1,244 @@
+{
+ "about": "The page behind every record. 'watch' holds the phrases tools/check_pages.py looks for on the live page: 'text' in the visible text, 'source' in the page source.",
+ "sources": [
+  {
+   "id": "dewa_slab_tariff",
+   "title": "Slab Tariff (electricity, water, meter service charge, fuel surcharge)",
+   "publisher": "Dubai Electricity and Water Authority (DEWA)",
+   "url": "https://www.dewa.gov.ae/en/consumer/billing/slab-tariff",
+   "read": "2026-12-13",
+   "how": "by hand in a browser, as part of the monthly check of dubai-home-running-costs; DEWA's site refuses automated reading",
+   "terms": "all rights reserved; figures cited, page not copied",
+   "watch": null
+  },
+  {
+   "id": "dewa_slab_tariff_archive",
+   "title": "The same page as kept by the Internet Archive, copies of October 2019 to December 2026",
+   "publisher": "DEWA; copies by the Internet Archive",
+   "url": "https://web.archive.org/web/2019*/https://www.dewa.gov.ae/en/consumer/billing/slab-tariff",
+   "read": "2026-12-13",
+   "how": "read for dubai-home-running-costs, which lists the dated copy behind every month",
+   "terms": "rights stay with the publisher",
+   "watch": null
+  },
+  {
+   "id": "dubai_decree1_2015",
+   "title": "Decree No. (1) of 2015 Concerning the Sewerage Fee in the Emirate of Dubai",
+   "publisher": "Dubai Legislation Portal (Supreme Legislation Committee)",
+   "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2015/Decree%20No.%20%281%29%20of%202015.pdf",
+   "read": "2026-12-13",
+   "how": "PDF, English translation; the Arabic text prevails",
+   "terms": "official legislation",
+   "watch": null
+  },
+  {
+   "id": "dubai_decree47_2024",
+   "title": "Decree No. (47) of 2024 amending Decree No. (1) of 2015 concerning the sewerage fee",
+   "publisher": "Dubai Municipality (document library)",
+   "url": "https://www.dm.gov.ae/documents/decree-no-47-of-2024-on-amendment-of-decree-no-1-of-2025-on-sewage-fee/",
+   "read": "2026-12-13",
+   "how": "page and Gazette PDF, Arabic",
+   "terms": "official legislation",
+   "watch": null
+  },
+  {
+   "id": "uae_leasing",
+   "title": "Leasing a property in the UAE",
+   "publisher": "The UAE Government portal (u.ae)",
+   "url": "https://u.ae/en/information-and-services/moving-to-the-uae/leasing-a-property-in-the-uae",
+   "read": "2026-12-23",
+   "how": "page",
+   "terms": "property of the Telecommunications and Digital Government Regulatory Authority; unauthorised reproduction prohibited; figures cited, text not copied",
+   "watch": {
+    "mode": "text",
+    "phrases": [
+     "calculated at the rate of 5 per cent of the yearly rental charges",
+     "The fee is calculated at 5 per cent based on either the rental value or the rental index"
+    ]
+   }
+  },
+  {
+   "id": "addc_tariff_2025",
+   "title": "Rates and tariffs 2025 (residential) and the guide 'Utility Tariff 2025'",
+   "publisher": "TAQA Distribution (formerly Abu Dhabi Distribution Company)",
+   "url": "https://www.addc.ae/en-US/residential/Pages/RatesAndTariffs2025.aspx",
+   "also": [
+    "https://www.addc.ae/en-US/residential/Documents/2025%20Tariff%20(English).pdf",
+    "https://www.addc.ae/ar-AE/residential/Pages/RatesAndTariffs2025.aspx"
+   ],
+   "archive": "http://web.archive.org/web/20251208051051/https://www.addc.ae/en-US/residential/Pages/RatesAndTariffs2025.aspx",
+   "read": "2026-12-23",
+   "how": "page (English and Arabic) and PDF",
+   "terms": "all rights reserved; one copy for personal use; figures cited, page not copied",
+   "watch": {
+    "mode": "text",
+    "phrases": [
+     "AED 2.09",
+     "AED 2.6",
+     "Apartment 0.7 cubic metre/day",
+     "Villa 7 cubic metre/day",
+     "6.7 fils",
+     "7.5 fils",
+     "Apartment 30 kWh/day",
+     "Villa 400 kWh/day",
+     "AED 7.84",
+     "AED 10.41",
+     "Villa 5 cubic metre/day",
+     "26.8 fils",
+     "30.5 fils",
+     "Apartment 20 kWh/day",
+     "Villa 200 kWh/day"
+    ]
+   }
+  },
+  {
+   "id": "addc_tariff_2016",
+   "title": "Rates and tariffs 2016 (residential)",
+   "publisher": "TAQA Distribution (formerly Abu Dhabi Distribution Company)",
+   "url": "https://www.addc.ae/en-US/residential/Pages/RatesAndTariffs2016.aspx",
+   "also": [
+    "https://web.archive.org/web/20160313234110/http://rsb.gov.ae/en/sector/new-water-and-electricity-tariffs-structure"
+   ],
+   "read": "2026-12-23",
+   "how": "page; the start date is on the regulator's archived page",
+   "terms": "all rights reserved; figures cited",
+   "watch": null
+  },
+  {
+   "id": "rsb_2015_archive",
+   "title": "New water and electricity tariffs structure (2015), with the tariff tables as images",
+   "publisher": "Regulation and Supervision Bureau, Abu Dhabi (now the Department of Energy); copy by the Internet Archive",
+   "url": "https://web.archive.org/web/20150220075703/http://rsb.gov.ae/en/sector/new-water-and-electricity-tariffs-structure",
+   "also": [
+    "https://web.archive.org/web/20150315120608im_/http://rsb.gov.ae/assets/images/uploads/2331/tariffselectricity.jpg",
+    "https://web.archive.org/web/20150315121636im_/http://rsb.gov.ae/assets/images/uploads/2331/tariffswater.jpg"
+   ],
+   "read": "2026-12-23",
+   "how": "archived page; the figures are in two images and were read by eye",
+   "terms": "all rights reserved by the publisher; figures cited",
+   "watch": null
+  },
+  {
+   "id": "addc_vat",
+   "title": "VAT on ADDC services",
+   "publisher": "TAQA Distribution (formerly Abu Dhabi Distribution Company)",
+   "url": "https://www.addc.ae/en-US/residential/Pages/VAT.aspx",
+   "also": [
+    "https://www.addc.ae/en-us/residential/_layouts/15/addc/faq.aspx?c=81"
+   ],
+   "read": "2026-12-23",
+   "how": "page and FAQ",
+   "terms": "all rights reserved; figures cited",
+   "watch": {
+    "mode": "text",
+    "phrases": [
+     "as of 1 January 2018 at the rate of 5%"
+    ]
+   }
+  },
+  {
+   "id": "addc_municipality_fee",
+   "title": "Municipality fee",
+   "publisher": "TAQA Distribution, collecting for the Department of Municipalities and Transport, Abu Dhabi",
+   "url": "https://www.addc.ae/en-US/residential/Pages/Municipality-Fee.aspx",
+   "also": [
+    "https://www.addc.ae/en-us/residential/_layouts/15/addc/faq.aspx",
+    "https://www.dmt.gov.ae/en/aam/FAQs"
+   ],
+   "archive": "https://web.archive.org/web/20251217130724/https://www.addc.ae/en-US/residential/Pages/Municipality-Fee.aspx",
+   "read": "2026-12-23",
+   "how": "page, FAQ, archived copies of 2018 to 2025",
+   "terms": "all rights reserved; figures cited",
+   "watch": {
+    "mode": "text",
+    "phrases": [
+     "The fee is calculated at 5% based on either the rental value or the rental index",
+     "except UAE Nationals who are exempt"
+    ]
+   }
+  },
+  {
+   "id": "sewa_calculator",
+   "title": "Energy calculator",
+   "publisher": "Sharjah Electricity, Water and Gas Authority (SEWA)",
+   "url": "https://www.sewa.gov.ae/en/energy-calculator",
+   "archive": "https://web.archive.org/web/2026*/https://www.sewa.gov.ae/en/energy-calculator",
+   "read": "2026-12-23",
+   "how": "page and its script; the rates are in the script",
+   "terms": "intellectual property of SEWA; no reproduction without authorisation; figures cited, page not copied",
+   "watch": {
+    "mode": "source",
+    "phrases": [
+     "const multipliers = [23, 28, 32, 38];",
+     "const multipliers = [3.5, 4, 4.6];",
+     "(ecq * 6 / 100)",
+     "(wq * 0.5 / 100)",
+     "const vat = totalBill * 0.05;",
+     "Residential (Local/Expat)"
+    ]
+   }
+  },
+  {
+   "id": "wam_sharjah_sewerage",
+   "title": "SEC exempts UAE citizens from sewage fees in emirate (11 February 2025)",
+   "publisher": "Emirates News Agency (WAM)",
+   "url": "https://www.wam.ae/en/article/bi5dfh2-sec-exempts-uae-citizens-from-sewage-fees-emirate",
+   "archive": "https://web.archive.org/web/20260718002521/https://www.wam.ae/en/article/bi5dfh2-sec-exempts-uae-citizens-from-sewage-fees-emirate",
+   "read": "2026-12-23",
+   "how": "archived copy; the live page is built in the browser",
+   "terms": "state news agency; cited with a link",
+   "watch": null
+  },
+  {
+   "id": "etihadwe_tariff",
+   "title": "Tariff",
+   "publisher": "Etihad Water and Electricity (EtihadWE)",
+   "url": "https://etihadwe.ae/en/About/Pages/Tariff.aspx",
+   "also": [
+    "https://etihadwe.ae/ar/About/Pages/Tariff.aspx"
+   ],
+   "read": "2026-12-23",
+   "how": "page, English and Arabic; the page says it was last updated on 17 November 2026",
+   "terms": "protected by copyright; no copying without written permission; figures cited, page not copied",
+   "watch": {
+    "mode": "text",
+    "phrases": [
+     "Single Slab 7.5 -",
+     "Up to 2,000 23 5",
+     "2,001 - 4,000 28 5",
+     "4,001 - 6,000 32 5",
+     "Above 6,000 38 5",
+     "Single Slab Single Slab 3.3 1.5",
+     "1-27 Up to 6,000 7.7 3.5",
+     "28-55 6,001 - 12,000 8.8 4",
+     "above 55 Above 12,000 10.12 4.6"
+    ]
+   }
+  },
+  {
+   "id": "mof_vat",
+   "title": "Value Added Tax (VAT)",
+   "publisher": "UAE Ministry of Finance",
+   "url": "https://mof.gov.ae/en/public-finance/tax/value-added-tax-vat/",
+   "read": "2026-12-23",
+   "how": "page",
+   "terms": "all rights reserved; figures cited",
+   "watch": {
+    "mode": "text",
+    "phrases": [
+     "introduced across the UAE on 1st January 2018 at a standard rate of 5%"
+    ]
+   }
+  },
+  {
+   "id": "uae_electricity",
+   "title": "Electricity (who supplies which emirate)",
+   "publisher": "The UAE Government portal (u.ae)",
+   "url": "https://u.ae/en/information-and-services/environment-and-energy/water-and-energy/electricity",
+   "read": "2026-12-23",
+   "how": "page",
+   "terms": "as uae_leasing",
+   "watch": null
+  }
+ ]
+}
