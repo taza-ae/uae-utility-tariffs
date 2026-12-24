@@ -181,12 +181,12 @@ The official pages stay their publishers'; this repository states their figures 
 
 ## More open data from Taza
 
+- [Dubai cooling costs](https://github.com/taza-ae/dubai-cooling-costs): what the heat adds to a home's electricity
+  bill, month by month, as an open model, with a calculator
 - [Dubai home running costs](https://github.com/taza-ae/dubai-home-running-costs): DEWA tariffs, the housing and
   sewerage fees, Salik and parking as data, with Python and JavaScript libraries
 - [Property rules of the seven emirates](https://github.com/taza-ae/uae-emirates-property-rules): ownership, fees,
   rent rises and notice side by side, each with its source
-- [UAE fuel prices](https://github.com/taza-ae/uae-fuel-prices): petrol and diesel prices for every month since
-  August 2015, each with its source
 - [Dubai climate at home](https://github.com/taza-ae/dubai-climate): balcony evenings, hot nights and humidity by
   month since 1940
 - [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
