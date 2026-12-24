@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UAE electricity and water bill calculator: DEWA, ADDC, SEWA and EtihadWE side by side</title>
+<meta name="description" content="Enter the kWh and cubic metres of one month and see the bill for the same home in all seven emirates: electricity, water, fuel surcharge, VAT and sewerage, for expatriates and UAE nationals, from the official tariffs.">
+<link rel="canonical" href="https://taza-ae.github.io/uae-utility-tariffs/">
+<link rel="alternate" hreflang="en" href="https://taza-ae.github.io/uae-utility-tariffs/">
+<link rel="alternate" hreflang="ar" href="https://taza-ae.github.io/uae-utility-tariffs/ar/">
+<link rel="alternate" hreflang="x-default" href="https://taza-ae.github.io/uae-utility-tariffs/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Taza">
+<meta property="og:title" content="UAE electricity and water bill calculator: DEWA, ADDC, SEWA and EtihadWE side by side">
+<meta property="og:description" content="Enter the kWh and cubic metres of one month and see the bill for the same home in all seven emirates: electricity, water, fuel surcharge, VAT and sewerage, for expatriates and UAE nationals, from the official tariffs.">
+<meta property="og:url" content="https://taza-ae.github.io/uae-utility-tariffs/">
+<meta property="og:image" content="https://taza-ae.github.io/uae-utility-tariffs/social.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:locale" content="en_AE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f0ede8" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#0d1b2a" media="(prefers-color-scheme:dark)">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23b9812a'/%3E%3Ccircle cx='16' cy='16' r='10' fill='%23fff'/%3E%3Cpath d='M16 17l6-6' stroke='%230b2545' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Electricity and water bills in the seven emirates", "description": "Enter the kWh and cubic metres of one month and see the bill for the same home in all seven emirates: electricity, water, fuel surcharge, VAT and sewerage, for expatriates and UAE nationals, from the official tariffs.", "url": "https://taza-ae.github.io/uae-utility-tariffs/", "inLanguage": "en", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "softwareVersion": "1.1.0", "image": "https://taza-ae.github.io/uae-utility-tariffs/social.jpg", "license": "https://creativecommons.org/licenses/by/4.0/", "isBasedOn": "https://github.com/taza-ae/uae-utility-tariffs", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "AED"}, "creator": {"@type": "Organization", "name": "Taza", "url": "https://taza.ae/"}}</script>
+<link rel="stylesheet" href="page.css">
+</head>
+<body>
+<div class="wall">
+  <div class="wrap">
+    <header>
+      <a class="mark" href="https://taza.ae/">taza.ae</a>
+      <nav aria-label="Language"><a id="other-lang" href="ar/" hreflang="ar" lang="ar">العربية</a></nav>
+    </header>
+    <div class="top">
+      <div><h1>Electricity and water bills in the seven emirates</h1><p>Enter one month of use. The page prices it on the tariffs of DEWA, ADDC, SEWA and EtihadWE, line by line, with the page behind each figure.</p></div>
+      <img src="meters.webp" width="1200" height="816" alt="Seven meters on a wall, one for each emirate, with a brass tap and a light bulb">
+    </div>
+  </div>
+</div>
+<main class="wrap">
+  <form class="card" id="f">
+    <h2>Your month</h2>
+    <div class="chips" role="group" aria-label="Start from an example">
+      <button type="button" data-ex="600,10,flat">Small flat</button>
+      <button type="button" data-ex="1500,20,flat">Family flat</button>
+      <button type="button" data-ex="5000,60,villa">Villa</button>
+    </div>
+    <fieldset><legend>Who the bill is for</legend><div class="seg">
+      <label><input type="radio" name="customer" value="expatriate" checked><span>Expatriate</span></label>
+      <label><input type="radio" name="customer" value="national"><span>UAE national</span></label>
+    </div></fieldset>
+    <div class="pair"><label for="kwh">Electricity, kWh</label><input id="kwh" type="number" inputmode="decimal" min="0" max="100000" step="any" value="1500" aria-describedby="kwh-e"></div>
+    <input id="kwh-r" type="range" min="0" max="8000" step="50" value="1500" aria-label="Electricity, kWh">
+    <p class="err" id="kwh-e" hidden></p>
+    <div class="pair"><label for="m3">Water, m³ <small id="gal"></small></label><input id="m3" type="number" inputmode="decimal" min="0" max="5000" step="any" value="20" aria-describedby="m3-e"></div>
+    <input id="m3-r" type="range" min="0" max="150" step="1" value="20" aria-label="Water, m³">
+    <p class="err" id="m3-e" hidden></p>
+    <fieldset><legend>Home</legend><div class="seg">
+      <label><input type="radio" name="property" value="flat" checked><span>Flat</span></label>
+      <label><input type="radio" name="property" value="villa"><span>Villa</span></label>
+    </div><p class="hint">The kind of home changes the daily allowance in Abu Dhabi only.</p></fieldset>
+    <details>
+      <summary>More settings</summary>
+      <label class="f" for="rent">Yearly rent, AED (adds the fee collected with the bill in Dubai and Abu Dhabi)</label>
+      <input id="rent" type="number" inputmode="numeric" min="0" max="10000000" step="any" aria-describedby="rent-e"><p class="err" id="rent-e" hidden></p>
+      <label class="f" for="days">Days in the bill (Abu Dhabi counts its allowance by the day)</label>
+      <input id="days" type="number" inputmode="numeric" min="1" max="100" step="1" value="30" aria-describedby="days-e"><p class="err" id="days-e" hidden></p>
+      <label class="check"><input id="vattop" type="checkbox"><span>Abu Dhabi: add VAT on top (its tariff page says it is included, its FAQ says it is added)</span></label>
+      <label class="check"><input id="meters" type="checkbox"><span>Dubai: add the meter charges, AED 10 a month</span></label>
+    </details>
+  </form>
+
+  <section class="card" aria-labelledby="rh">
+    <h2 id="rh">The bill for this month</h2>
+    <p id="summary" aria-live="polite"></p>
+    <div class="legend" id="legend"></div>
+    <div id="rows"></div>
+    <p class="hint" id="ghost" hidden>The pale bar is what an expatriate pays for the same use.</p>
+    <details class="tb">
+      <summary>The same as a table</summary>
+      <div class="scroll"><table><thead><tr id="thead"></tr></thead><tbody id="tbody"></tbody></table></div>
+    </details>
+  </section>
+
+  <section class="card know">
+    <h2>Good to know</h2>
+    <ul><li>Dubai, Sharjah and the four northern emirates charge expatriates the same electricity slabs, 23, 28, 32 and 38 fils per kWh. The fuel surcharge (6, 6 and 5 fils) and the sewerage fee make the difference.</li><li>Abu Dhabi counts by the day: 26.8 fils up to 20 kWh a day in a flat and 200 in a villa, 30.5 fils above, no fuel surcharge.</li><li>UAE nationals have a tariff of their own in every emirate. In Dubai their first 20,000 gallons (91 m³) of water a month are free.</li><li>In the four northern emirates sewerage is billed by other bodies and is not counted here. EtihadWE's page does not mention VAT; 5% is added as the general rule.</li></ul>
+    <p>Every rate, its page and the day it was read: <a href="https://github.com/taza-ae/uae-utility-tariffs">uae-utility-tariffs on GitHub</a>, with the same calculation in Python and JavaScript. What air conditioning adds to a Dubai bill, month by month: <a href="https://taza-ae.github.io/dubai-cooling-costs/">Dubai cooling cost calculator</a>.</p>
+  </section>
+</main>
+<footer class="wrap"><p>Made by <a href="https://taza.ae/">Taza</a>, a free map of Dubai homes with what they sell and rent for. Tariffs checked on 24 December 2026. Information from public sources, not advice; your own bill prevails. The sums run in your browser and nothing you enter is sent anywhere.</p></footer>
+<script src="data.js"></script>
+<script src="tariffs.js"></script>
+<script>window.PAGE_TEXT={"langlabel":"Language","inputs":"Your month","examples":"Start from an example","ex_small":"Small flat","ex_family":"Family flat","ex_villa":"Villa","who":"Who the bill is for","expatriate":"Expatriate","national":"UAE national","property":"Home","flat":"Flat","villa":"Villa","propnote":"The kind of home changes the daily allowance in Abu Dhabi only.","kwh":"Electricity, kWh","m3":"Water, m³","gallons":"{n} imperial gallons","more":"More settings","rent":"Yearly rent, AED (adds the fee collected with the bill in Dubai and Abu Dhabi)","days":"Days in the bill (Abu Dhabi counts its allowance by the day)","vat_on_top":"Abu Dhabi: add VAT on top (its tariff page says it is included, its FAQ says it is added)","meters":"Dubai: add the meter charges, AED 10 a month","bad":"Enter a number from {a} to {b}. Until then the last good value is used.","results":"The bill for this month","summary":"Highest in {a}, AED {x}. Lowest in {b}, AED {y}.","summary_same":"Nothing used, nothing to pay under these tariffs.","northern_short":"the northern emirates","aed":"AED {n}","other_national":"UAE national: AED {n}","other_expatriate":"expatriate: AED {n}","ghost":"The pale bar is what an expatriate pays for the same use.","sharjah_open":"AED {n} if SEWA adds its fuel surcharge for nationals too. No source says whether it does.","lines":"Line by line","next":"100 kWh more would add AED {n}.","table":"The same as a table","t_emirate":"Emirate","t_total":"Total, AED","p_electricity":"Electricity","p_water":"Water","p_sewerage":"Sewerage","p_vat":"VAT","p_fee":"Fee on rent","l_electricity":"Electricity","l_water":"Water","l_fuel_electricity":"Fuel surcharge, electricity","l_fuel_water":"Fuel surcharge, water","l_meter_electricity":"Meter charge, electricity","l_meter_water":"Meter charge, water","l_vat":"VAT 5%","l_sewerage":"Sewerage fee","l_fee_dubai":"Housing fee, a twelfth of 5% of the rent","l_fee_abudhabi":"Municipality fee, a twelfth of 5% of the rent","source":"source","vat_inside":"VAT is inside the published rates.","emirates":{"Abu Dhabi":"Abu Dhabi","Dubai":"Dubai","Sharjah":"Sharjah","Ajman":"Ajman","Umm Al Quwain":"Umm Al Quwain","Ras Al Khaimah":"Ras Al Khaimah","Fujairah":"Fujairah"},"utilities":{"Abu Dhabi":"TAQA Distribution (ADDC)","Dubai":"DEWA","Sharjah":"SEWA","northern":"EtihadWE"},"know":"Good to know"};</script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,5 +1,5 @@
 """Check data/records.json and data/sources.json, then write everything that is made from them:
-the bundles the two libraries read, the flat tables, the comparison and SOURCES.md.
+the bundles the two libraries read, the flat tables, the comparison, SOURCES.md and the calculator page in docs/.
 
     python3 tools/build.py           write
     python3 tools/build.py --check   fail if a written file is out of date
@@ -147,6 +147,8 @@ def outputs():
     facts["sources"] = len(srcs)
     out["data/facts.json"] = json.dumps(facts, indent=1, ensure_ascii=False) + "\n"
     out["SOURCES.md"] = sources_md(recs, srcs)
+    import build_page
+    out.update(build_page.page_files(out["js/data.js"], ut.__version__))
     return out
 
 
