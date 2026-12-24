@@ -1,6 +1,6 @@
 {
   "title": "UAE utility tariffs: electricity and water rates of the seven emirates, with official sources",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "upload_type": "dataset",
   "description": "<p>Residential electricity and water tariffs of the seven emirates of the UAE side by side (Dubai, Abu Dhabi, Sharjah and the four northern emirates served by the federal utility): slabs for UAE nationals and expatriates, fuel surcharges, VAT, sewerage fees and fees charged on rent, each figure with its official page and the date checked; a history of past tariffs documented from official sources; a bill function in Python and JavaScript with a shared test suite; and a weekly check that flags when an official page changes.</p><p>Source: Taza (https://taza.ae), uae-utility-tariffs</p>",
   "creators": [

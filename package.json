@@ -1,6 +1,6 @@
 {
   "name": "uae-utility-tariffs",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Residential electricity and water tariffs of the seven emirates of the UAE with a bill function, each figure with its official source.",
   "main": "js/index.js",
   "files": [

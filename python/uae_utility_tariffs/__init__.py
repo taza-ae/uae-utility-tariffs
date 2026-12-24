@@ -13,7 +13,7 @@ import json
 import math
 import os
 
-__version__ = "1.1.0"
+__version__ = "1.1.1"
 _HERE = os.path.dirname(os.path.abspath(__file__))
 with open(os.path.join(_HERE, "data.json"), encoding="utf-8") as _f:
     DATA = json.load(_f)

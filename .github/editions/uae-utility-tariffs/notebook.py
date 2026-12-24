@@ -16,7 +16,7 @@ import matplotlib.pyplot as plt
 import pandas as pd
 
 pd.set_option("display.max_colwidth", 90)
-RELEASE = "v1.1.0"
+RELEASE = "v1.1.1"
 RAW = f"https://raw.githubusercontent.com/taza-ae/uae-utility-tariffs/{RELEASE}"
 
 
