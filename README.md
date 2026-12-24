@@ -170,6 +170,11 @@ case is described in [dubai-cooling-costs](https://github.com/taza-ae/dubai-cool
 Records, tables, charts and text: CC BY 4.0. Code: MIT. See [LICENSE.md](LICENSE.md) and [CITATION.cff](CITATION.cff).
 The official pages stay their publishers'; this repository states their figures and links them.
 
+## Also on
+
+[Hugging Face](https://huggingface.co/datasets/taza-ae/uae-utility-tariffs) ·
+[Kaggle](https://www.kaggle.com/datasets/tazaae/uae-utility-tariffs)
+
 ## More open data from Taza
 
 - [Dubai home running costs](https://github.com/taza-ae/dubai-home-running-costs): DEWA tariffs, the housing and
