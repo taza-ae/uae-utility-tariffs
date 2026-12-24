@@ -14,7 +14,8 @@ see the same month in all seven emirates.
 > **The same flat, 1,500 kWh and 20 m³ in a month, costs an expatriate AED 730 in Dubai, AED 708 in Sharjah, AED 603
 > in the four northern emirates and AED 592 in Abu Dhabi. A UAE national pays AED 118 for it in Dubai, AED 147 in Abu
 > Dhabi and AED 187 in the other five.** Utility bill with fuel surcharge, VAT and sewerage, without the fees charged
-> on rent; tariffs as published on 24 December 2026.
+> on rent; tariffs as published on 24 December 2026. Dubai's rates for nationals were set by a decision of 2011, the
+> federal tables repeat them up to 2023, and we found no later decision.
 
 Written by [Taza](https://taza.ae/), a Dubai company that makes a free map of Dubai homes and publishes open data
 about the city and the country around it. Whoever compares a home in Dubai with one in Sharjah or Abu Dhabi ends up

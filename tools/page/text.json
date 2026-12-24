@@ -28,6 +28,7 @@
   "other_national": "UAE national: AED {n}",
   "other_expatriate": "expatriate: AED {n}",
   "ghost": "The pale bar is what an expatriate pays for the same use.",
+  "dubai_2011": "Rates set in 2011; we found no later decision.",
   "sharjah_open": "AED {n} if SEWA adds its fuel surcharge for nationals too. No source says whether it does.",
   "lines": "Line by line",
   "next": "100 kWh more would add AED {n}.",
@@ -44,7 +45,7 @@
   "facts": [
    "Dubai, Sharjah and the four northern emirates charge expatriates the same electricity slabs, 23, 28, 32 and 38 fils per kWh. The fuel surcharge (6, 6 and 5 fils) and the sewerage fee make the difference.",
    "Abu Dhabi counts by the day: 26.8 fils up to 20 kWh a day in a flat and 200 in a villa, 30.5 fils above, no fuel surcharge.",
-   "UAE nationals have a tariff of their own in every emirate. In Dubai their first 20,000 gallons (91 m³) of water a month are free.",
+   "UAE nationals have a tariff of their own in every emirate. In Dubai their first 20,000 gallons (91 m³) of water a month are free. Dubai's rates for nationals come from a decision of 2011, repeated in the federal tables up to 2023; we found no later one.",
    "In the four northern emirates sewerage is billed by other bodies and is not counted here. EtihadWE's page does not mention VAT; 5% is added as the general rule."
   ],
   "sources": "Every rate, its page and the day it was read: <a href=\"https://github.com/taza-ae/uae-utility-tariffs\">uae-utility-tariffs on GitHub</a>, with the same calculation in Python and JavaScript. What air conditioning adds to a Dubai bill, month by month: <a href=\"https://taza-ae.github.io/dubai-cooling-costs/\">Dubai cooling cost calculator</a>.",
@@ -80,6 +81,7 @@
   "other_national": "المواطن: {n} درهم",
   "other_expatriate": "المقيم: {n} درهم",
   "ghost": "الشريط الباهت هو ما يدفعه المقيم عن الاستهلاك نفسه.",
+  "dubai_2011": "تعرفة صدرت عام 2011، ولم نجد قراراً أحدث.",
   "sharjah_open": "{n} درهم إذا كانت سيوا تضيف رسم الوقود للمواطنين أيضاً. لم نجد مصدراً يوضح ذلك.",
   "lines": "بنود الفاتورة",
   "next": "كل 100 كيلوواط ساعة إضافية تزيد الفاتورة {n} درهم.",
@@ -96,7 +98,7 @@
   "facts": [
    "دبي والشارقة والإمارات الشمالية الأربع تطبّق على المقيمين شرائح الكهرباء نفسها: 23 و28 و32 و38 فلساً لكل كيلوواط ساعة. الفرق يأتي من رسم الوقود (6 و6 و5 فلوس) ومن رسم الصرف الصحي.",
    "أبوظبي تحسب باليوم: 26.8 فلس حتى 20 كيلوواط ساعة في اليوم للشقة و200 للفيلا، و30.5 فلس لما زاد، من دون رسم وقود.",
-   "للمواطنين تعرفة خاصة في كل إمارة. وفي دبي أول 20,000 غالون (91 متراً مكعباً) من المياه في الشهر مجانية لهم.",
+   "للمواطنين تعرفة خاصة في كل إمارة. وفي دبي أول 20,000 غالون (91 متراً مكعباً) من المياه في الشهر مجانية لهم. تعرفة المواطنين في دبي من قرار صدر عام 2011 وتكررها الجداول الاتحادية حتى عام 2023، ولم نجد قراراً أحدث.",
    "في الإمارات الشمالية الأربع تُحصّل رسوم الصرف الصحي جهات أخرى وليست محسوبة هنا. صفحة الاتحاد للماء والكهرباء لا تذكر ضريبة القيمة المضافة، فأضفنا 5% وفق القاعدة العامة."
   ],
   "sources": "كل سعر ومصدره وتاريخ قراءته في <a href=\"https://github.com/taza-ae/uae-utility-tariffs\">uae-utility-tariffs على GitHub</a>، مع الحساب نفسه بلغتي Python وJavaScript. وما يضيفه التكييف إلى فاتورة دبي شهراً بشهر في <a href=\"https://taza-ae.github.io/dubai-cooling-costs/ar/\">حاسبة تكلفة التبريد في دبي</a>.",

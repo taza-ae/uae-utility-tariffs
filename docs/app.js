@@ -88,6 +88,7 @@
           Math.round(o.m3 * U.GALLONS_PER_M3 * U.record("sharjah.water.fuel_surcharge").value * 100) / 100;
         open = "<p class=\"open\">" + fill(T.sharjah_open, {n: n0(b.total + sur * 1.05)}) + "</p>";
       }
+      if (r.e === "Dubai" && customer === "national") open = "<p class=\"open\">" + T.dubai_2011 + "</p>";
       return "<div class=\"row\"><div class=\"head\">" + dial(r.i, b.total / full) +
         "<div class=\"name\">" + T.emirates[r.e] + "<small>" + utility + "</small></div>" +
         "<div class=\"sum\">" + fill(T.aed, {n: n0(b.total)}) + "<small>" + fill(T["other_" + other], {n: n0(r.other.total)}) + "</small></div></div>" +

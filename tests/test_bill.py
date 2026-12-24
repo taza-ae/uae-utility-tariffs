@@ -234,6 +234,16 @@ class CalculatorPage(unittest.TestCase):
             if isinstance(value, str):
                 self.assertEqual(sorted(re.findall(r"\{\w+\}", value)), sorted(re.findall(r"\{\w+\}", texts["ar"][key])), key)
 
+    def test_the_age_of_dubais_national_tariff_is_said_beside_it(self):
+        # "tariffs as published on" a day of this year alone made a decision of 2011 look like a page read today
+        texts = json.loads(read("tools", "page", "text.json"))
+        for path, lang in (("index.html", "en"), (os.path.join("ar", "index.html"), "ar")):
+            self.assertIn("2011", texts[lang]["dubai_2011"])
+            self.assertTrue(any("2011" in fact and "2023" in fact and fact in read("docs", path) for fact in texts[lang]["facts"]))
+        self.assertIn('r.e === "Dubai" && customer === "national"', read("docs", "app.js"))
+        for path in (("README.md",), (".github", "editions", "uae-utility-tariffs", "card.md")):
+            self.assertRegex(" ".join(read(*path).replace("\n>", "\n").split()), "set by a decision of 2011, .{0,60} we found no later decision")
+
     def test_each_address_has_its_own_language_and_card(self):
         for path, lang in (("index.html", "en"), (os.path.join("ar", "index.html"), "ar")):
             html = read("docs", path)
