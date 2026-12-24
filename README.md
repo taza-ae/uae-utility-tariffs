@@ -160,8 +160,7 @@ federal utility, with one tariff for the four.
 **Is VAT included?** DEWA, SEWA and Etihad Water and Electricity add 5% on the bill. Abu Dhabi's tariff page states
 its rates with VAT inside; pass `abu_dhabi_vat="on_top"` to see the other reading, explained in [GAPS.md](GAPS.md).
 
-**What about cooling?** District cooling is billed by separate companies and is not a utility tariff. The Dubai
-case is described in [dubai-cooling-costs](https://github.com/taza-ae/dubai-cooling-costs).
+**What about cooling?** District cooling is billed by separate companies and is not a utility tariff.
 
 ## How to credit
 
