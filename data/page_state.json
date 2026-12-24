@@ -1,33 +1,37 @@
 {
  "about": "What tools/check_pages.py last saw: a fingerprint of the figures between the watched phrases of each page.",
  "pages": {
+  "dubai_ecr16_2011": {
+   "fingerprint": "b7016b642c7ae6d8",
+   "seen": "2026-12-24"
+  },
   "uae_leasing": {
    "fingerprint": "edde059aba904cb9",
-   "seen": "2026-12-23"
+   "seen": "2026-12-24"
   },
   "addc_tariff_2025": {
    "fingerprint": "99a57500d0624769",
-   "seen": "2026-12-23"
+   "seen": "2026-12-24"
   },
   "addc_vat": {
    "fingerprint": "3114b462ba369979",
-   "seen": "2026-12-23"
+   "seen": "2026-12-24"
   },
   "addc_municipality_fee": {
    "fingerprint": "02db4f5774cfdeb4",
-   "seen": "2026-12-23"
+   "seen": "2026-12-24"
   },
   "sewa_calculator": {
    "fingerprint": "1c2b34f069878271",
-   "seen": "2026-12-23"
+   "seen": "2026-12-24"
   },
   "etihadwe_tariff": {
    "fingerprint": "f8c29389cf8caa2b",
-   "seen": "2026-12-23"
+   "seen": "2026-12-24"
   },
   "mof_vat": {
    "fingerprint": "3114b462ba369979",
-   "seen": "2026-12-23"
+   "seen": "2026-12-24"
   }
  }
 }

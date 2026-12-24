@@ -1,12 +1,19 @@
-# Reads the official pages again every Monday and opens an issue when a watched figure is no longer on its page.
+# Reads the official pages again every Monday. Two issues can come of it: "page-changed" when a watched figure is no
+# longer on its page, and "page-not-read" when a page did not answer or is due for reading by hand. The second closes
+# itself in the week everything is read again.
+#
+# In the first week of a month the job also commits data/page_state.json, the last day each page was read. That is a
+# result readers use, and it is also what keeps the schedule running: GitHub stops the schedules of a repository
+# in which nothing has happened for 60 days.
 name: check official pages
 on:
   schedule:
     - cron: "17 5 * * 1"
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
   issues: write
+concurrency: check-pages
 jobs:
   check:
     runs-on: ubuntu-latest
@@ -19,16 +26,37 @@ jobs:
         id: check
         run: |
           set +e
-          python3 tools/check_pages.py > report.txt 2>&1
-          echo "code=$?" >> "$GITHUB_OUTPUT"
+          python3 tools/check_pages.py --update > report.txt 2>&1
+          code=$?
+          echo "code=$code" >> "$GITHUB_OUTPUT"
           cat report.txt
-      - name: Open an issue if a page changed
-        if: steps.check.outputs.code != '0'
+          { echo '```'; cat report.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - name: Open, refresh or close the issue
         env:
           GH_TOKEN: ${{ github.token }}
+          CODE: ${{ steps.check.outputs.code }}
         run: |
-          if [ -z "$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --label page-changed --json number --jq '.[0].number')" ]; then
-            gh label create page-changed --repo "$GITHUB_REPOSITORY" --color d0643b --description "An official page no longer shows a recorded figure" || true
-            gh issue create --repo "$GITHUB_REPOSITORY" --label page-changed \
-              --title "An official tariff page changed" --body-file report.txt
+          find_issue() { gh issue list --repo "$GITHUB_REPOSITORY" --state open --label "$1" --json number --jq '.[0].number // empty'; }
+          raise() {
+            gh label create "$1" --repo "$GITHUB_REPOSITORY" --color d0643b --description "$3" 2>/dev/null || true
+            n=$(find_issue "$1")
+            if [ -z "$n" ]; then
+              gh issue create --repo "$GITHUB_REPOSITORY" --label "$1" --title "$2" --body-file report.txt
+            else
+              gh issue edit "$n" --repo "$GITHUB_REPOSITORY" --body-file report.txt
+            fi
+          }
+          case "$CODE" in
+            0) n=$(find_issue page-not-read)
+               if [ -n "$n" ]; then gh issue close "$n" --repo "$GITHUB_REPOSITORY" --comment "Every page was read this week."; fi ;;
+            2) raise page-not-read "An official tariff page could not be checked" "A page did not answer or is due for reading by hand" ;;
+            *) raise page-changed "An official tariff page changed" "An official page no longer shows a recorded figure" ;;
+          esac
+      - name: Once a month, keep the day each page was last read
+        run: |
+          if [ "$(date -u +%d)" -le 7 ] && ! git diff --quiet -- data/page_state.json; then
+            git config user.name "Taza"
+            git config user.email "info@taza.ae"
+            git commit -m "Official pages read again: $(date -u +%Y-%m-%d)" -- data/page_state.json
+            git push
           fi
