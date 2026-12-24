@@ -7,9 +7,9 @@ One row per record. `tariffs.csv` has the version in force on the day of the bui
 | Column | Meaning |
 |---|---|
 | `id` | record id, for example `abudhabi.water.expatriate.flat`. A tariff that changed has several rows with the same id and different dates |
-| `utility` | `dewa`, `taqa_distribution`, `sewa`, `etihadwe`, or the body that sets a fee (`dubai_municipality`, `abu_dhabi_dmt`, `federal`) |
+| `utility` | `dewa`, `taqa_distribution`, `sewa`, `etihadwe`, or the body that sets a fee (`dubai_municipality`, `abu_dhabi_dmt`, `sharjah_municipality`) |
 | `emirates` | the emirates the record applies to, separated by `;` |
-| `service` | `electricity`, `water`, `electricity_surcharge`, `water_surcharge`, `meter_charge`, `vat`, `sewerage`, `fee_on_rent` |
+| `service` | `electricity`, `water`, `electricity_surcharge`, `water_surcharge`, `electricity_meter_charge`, `water_meter_charge`, `vat`, `sewerage`, `municipality_fee` |
 | `customer` | `national` (UAE national), `expatriate`, or `any` where the page has one tariff for both |
 | `property` | `flat`, `villa`, or `any` |
 | `kind` | `bands` (slabs), `rate` (one price per unit), `amount` (fixed sum), `share` (a fraction of something), `none_published` |

@@ -11,6 +11,7 @@
 4. **VAT in Abu Dhabi.** The tariff page of TAQA Distribution says its rates include VAT; its own VAT page says
    VAT is charged on the bill. The bill function follows the tariff page and adds nothing; `abu_dhabi_vat="on_top"`
    gives the other reading, 5% higher.
+   Etihad Water and Electricity's page does not mention VAT at all; 5% on top is taken from the general UAE rule.
 5. **Abu Dhabi between 2018 and 2025.** The rates of 1 January 2017 are on the utility's page today; no page was
    found that confirms each year in between, so the record runs from 2017 without a break.
 6. **Sewerage outside Dubai and Sharjah.** Abu Dhabi publishes no sewerage fee for homes. In the northern emirates
@@ -21,4 +22,5 @@
 8. **Not tariffs, so not here:** connection fees, deposits, reconnection, late-payment charges, commercial and
    industrial tariffs, district cooling, gas, internet.
 9. **Fees on rent are estimates of the monthly share.** Dubai's housing fee and Abu Dhabi's municipality fee are
-   5% of the yearly rent in the tenancy contract; the bill function spreads the year evenly.
+   5% of the yearly rent; the bill function spreads the year evenly. Abu Dhabi uses the rental index instead of the
+   contract when the index is higher, which the function does not know.

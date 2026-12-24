@@ -37,9 +37,10 @@ comparing bills too; this is the table we wanted for that.
 | **Water, UAE nationals** | not in this file | AED 2.09 up to 0.7 m³ a day in a flat (7 in a villa), AED 2.60 above | as above | AED 3.30 per m³ |
 | VAT 5% | added on the bill | inside the published rates, as the tariff page says | added on the bill | added on the bill |
 | Sewerage | 2 fils per gallon of water in 2026, 2.8 fils from 2027 | no fee published for homes | 1.5 fils per gallon for non-citizens | not charged by the utility |
-| Fee on rent | housing fee, 5% of yearly rent, on the DEWA bill | municipality fee, 5% of yearly rent, expatriate tenants | none on the bill | none on the bill |
+| Fee on rent | housing fee, 5% of yearly rent, on the DEWA bill | municipality fee, 5% of yearly rent (or of the rental index if higher), expatriate tenants | none on the bill | none on the bill |
 
-A gallon here is the imperial gallon the utilities bill in: 219.969 to the cubic metre. Every cell is a record in
+A gallon here is the imperial gallon the utilities bill in: 219.969 to the cubic metre. Dubai also has meter
+charges of AED 5 a month each for electricity and water, left out of the examples below. Every cell is a record in
 [`tariffs.csv`](tariffs.csv) with its page and the date it was read; past values are in [`history.csv`](history.csv).
 
 ## One home in each emirate
@@ -62,8 +63,9 @@ What the table shows:
 
 - **For expatriates the four utilities are close.** Three of them use the same electricity slabs, 23 to 38 fils;
   what separates them is the fuel surcharge (6, 6 and 5 fils) and the sewerage fee. Abu Dhabi has no surcharge and
-  two rates set per day, so a small flat that stays inside its daily allowance pays less there, a large user more.
-- **For UAE nationals the gap is fourfold.** Abu Dhabi and the northern emirates publish separate national rates of
+  two rates set per day; its bill is the lowest of the four in all three example homes, and the gap widens
+  with use, because the other utilities' slabs keep rising and Abu Dhabi's stop at 30.5 fils.
+- **UAE nationals pay a quarter to a third of the expatriate bill** where a national tariff is published. Abu Dhabi and the northern emirates publish separate national rates of
   6.7 to 7.5 fils per kWh. SEWA's public calculator has one residential tariff for both.
 - **The fee on rent is larger than the tariff differences.** At AED 110,000 a year it is AED 458 a month in Dubai
   and for expatriate tenants in Abu Dhabi, more than half of the utility bill itself.
@@ -157,7 +159,8 @@ water slabs of 3.5, 4 and 4.6 fils a gallon are the rates Dubai used until March
 **Which utility serves Ajman, Umm Al Quwain, Ras Al Khaimah and Fujairah?** Etihad Water and Electricity, the
 federal utility, with one tariff for the four.
 
-**Is VAT included?** DEWA, SEWA and Etihad Water and Electricity add 5% on the bill. Abu Dhabi's tariff page states
+**Is VAT included?** DEWA and SEWA add 5% on the bill, and the same is assumed for Etihad Water
+and Electricity, whose page does not mention VAT. Abu Dhabi's tariff page states
 its rates with VAT inside; pass `abu_dhabi_vat="on_top"` to see the other reading, explained in [GAPS.md](GAPS.md).
 
 **What about cooling?** District cooling is billed by separate companies and is not a utility tariff.
