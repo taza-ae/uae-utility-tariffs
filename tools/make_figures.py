@@ -48,7 +48,7 @@ def chart(c, rows):
                  % (x + 8, y + 20, c["ink"], "{:,.0f}".format(float(r["utility_total_aed"]) + float(r["sewerage_aed"]))))
     y = top + row_h * len(rows) + 14
     s.append('<text x="24" y="%d" font-size="11.5" fill="%s">Fees on rent (Dubai housing fee, Abu Dhabi municipality fee) are left out here. Abu Dhabi: VAT inside the published rates, as its tariff page says.</text>' % (y, c["sub"]))
-    s.append('<text x="24" y="%d" font-size="11.5" fill="%s">Source: Taza (https://taza.ae), uae-utility-tariffs, from the utilities\' own pages.</text>' % (y + 18, c["sub"]))
+    s.append('<text x="24" y="%d" font-size="11.5" fill="%s">Source: Taza (https://taza.ae), uae-utility-tariffs. Sharjah, UAE national: without fuel surcharge, see GAPS.md.</text>' % (y + 18, c["sub"]))
     s.append('<text x="%d" y="%d" font-size="11.5" font-weight="700" text-anchor="end" fill="%s">taza.ae</text>' % (w - 24, y + 18, c["ink"]))
     s.append("</svg>")
     return "\n".join(s) + "\n"

@@ -24,7 +24,9 @@ each later year.
 | From | Change |
 |---|---|
 | 1 January 2011 | electricity slabs of 23, 28, 32 and 38 fils; water slabs of 3.5, 4 and 4.6 fils per gallon |
-| 1 March 2015 | sewerage fee of 1 fil per gallon of water |
+| 1 January 2011 | homes of UAE nationals: 7.5, 9, 10.5 and 12.5 fils, no fuel surcharge; water free up to 10,000 gallons a month, 1.5 fils a gallon above |
+| October 2011 | the free water of UAE nationals doubled to 20,000 gallons a month |
+| 1 March 2015 | sewerage fee of 1 fil per gallon of water, not for homes of UAE nationals |
 | 1 January 2018 | VAT 5% |
 | October 2019 (first month documented) | fuel surcharge 6.5 fils per kWh, 0.6 fils per gallon |
 | January 2021 | fuel surcharge 5 fils per kWh, 0.4 fils per gallon |
@@ -44,6 +46,9 @@ The month-by-month fuel surcharge is kept in
 |---|---|
 | 1 January 2018 | VAT 5% |
 | 1 April 2025 | sewerage fee of 1.5 fils per gallon of water for non-citizens; citizens exempt |
+
+UAE nationals: 7.5 fils per kWh in every year of the federal table, 2016 to 2023, and 1.5 fils a gallon of water from
+2015 to 2024. The first year of either rate is not documented here.
 
 ## Ajman, Umm Al Quwain, Ras Al Khaimah, Fujairah
 
