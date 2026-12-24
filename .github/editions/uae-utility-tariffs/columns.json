@@ -15,6 +15,7 @@
    "to": "First day no longer in force; empty when in force",
    "source": "Source id in SOURCES.md",
    "source_url": "The official page",
+   "start_source": "Source id of the start date, when it is not the page the figure was read on",
    "where": "The table, row or sentence on that page",
    "checked": "The day a person last read the figure on the page",
    "note": "Conditions and doubts"
@@ -36,6 +37,7 @@
    "to": "First day no longer in force; empty when in force",
    "source": "Source id in SOURCES.md",
    "source_url": "The official page",
+   "start_source": "Source id of the start date, when it is not the page the figure was read on",
    "where": "The table, row or sentence on that page",
    "checked": "The day a person last read the figure on the page",
    "note": "Conditions and doubts"

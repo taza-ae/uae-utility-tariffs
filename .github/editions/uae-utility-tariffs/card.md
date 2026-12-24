@@ -4,15 +4,17 @@
 
 # UAE utility tariffs
 
-Residential **electricity and water tariffs of the seven emirates of the UAE, side by side**: slabs for UAE nationals
-and expatriates, fuel surcharges, VAT, sewerage fees and the fees charged on rent, each figure with the official
+What electricity and water cost at home in Dubai (DEWA), Abu Dhabi (ADDC), Sharjah (SEWA) and the northern emirates
+(EtihadWE): the **residential tariffs of the seven emirates, side by side**, for UAE nationals and expatriates, with fuel surcharges, VAT, sewerage fees and the fees charged on rent, each figure with the official
 page it was read from and the date it was checked, and a history of past tariffs.
 
 **The same flat, 1,500 kWh and 20 m³ in a month, costs an expatriate AED 730 in Dubai, AED 708 in Sharjah, AED 603
-in the four northern emirates and AED 592 in Abu Dhabi; a UAE national pays AED 147 for it in Abu Dhabi.** Utility
-bill with fuel surcharge, VAT and sewerage, without fees charged on rent; tariffs as published on 23 December 2026.
+in the four northern emirates and AED 592 in Abu Dhabi; a UAE national pays AED 118 for it in Dubai, AED 147 in Abu
+Dhabi and AED 187 in the other five.** Utility bill with fuel surcharge, VAT and sewerage, without fees charged on
+rent; tariffs as published on 24 December 2026.
 
-**[Map of Dubai homes](https://taza.ae/)** ·
+**[Bill calculator](https://taza-ae.github.io/uae-utility-tariffs/)** ·
+[Map of Dubai homes](https://taza.ae/) ·
 [GitHub]({{GITHUB_URL}}) (bill function in Python and JavaScript, weekly check of the official pages) ·
 <!--hf-->[Kaggle edition](https://www.kaggle.com/datasets/{{KAGGLE_ID}}/uae-utility-tariffs)<!--/hf--><!--kaggle-->[Hugging Face edition](https://huggingface.co/datasets/{{HF_ID}}/uae-utility-tariffs)<!--/kaggle-->
 
@@ -25,7 +27,7 @@ Synced from GitHub release [{{REF}}]({{RELEASE_URL}}). {{ROWS:tariffs.csv}} reco
 {{TABLE:tariffs.csv:id=Record,customer=Customer,property=Home,value=Tariff,unit=Unit,checked=Read on}}
 
 Gallons are imperial gallons, 219.969 to the cubic metre. Abu Dhabi's bands are daily allowances. What is missing
-or uncertain (Dubai's rates for UAE nationals among them) is in `GAPS.md`.
+or uncertain (whether Sharjah adds its fuel surcharge for UAE nationals, among others) is in `GAPS.md`.
 
 ## How to credit
 
