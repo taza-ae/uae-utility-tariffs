@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.1.0
+
+Corrections
+- **Sharjah, UAE nationals.** Releases 1.0.0 and 1.0.1 priced them on the general tariff (AED 641.53 for 1,500 kWh and
+  20 m³). They have their own: 7.5 fils per kWh and 1.5 fils a gallon, AED 187.41 for the same home.
+- **Dubai, UAE nationals.** Added from Executive Council Resolution 16 of 2011: 7.5, 9, 10.5 and 12.5 fils, no fuel
+  surcharge, 10,000 gallons of water free, 20,000 from October 2011. `bill("Dubai", "national")` answers now.
+- Dubai's housing fee is no longer added for UAE nationals.
+- The start date 1 January 2011 of Dubai's tariffs names the resolution that set it (new column `start_source`).
+
+New
+- A calculator page in English and Arabic: one month priced in the seven emirates.
+- The weekly check opens an issue when a page does not answer or a reading by hand is overdue; before, it stayed
+  silent. Once a month it commits the day each page was last read.
+- 313 shared test cases; tests for each correction above.
+
 ## 1.0.1
 
 Text only: no tariff, table or calculation changed.
