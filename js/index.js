@@ -73,20 +73,22 @@
       add(service, service, rec, q, gallons ? "imperial gallons" : (service === "electricity" ? "kWh" : "m3"), charge(rec, q, days));
     }
 
-    if (key === "dubai" && customer === "national") throw new Error("Dubai's tariff for UAE nationals is not in this file; see GAPS.md");
     var suffixes = key === "abudhabi" ? ["." + customer + "." + property, "." + customer + ".any"]
-      : key === "northern" ? ["." + customer] : [""];
+      : key === "northern" || customer === "national" ? ["." + customer] : [""];
     metered("electricity", suffixes, kwh);
     metered("water", suffixes, water);
 
-    if (!(key === "northern" && customer === "national")) {
-      [["electricity", kwh], ["water", water]].forEach(function (p) {
-        var rec = record(key + "." + p[0] + ".fuel_surcharge", on, false);
-        if (rec) {
-          var q = rec.unit.indexOf("gallon") >= 0 ? p[1] * GALLONS_PER_M3 : p[1];
-          add(p[0], "fuel surcharge", rec, q, rec.unit.replace("AED per ", ""), q * rec.value);
-        } else if (key === "dubai") throw new Error("Dubai's fuel surcharge is not documented here before October 2019");
-      });
+    var leftOut = 0;                 // the surcharge an expatriate would pay on the same reading
+    [["electricity", kwh], ["water", water]].forEach(function (p) {
+      var rec = record(key + "." + p[0] + ".fuel_surcharge", on, false);
+      if (rec) {
+        var q = rec.unit.indexOf("gallon") >= 0 ? p[1] * GALLONS_PER_M3 : p[1];
+        if (customer === "national") leftOut += r2(q * rec.value);
+        else add(p[0], "fuel surcharge", rec, q, rec.unit.replace("AED per ", ""), q * rec.value);
+      } else if (key === "dubai" && customer === "expatriate") throw new Error("Dubai's fuel surcharge is not documented here before October 2019");
+    });
+    if (key === "sharjah" && customer === "national") {
+      notes.push("sharjah.electricity.national: no source says whether the fuel surcharge is billed to UAE nationals, so it is left out; at the general rates it would add AED " + leftOut.toFixed(2) + " before VAT");
     }
     if (key === "dubai" && o.include_meter_charges) {
       ["electricity", "water"].forEach(function (service) {
@@ -123,10 +125,12 @@
     var fee = 0;
     if (o.annual_rent) {
       rec = record(key === "dubai" ? "dubai.housing_fee" : key + ".municipality_fee", on, false);
-      if (rec && !(key === "abudhabi" && customer === "national")) {
+      if (rec && customer === "expatriate") {
         add("municipality_fee", key === "dubai" ? "housing fee" : "municipality fee", rec, o.annual_rent, "AED of yearly rent", o.annual_rent * rec.value / 12);
         fee = lines[lines.length - 1].amount;
         if (key === "abudhabi") notes.push("abudhabi.municipality_fee: charged on the rent or the rental index, whichever is higher");
+      } else if (rec && key === "dubai") {
+        notes.push("dubai.housing_fee: left out for UAE nationals, to whom it does not apply; see GAPS.md");
       } else if (!rec && (key === "sharjah" || key === "northern")) {
         notes.push("no fee on rent is collected with this utility's bill in the sources of this file");
       }

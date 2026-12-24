@@ -2,21 +2,24 @@ home,property,kwh,water_m3,emirate,customer,electricity_aed,water_aed,vat_aed,ut
 flat_small,flat,600,10,Abu Dhabi,expatriate,160.80,78.40,0.00,239.20,0.00,250.00,489.20
 flat_small,flat,600,10,Abu Dhabi,national,40.20,20.90,0.00,61.10,0.00,0.00,61.10
 flat_small,flat,600,10,Dubai,expatriate,174.00,88.00,13.10,275.10,43.99,250.00,569.09
+flat_small,flat,600,10,Dubai,national,45.00,0.00,2.25,47.25,0.00,0.00,47.25
 flat_small,flat,600,10,Sharjah,expatriate,174.00,87.99,13.10,275.09,33.00,0.00,308.09
-flat_small,flat,600,10,Sharjah,national,174.00,87.99,13.10,275.09,0.00,0.00,275.09
+flat_small,flat,600,10,Sharjah,national,45.00,33.00,3.90,81.90,0.00,0.00,81.90
 flat_small,flat,600,10,"Ajman, Umm Al Quwain, Ras Al Khaimah, Fujairah",expatriate,168.00,77.00,12.25,257.25,0.00,0.00,257.25
 flat_small,flat,600,10,"Ajman, Umm Al Quwain, Ras Al Khaimah, Fujairah",national,45.00,33.00,3.90,81.90,0.00,0.00,81.90
 flat_family,flat,1500,20,Abu Dhabi,expatriate,435.30,156.80,0.00,592.10,0.00,458.33,1050.43
 flat_family,flat,1500,20,Abu Dhabi,national,105.30,41.80,0.00,147.10,0.00,0.00,147.10
 flat_family,flat,1500,20,Dubai,expatriate,435.00,176.00,30.55,641.55,87.99,458.33,1187.87
+flat_family,flat,1500,20,Dubai,national,112.50,0.00,5.63,118.13,0.00,0.00,118.13
 flat_family,flat,1500,20,Sharjah,expatriate,435.00,175.98,30.55,641.53,65.99,0.00,707.52
-flat_family,flat,1500,20,Sharjah,national,435.00,175.98,30.55,641.53,0.00,0.00,641.53
+flat_family,flat,1500,20,Sharjah,national,112.50,65.99,8.92,187.41,0.00,0.00,187.41
 flat_family,flat,1500,20,"Ajman, Umm Al Quwain, Ras Al Khaimah, Fujairah",expatriate,420.00,154.00,28.70,602.70,0.00,0.00,602.70
 flat_family,flat,1500,20,"Ajman, Umm Al Quwain, Ras Al Khaimah, Fujairah",national,112.50,66.00,8.93,187.43,0.00,0.00,187.43
 villa,villa,5000,60,Abu Dhabi,expatriate,1340.00,470.40,0.00,1810.40,0.00,1041.67,2852.07
 villa,villa,5000,60,Abu Dhabi,national,335.00,125.40,0.00,460.40,0.00,0.00,460.40
 villa,villa,5000,60,Dubai,expatriate,1640.00,572.22,110.61,2322.83,263.96,1041.67,3628.46
+villa,villa,5000,60,Dubai,national,435.00,0.00,21.75,456.75,0.00,0.00,456.75
 villa,villa,5000,60,Sharjah,expatriate,1640.00,571.10,110.56,2321.66,197.97,0.00,2519.63
-villa,villa,5000,60,Sharjah,national,1640.00,571.10,110.56,2321.66,0.00,0.00,2321.66
+villa,villa,5000,60,Sharjah,national,375.00,197.97,28.65,601.62,0.00,0.00,601.62
 villa,villa,5000,60,"Ajman, Umm Al Quwain, Ras Al Khaimah, Fujairah",expatriate,1590.00,504.90,104.75,2199.65,0.00,0.00,2199.65
 villa,villa,5000,60,"Ajman, Umm Al Quwain, Ras Al Khaimah, Fujairah",national,375.00,198.00,28.65,601.65,0.00,0.00,601.65

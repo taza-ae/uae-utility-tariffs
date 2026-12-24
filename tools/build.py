@@ -12,7 +12,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, "..")
-TODAY_OF_DATA = "2026-12-23"       # the day the comparison is priced on; moved by hand with each check of the pages
+TODAY_OF_DATA = "2026-12-24"       # the day the comparison is priced on; moved by hand with each check of the pages
 
 SERVICES = ("electricity", "electricity_surcharge", "electricity_meter_charge", "water", "water_surcharge",
             "water_meter_charge", "vat", "sewerage", "municipality_fee")
@@ -36,7 +36,7 @@ def validate(records, sources):
             assert k in r, (r.get("id"), "lacks", k)
         assert r["service"] in SERVICES and r["kind"] in KINDS, r["id"]
         assert r["customer"] in ("expatriate", "national", "any") and r["property"] in ("flat", "villa", "any"), r["id"]
-        assert r["source"] in ids, (r["id"], r["source"])
+        assert r["source"] in ids and r.get("start_source", r["source"]) in ids, (r["id"], r["source"])
         assert r["from"] is None or r["to"] is None or r["from"] < r["to"], r["id"]
         if r["kind"] == "bands":
             tops = [b["up_to"] for b in r["value"]]
@@ -51,8 +51,9 @@ def validate(records, sources):
         for k in ("id", "title", "publisher", "url", "read", "how", "terms", "watch"):
             assert k in s, (s["id"], "lacks", k)
         assert s["url"].startswith("http"), s["id"]
-    used = {r["source"] for r in records}
-    assert ids - used <= {"uae_electricity", "mof_vat"} | used, "unused sources"
+    used = {r["source"] for r in records} | {r["start_source"] for r in records if "start_source" in r}
+    notes = " ".join(r.get("note", "") for r in records)
+    assert all(i in used or i in notes for i in ids - {"uae_electricity"}), "a source no record names"
 
 
 def value_text(r):
@@ -77,7 +78,8 @@ def table(rows, header):
 def sources_md(records, sources):
     by = {}
     for r in records:
-        by.setdefault(r["source"], []).append(r["id"])
+        for i in {r["source"], r.get("start_source", r["source"])} | {x["id"] for x in sources if x["id"] in r.get("note", "")}:
+            by.setdefault(i, []).append(r["id"])
     s = ["# Sources", "",
          "Every figure in [`data/records.json`](data/records.json) names one of the pages below and the place on it "
          "where the figure stands. This file is written by `tools/build.py` from "
@@ -96,7 +98,8 @@ def sources_md(records, sources):
             s.append("- Archived copy: <%s>" % x["archive"])
         s.append("- Read on %s: %s" % (x["read"], x["how"]))
         s.append("- Reuse terms: %s" % x["terms"])
-        s.append("- Watched by the weekly check: %s" % ("yes, %d phrases" % len(x["watch"]["phrases"]) if x["watch"] else "no, read by hand"))
+        s.append("- Watched by the weekly check: %s" % ("yes, %d phrases" % len(x["watch"]["phrases"]) if x["watch"] else "no, read by hand" + (
+            "; the check says when %d days have passed" % x["read_again_after_days"] if x.get("read_again_after_days") else "")))
         ids = sorted(set(by.get(x["id"], [])))
         s.append("- Records: %s" % (", ".join("`%s`" % i for i in ids) if ids else "none; background for the README"))
         s.append("")
@@ -110,10 +113,10 @@ def outputs():
     out = {"python/uae_utility_tariffs/data.json": bundle, "js/data.json": bundle,
            "js/data.js": "window.UAE_UTILITY_TARIFFS_DATA=" + bundle.strip() + ";\n"}
     header = ["id", "utility", "emirates", "service", "customer", "property", "kind", "value", "unit", "from", "to",
-              "source", "source_url", "where", "checked", "note"]
+              "source", "source_url", "start_source", "where", "checked", "note"]
     url = {s["id"]: s["url"] for s in srcs}
     row = lambda r: [r["id"], r["utility"], "; ".join(r["emirates"]), r["service"], r["customer"], r["property"], r["kind"],
-                     value_text(r), r["unit"], r["from"] or "", r["to"] or "", r["source"], url[r["source"]], r["where"],
+                     value_text(r), r["unit"], r["from"] or "", r["to"] or "", r["source"], url[r["source"]], r.get("start_source", ""), r["where"],
                      r["checked"], r.get("note", "")]
     out["history.csv"] = table([row(r) for r in recs], header)
     out["tariffs.csv"] = table([row(r) for r in recs if (r["from"] is None or r["from"] <= TODAY_OF_DATA)

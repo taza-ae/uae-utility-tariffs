@@ -1,5 +1,5 @@
 {
- "about": "Residential electricity and water tariffs of the seven emirates, with the fees that ride on the same bill. One record per figure and per period it applied. Amounts in AED. 'from' is the first day a version applied and 'to' the first day it no longer did; null means not documented (from) or still in force (to).",
+ "about": "Residential electricity and water tariffs of the seven emirates, with the fees that ride on the same bill. One record per figure and per period it applied. Amounts in AED. 'from' is the first day a version applied and 'to' the first day it no longer did; null means not documented (from) or still in force (to). 'start_source', where present, is the source of the start date when it is not the page the figure was read on.",
  "records": [
   {
    "id": "dubai.electricity",
@@ -34,10 +34,48 @@
    "from": "2011-01-01",
    "to": null,
    "source": "dewa_slab_tariff",
-   "where": "Electricity Tariff, table Residential/Commercial",
-   "checked": "2026-12-13",
+   "start_source": "dubai_ecr16_2011",
+   "where": "Electricity Tariff, table Residential/Commercial; start date and the same four rates in Schedule (1) of the resolution",
+   "checked": "2026-12-24",
    "same_record_in": "dewa.electricity_slabs",
-   "note": "DEWA's page calls the table Residential/Commercial. Whether DEWA bills UAE nationals at other rates is not in this file; see GAPS.md."
+   "note": "DEWA's page calls the table Residential/Commercial. It is the general tariff; the homes of UAE nationals have their own (dubai.electricity.national)."
+  },
+  {
+   "id": "dubai.electricity.national",
+   "utility": "dewa",
+   "emirates": [
+    "Dubai"
+   ],
+   "service": "electricity",
+   "customer": "national",
+   "property": "any",
+   "kind": "bands",
+   "value": [
+    {
+     "up_to": 2000,
+     "rate": 0.075
+    },
+    {
+     "up_to": 4000,
+     "rate": 0.09
+    },
+    {
+     "up_to": 6000,
+     "rate": 0.105
+    },
+    {
+     "up_to": null,
+     "rate": 0.125
+    }
+   ],
+   "unit": "AED per kWh",
+   "period": "month",
+   "from": "2011-01-01",
+   "to": null,
+   "source": "dubai_ecr16_2011",
+   "where": "Schedule (1), Residences and farms of UAE nationals; start date in Article (3)",
+   "checked": "2026-12-24",
+   "note": "No fuel surcharge: Article (2)(f) exempts the private residences and farms of UAE nationals. The federal statistics table still gives the same four rates for 2023, its last year (source uaestat_electricity); no later decision was found. DEWA's tariff page shows the general tariff only. Families on social benefits had the first 6,000 kWh a month free under the October 2011 decision (source wam_2011_dubai_water); bill() does not apply that."
   },
   {
    "id": "dubai.electricity.fuel_surcharge",
@@ -95,7 +133,7 @@
    "to": null,
    "source": "dewa_slab_tariff",
    "where": "Fuel Surcharge block, December 2026",
-   "checked": "2026-12-13",
+   "checked": "2026-12-24",
    "same_record_in": "dewa.electricity_fuel_surcharge",
    "note": "Published month by month; 6 fils on every month from August 2022 to December 2026."
   },
@@ -128,7 +166,8 @@
    "from": "2011-01-01",
    "to": "2025-03-01",
    "source": "dewa_slab_tariff_archive",
-   "where": "Water Tariff, Residential, archived copies of October 2019 to January 2025",
+   "start_source": "dubai_ecr16_2011",
+   "where": "Water Tariff, Residential, archived copies of October 2019 to January 2025; start date and the same rates in Schedule (2) of the resolution",
    "checked": "2026-12-13",
    "same_record_in": "dewa.water_slabs"
   },
@@ -162,9 +201,67 @@
    "to": null,
    "source": "dewa_slab_tariff",
    "where": "Water Tariff, Residential",
-   "checked": "2026-12-13",
+   "checked": "2026-12-24",
    "same_record_in": "dewa.water_slabs",
    "note": "The same prices per litre as before March 2025 (7.70 = 0.035 x 220); the unit changed from the imperial gallon to the cubic metre."
+  },
+  {
+   "id": "dubai.water.national",
+   "utility": "dewa",
+   "emirates": [
+    "Dubai"
+   ],
+   "service": "water",
+   "customer": "national",
+   "property": "any",
+   "kind": "bands",
+   "value": [
+    {
+     "up_to": 10000,
+     "rate": 0
+    },
+    {
+     "up_to": null,
+     "rate": 0.015
+    }
+   ],
+   "unit": "AED per imperial gallon",
+   "period": "month",
+   "from": "2011-01-01",
+   "to": "2011-10-01",
+   "source": "dubai_ecr16_2011",
+   "where": "Schedule (2), Residences and farms of UAE nationals; start date in Article (3)",
+   "checked": "2026-12-24",
+   "note": "The first 10,000 gallons a month are free. No fuel surcharge: Article (2)(f)."
+  },
+  {
+   "id": "dubai.water.national",
+   "utility": "dewa",
+   "emirates": [
+    "Dubai"
+   ],
+   "service": "water",
+   "customer": "national",
+   "property": "any",
+   "kind": "bands",
+   "value": [
+    {
+     "up_to": 20000,
+     "rate": 0
+    },
+    {
+     "up_to": null,
+     "rate": 0.015
+    }
+   ],
+   "unit": "AED per imperial gallon",
+   "period": "month",
+   "from": "2011-10-01",
+   "to": null,
+   "source": "wam_2011_dubai_water",
+   "where": "first paragraph: the free slab raised from 10,000 to 20,000 gallons a month",
+   "checked": "2026-12-24",
+   "note": "The first 20,000 gallons (91 m3) a month are free, 1.5 fils a gallon above. The decision was announced on 5 October 2011 and applied from that month; the day is our reading. The federal statistics table gives the same for 2015 to 2024 (source uaestat_water). No fuel surcharge."
   },
   {
    "id": "dubai.water.fuel_surcharge",
@@ -239,7 +336,7 @@
    "to": null,
    "source": "dewa_slab_tariff",
    "where": "Fuel Surcharge block, Water",
-   "checked": "2026-12-13",
+   "checked": "2026-12-24",
    "same_record_in": "dewa.water_fuel_surcharge"
   },
   {
@@ -258,7 +355,7 @@
    "to": null,
    "source": "dewa_slab_tariff",
    "where": "Electricity Tariff, Meter Service Charge, meter type 1",
-   "checked": "2026-12-13",
+   "checked": "2026-12-24",
    "same_record_in": "dewa.electricity_meter_service_charge",
    "note": "Meter type 1; type 2 is AED 6 and type 3 AED 35. First seen on the archived copy of 23 May 2025; the page gives no start date and no period, so 'a month' is our reading. DEWA's own calculator leaves it out, and so does bill() unless asked."
   },
@@ -278,7 +375,7 @@
    "to": null,
    "source": "dewa_slab_tariff",
    "where": "Water Tariff, Meter Service Charge, meter type 1",
-   "checked": "2026-12-13",
+   "checked": "2026-12-24",
    "same_record_in": "dewa.water_meter_service_charge",
    "note": "Meter type 1; type 2 is AED 7. Same reading as the electricity meter charge."
   },
@@ -297,10 +394,11 @@
    "from": "2018-01-01",
    "to": null,
    "source": "dewa_slab_tariff",
+   "start_source": "mof_vat",
    "where": "note under each tariff table",
-   "checked": "2026-12-13",
+   "checked": "2026-12-24",
    "same_record_in": "dewa.vat",
-   "note": "The start date is that of UAE VAT (source mof_vat)."
+   "note": "The start date is that of UAE VAT."
   },
   {
    "id": "dubai.sewerage",
@@ -389,7 +487,7 @@
     "Dubai"
    ],
    "service": "municipality_fee",
-   "customer": "any",
+   "customer": "expatriate",
    "property": "any",
    "kind": "share",
    "value": 0.05,
@@ -398,9 +496,9 @@
    "to": null,
    "source": "uae_leasing",
    "where": "Registering lease agreements, Dubai",
-   "checked": "2026-12-13",
+   "checked": "2026-12-24",
    "same_record_in": "dm.housing_fee",
-   "note": "Called the housing fee in Dubai. The pages we read state no start date and no exemption."
+   "note": "Called the housing fee in Dubai. The government portal gives the rate and no exemption; the municipality's finance department has said that the fee does not apply to UAE nationals (source gulfnews_housing_fee, an interview of 2009). No official page with the exemption was found, so bill() leaves the fee out for nationals and says so."
   },
   {
    "id": "abudhabi.electricity.national.flat",
@@ -1222,7 +1320,7 @@
     "Sharjah"
    ],
    "service": "electricity",
-   "customer": "any",
+   "customer": "expatriate",
    "property": "any",
    "kind": "bands",
    "value": [
@@ -1249,8 +1347,27 @@
    "to": null,
    "source": "sewa_calculator",
    "where": "SEWA energy calculator, script of the page: multipliers [23, 28, 32, 38] at 2,000, 4,000 and 6,000 kWh",
-   "checked": "2026-12-23",
-   "note": "The calculator offers one residential choice, 'Residential (Local/Expat)', and one set of rates. SEWA's website has no tariff page and gives no start date."
+   "checked": "2026-12-24",
+   "note": "The calculator's one residential choice is labelled 'Residential (Local/Expat)', yet UAE nationals are billed at their own tariff (sharjah.electricity.national), which the calculator does not show. SEWA's website has no tariff page and gives no start date."
+  },
+  {
+   "id": "sharjah.electricity.national",
+   "utility": "sewa",
+   "emirates": [
+    "Sharjah"
+   ],
+   "service": "electricity",
+   "customer": "national",
+   "property": "any",
+   "kind": "rate",
+   "value": 0.075,
+   "unit": "AED per kWh",
+   "from": null,
+   "to": null,
+   "source": "uaestat_electricity",
+   "where": "Sharjah, residential, citizens: 7.5 fils in every slab, 2016 to 2023",
+   "checked": "2026-12-24",
+   "note": "SEWA's director of subscriber services gave the same 7.5 fils in May 2026 (source khaleej_2026_sewa): it applies to the home of a UAE passport holder, non-national family members included. SEWA's calculator shows only the general tariff. No source says whether the fuel surcharge is added for nationals; bill() leaves it out and says how much it would be."
   },
   {
    "id": "sharjah.electricity.fuel_surcharge",
@@ -1259,7 +1376,7 @@
     "Sharjah"
    ],
    "service": "electricity_surcharge",
-   "customer": "any",
+   "customer": "expatriate",
    "property": "any",
    "kind": "rate",
    "value": 0.06,
@@ -1268,7 +1385,7 @@
    "to": null,
    "source": "sewa_calculator",
    "where": "SEWA energy calculator, script of the page: fuel surcharge table, ecq * 6 / 100",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "id": "sharjah.water",
@@ -1277,7 +1394,7 @@
     "Sharjah"
    ],
    "service": "water",
-   "customer": "any",
+   "customer": "expatriate",
    "property": "any",
    "kind": "bands",
    "value": [
@@ -1300,8 +1417,27 @@
    "to": null,
    "source": "sewa_calculator",
    "where": "SEWA energy calculator, script of the page: multipliers [3.5, 4, 4.6] at 6,000 and 12,000 gallons",
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "note": "The page says gallons; we read them as imperial gallons, the gallon of UAE water bills."
+  },
+  {
+   "id": "sharjah.water.national",
+   "utility": "sewa",
+   "emirates": [
+    "Sharjah"
+   ],
+   "service": "water",
+   "customer": "national",
+   "property": "any",
+   "kind": "rate",
+   "value": 0.015,
+   "unit": "AED per imperial gallon",
+   "from": null,
+   "to": null,
+   "source": "uaestat_water",
+   "where": "Sharjah, citizens: 1.5 fils a gallon in both slabs, 2015 to 2024",
+   "checked": "2026-12-24",
+   "note": "The federal statistics table is the only official page found with this rate; SEWA's calculator does not show it."
   },
   {
    "id": "sharjah.water.fuel_surcharge",
@@ -1310,7 +1446,7 @@
     "Sharjah"
    ],
    "service": "water_surcharge",
-   "customer": "any",
+   "customer": "expatriate",
    "property": "any",
    "kind": "rate",
    "value": 0.005,
@@ -1319,7 +1455,7 @@
    "to": null,
    "source": "sewa_calculator",
    "where": "SEWA energy calculator, script of the page: fuel surcharge table, wq * 0.5 / 100",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "id": "sharjah.vat",
@@ -1336,9 +1472,10 @@
    "from": "2018-01-01",
    "to": null,
    "source": "sewa_calculator",
+   "start_source": "mof_vat",
    "where": "SEWA energy calculator, script of the page: 'VAT @ 5%', totalBill * 0.05",
    "checked": "2026-12-23",
-   "note": "The start date is that of UAE VAT (source mof_vat)."
+   "note": "The start date is that of UAE VAT."
   },
   {
    "id": "sharjah.sewerage",

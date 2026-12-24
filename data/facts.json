@@ -1,5 +1,5 @@
 {
- "priced_on": "2026-12-23",
+ "priced_on": "2026-12-24",
  "homes": {
   "flat_small": {
    "property": "flat",
@@ -41,6 +41,17 @@
      "total": 569.09
     },
     {
+     "emirate": "Dubai",
+     "customer": "national",
+     "electricity": 45.0,
+     "water": 0.0,
+     "vat": 2.25,
+     "utility_total": 47.25,
+     "sewerage": 0.0,
+     "municipality_fee": 0.0,
+     "total": 47.25
+    },
+    {
      "emirate": "Sharjah",
      "customer": "expatriate",
      "electricity": 174.0,
@@ -54,13 +65,13 @@
     {
      "emirate": "Sharjah",
      "customer": "national",
-     "electricity": 174.0,
-     "water": 87.99,
-     "vat": 13.1,
-     "utility_total": 275.09,
+     "electricity": 45.0,
+     "water": 33.0,
+     "vat": 3.9,
+     "utility_total": 81.9,
      "sewerage": 0.0,
      "municipality_fee": 0.0,
-     "total": 275.09
+     "total": 81.9
     },
     {
      "emirate": "Ajman, Umm Al Quwain, Ras Al Khaimah, Fujairah",
@@ -126,6 +137,17 @@
      "total": 1187.87
     },
     {
+     "emirate": "Dubai",
+     "customer": "national",
+     "electricity": 112.5,
+     "water": 0.0,
+     "vat": 5.63,
+     "utility_total": 118.13,
+     "sewerage": 0.0,
+     "municipality_fee": 0.0,
+     "total": 118.13
+    },
+    {
      "emirate": "Sharjah",
      "customer": "expatriate",
      "electricity": 435.0,
@@ -139,13 +161,13 @@
     {
      "emirate": "Sharjah",
      "customer": "national",
-     "electricity": 435.0,
-     "water": 175.98,
-     "vat": 30.55,
-     "utility_total": 641.53,
+     "electricity": 112.5,
+     "water": 65.99,
+     "vat": 8.92,
+     "utility_total": 187.41,
      "sewerage": 0.0,
      "municipality_fee": 0.0,
-     "total": 641.53
+     "total": 187.41
     },
     {
      "emirate": "Ajman, Umm Al Quwain, Ras Al Khaimah, Fujairah",
@@ -211,6 +233,17 @@
      "total": 3628.46
     },
     {
+     "emirate": "Dubai",
+     "customer": "national",
+     "electricity": 435.0,
+     "water": 0.0,
+     "vat": 21.75,
+     "utility_total": 456.75,
+     "sewerage": 0.0,
+     "municipality_fee": 0.0,
+     "total": 456.75
+    },
+    {
      "emirate": "Sharjah",
      "customer": "expatriate",
      "electricity": 1640.0,
@@ -224,13 +257,13 @@
     {
      "emirate": "Sharjah",
      "customer": "national",
-     "electricity": 1640.0,
-     "water": 571.1,
-     "vat": 110.56,
-     "utility_total": 2321.66,
+     "electricity": 375.0,
+     "water": 197.97,
+     "vat": 28.65,
+     "utility_total": 601.62,
      "sewerage": 0.0,
      "municipality_fee": 0.0,
-     "total": 2321.66
+     "total": 601.62
     },
     {
      "emirate": "Ajman, Umm Al Quwain, Ras Al Khaimah, Fujairah",
@@ -257,7 +290,7 @@
    ]
   }
  },
- "records": 61,
- "records_in_force": 32,
- "sources": 15
+ "records": 66,
+ "records_in_force": 36,
+ "sources": 21
 }

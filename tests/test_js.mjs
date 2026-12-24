@@ -25,5 +25,5 @@ for (const c of cases) {
   if (lines !== JSON.stringify(c.lines)) throw new Error(`${JSON.stringify(c.input)} lines: ${lines}`);
   if (b.notes.length !== c.notes) throw new Error(`${JSON.stringify(c.input)} notes`);
 }
-if (ut.compare({ kwh: 1500, water_m3: 20, on: "2026-12-23" }).length !== 7) throw new Error("compare");
+if (ut.compare({ kwh: 1500, water_m3: 20, on: "2026-12-24" }).length !== 8) throw new Error("compare");
 console.log(`ok: ${cases.length} cases, ${values} values equal to the Python library, ${refused} refused in both`);

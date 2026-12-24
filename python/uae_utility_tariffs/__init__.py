@@ -13,7 +13,7 @@ import json
 import math
 import os
 
-__version__ = "1.0.1"
+__version__ = "1.1.0"
 _HERE = os.path.dirname(os.path.abspath(__file__))
 with open(os.path.join(_HERE, "data.json"), encoding="utf-8") as _f:
     DATA = json.load(_f)
@@ -118,25 +118,29 @@ def bill(emirate, customer="expatriate", property="flat", kwh=0, water_m3=0, day
         add(service, service, rec, quantity, unit, _charge(rec, quantity, days))
         return rec
 
-    if key == "dubai" and customer == "national":
-        raise ValueError("Dubai's tariff for UAE nationals is not in this file; see GAPS.md")
     if key == "abudhabi":
         suffixes = [".%s.%s" % (customer, property), ".%s.any" % customer]
-    elif key == "northern":
+    elif key == "northern" or customer == "national":
         suffixes = [".%s" % customer]
     else:
         suffixes = [""]
     metered("electricity", suffixes, kwh)
     metered("water", suffixes, water_m3)
 
-    if not (key == "northern" and customer == "national"):
-        for service, group, quantity in (("electricity", "electricity", kwh), ("water", "water", water_m3)):
-            rec = record("%s.%s.fuel_surcharge" % (key, service), on, required=False)
-            if rec:
-                q = quantity * GALLONS_PER_M3 if "gallon" in rec["unit"] else quantity
+    left_out = 0.0                 # the surcharge an expatriate would pay on the same reading
+    for service, group, quantity in (("electricity", "electricity", kwh), ("water", "water", water_m3)):
+        rec = record("%s.%s.fuel_surcharge" % (key, service), on, required=False)
+        if rec:
+            q = quantity * GALLONS_PER_M3 if "gallon" in rec["unit"] else quantity
+            if customer == "national":
+                left_out += _r2(q * rec["value"])
+            else:
                 add(group, "fuel surcharge", rec, q, rec["unit"].replace("AED per ", ""), q * rec["value"])
-            elif key == "dubai":
-                raise ValueError("Dubai's fuel surcharge is not documented here before October 2019")
+        elif key == "dubai" and customer == "expatriate":
+            raise ValueError("Dubai's fuel surcharge is not documented here before October 2019")
+    if key == "sharjah" and customer == "national":
+        notes.append("sharjah.electricity.national: no source says whether the fuel surcharge is billed to UAE nationals, so "
+                     "it is left out; at the general rates it would add AED %.2f before VAT" % left_out)
     if key == "dubai" and include_meter_charges:
         for service in ("electricity", "water"):
             rec = record("dubai.%s.meter_charge" % service, on, required=False)
@@ -175,12 +179,14 @@ def bill(emirate, customer="expatriate", property="flat", kwh=0, water_m3=0, day
     fee = 0.0
     if annual_rent:
         rec = record("dubai.housing_fee" if key == "dubai" else "%s.municipality_fee" % key, on, required=False)
-        if rec and not (key == "abudhabi" and customer == "national"):
+        if rec and customer == "expatriate":
             add("municipality_fee", "housing fee" if key == "dubai" else "municipality fee", rec, annual_rent,
                 "AED of yearly rent", annual_rent * rec["value"] / 12)
             fee = lines[-1]["amount"]
             if key == "abudhabi":
                 notes.append("abudhabi.municipality_fee: charged on the rent or the rental index, whichever is higher")
+        elif rec and key == "dubai":
+            notes.append("dubai.housing_fee: left out for UAE nationals, to whom it does not apply; see GAPS.md")
         elif not rec and key in ("sharjah", "northern"):
             notes.append("no fee on rent is collected with this utility's bill in the sources of this file")
 
@@ -195,7 +201,7 @@ def bill(emirate, customer="expatriate", property="flat", kwh=0, water_m3=0, day
 
 def compare(kwh, water_m3, property="flat", days=30, on=None, annual_rent=None):
     """The same consumption on every tariff: Abu Dhabi, Dubai, Sharjah and the four northern emirates (one tariff),
-    for expatriates and for UAE nationals where the tariff is in this file."""
+    for expatriates and for UAE nationals."""
     out = []
     for emirate in ("Abu Dhabi", "Dubai", "Sharjah", "Ajman"):
         for customer in ("expatriate", "national"):

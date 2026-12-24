@@ -6,10 +6,11 @@
    "title": "Slab Tariff (electricity, water, meter service charge, fuel surcharge)",
    "publisher": "Dubai Electricity and Water Authority (DEWA)",
    "url": "https://www.dewa.gov.ae/en/consumer/billing/slab-tariff",
-   "read": "2026-12-13",
-   "how": "by hand in a browser, as part of the monthly check of dubai-home-running-costs; DEWA's site refuses automated reading",
+   "read": "2026-12-24",
+   "how": "by hand in a browser; DEWA's site answers a script with 403, so the weekly check says when the next reading is due",
    "terms": "all rights reserved; figures cited, page not copied",
-   "watch": null
+   "watch": null,
+   "read_again_after_days": 35
   },
   {
    "id": "dewa_slab_tariff_archive",
@@ -19,6 +20,37 @@
    "read": "2026-12-13",
    "how": "read for dubai-home-running-costs, which lists the dated copy behind every month",
    "terms": "rights stay with the publisher",
+   "watch": null
+  },
+  {
+   "id": "dubai_ecr16_2011",
+   "title": "Executive Council Resolution No. (16) of 2011 approving the electricity and water tariff in the Emirate of Dubai",
+   "publisher": "Dubai Legislation Portal (Supreme Legislation Committee)",
+   "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2011/Executive%20Council%20Resolution%20No.%20(16)%20of%202011.html",
+   "read": "2026-12-24",
+   "how": "page, English translation; the Arabic text prevails",
+   "terms": "official legislation",
+   "watch": {
+    "mode": "text",
+    "phrases": [
+     "Residences and farms of UAE nationals From 1 to 2,000 kilowatt-hours 7.5 From 2,001 to 4,000 kilowatt-hours 9.0 From 4,001 to 6,000 kilowatt-hours 10.5 Over 6,000 kilowatt-hours 12.5",
+     "Residences and farms of UAE nationals From 1 to 10,000 gallons 0.0 Over 10,000 gallons 1.5",
+     "UAE nationals' private residences and farms will not be subject to the fuel surcharge",
+     "comes into force on 1 January 2011"
+    ]
+   }
+  },
+  {
+   "id": "wam_2011_dubai_water",
+   "title": "The free water slab of UAE nationals in Dubai raised to 20,000 gallons a month (5 October 2011, in Arabic)",
+   "publisher": "Emirates News Agency (WAM)",
+   "url": "https://www.wam.ae/ar/article/hsyp5u98-%D9%85%D8%AD%D9%85%D8%AF-%D8%A8%D9%86-%D8%B1%D8%A7%D8%B4%D8%AF-%D9%8A%D8%A3%D9%85%D8%B1-%D8%A8%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%B4%D8%B1%D9%8A%D8%AD%D8%A9-%D8%A7%D9%84%D9%85%D8%AC%D8%A7%D9%86%D9%8A%D8%A9-%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83",
+   "also": [
+    "https://www.albayan.ae/2011-10-05-1.1514311"
+   ],
+   "read": "2026-12-24",
+   "how": "page, Arabic",
+   "terms": "state news agency; cited with a link",
    "watch": null
   },
   {
@@ -56,6 +88,16 @@
      "The fee is calculated at 5 per cent based on either the rental value or the rental index"
     ]
    }
+  },
+  {
+   "id": "gulfnews_housing_fee",
+   "title": "The five per cent rule: No escape from housing fee",
+   "publisher": "Gulf News, interview with the finance department of Dubai Municipality (2009)",
+   "url": "https://gulfnews.com/uae/the-five-per-cent-rule-no-escape-from-housing-fee-1.459586",
+   "read": "2026-12-24",
+   "how": "page",
+   "terms": "newspaper; cited with a link",
+   "watch": null
   },
   {
    "id": "addc_tariff_2025",
@@ -163,7 +205,7 @@
    "publisher": "Sharjah Electricity, Water and Gas Authority (SEWA)",
    "url": "https://www.sewa.gov.ae/en/energy-calculator",
    "archive": "https://web.archive.org/web/2026*/https://www.sewa.gov.ae/en/energy-calculator",
-   "read": "2026-12-23",
+   "read": "2026-12-24",
    "how": "page and its script; the rates are in the script",
    "terms": "intellectual property of SEWA; no reproduction without authorisation; figures cited, page not copied",
    "watch": {
@@ -177,6 +219,36 @@
      "Residential (Local/Expat)"
     ]
    }
+  },
+  {
+   "id": "uaestat_electricity",
+   "title": "Electricity tariff by emirate, consumption slab and customer (DF_ELECTR_TCO)",
+   "publisher": "UAE.Stat, Federal Competitiveness and Statistics Centre, from the Ministry of Energy and Infrastructure",
+   "url": "https://uaestat.fcsc.gov.ae/vis?lc=en&df[ds]=FCSC-RDS&df[id]=DF_ELECTR_TCO&df[ag]=FCSA&df[vs]=5.3.0",
+   "read": "2026-12-24",
+   "how": "table read in a browser; years 2016 to 2023",
+   "terms": "federal open statistics; figures cited",
+   "watch": null
+  },
+  {
+   "id": "uaestat_water",
+   "title": "Water tariff by emirate, consumption slab and customer (DF_PW_WTARRIF_NE)",
+   "publisher": "UAE.Stat, Federal Competitiveness and Statistics Centre, from the Ministry of Energy and Infrastructure",
+   "url": "https://uaestat.fcsc.gov.ae/vis?lc=en&df[ds]=FCSC-RDS&df[id]=DF_PW_WTARRIF_NE&df[ag]=FCSA&df[vs]=5.7.0",
+   "read": "2026-12-24",
+   "how": "table read in a browser; years 2015 to 2024",
+   "terms": "federal open statistics; figures cited",
+   "watch": null
+  },
+  {
+   "id": "khaleej_2026_sewa",
+   "title": "The subsidised electricity tariff also covers non-national family members (15 May 2026, in Arabic)",
+   "publisher": "Al Khaleej newspaper, quoting SEWA",
+   "url": "https://www.alkhaleej.ae/2026-05-15/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%AA%D8%B9%D8%B1%D9%81%D8%A9-%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1-%D8%A7%D9%84%D9%85%D8%AF%D8%B9%D9%88%D9%85%D8%A9-%D8%AA%D8%B7%D8%A8%D9%82-%D8%B9%D9%84%D9%89-%D8%A3%D9%81%D8%B1%D8%A7%D8%AF-%D8%A7%D9%84%D8%A3%D8%B3%D8%B1%D8%A9-%D9%85%D9%86-%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B7%D9%86%D9%8A%D9%86",
+   "read": "2026-12-24",
+   "how": "page, Arabic",
+   "terms": "newspaper; cited with a link",
+   "watch": null
   },
   {
    "id": "wam_sharjah_sewerage",

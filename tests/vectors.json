@@ -7,7 +7,7 @@
 "property": "flat",
 "kwh": 0,
 "water_m3": 0,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 0.0,
@@ -37,7 +37,7 @@
 "property": "flat",
 "kwh": 350,
 "water_m3": 6,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 93.8,
@@ -67,7 +67,7 @@
 "property": "flat",
 "kwh": 600,
 "water_m3": 10,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 160.8,
@@ -97,7 +97,7 @@
 "property": "flat",
 "kwh": 2000,
 "water_m3": 27,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 587.8,
@@ -127,7 +127,7 @@
 "property": "flat",
 "kwh": 2001,
 "water_m3": 28,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 588.11,
@@ -157,7 +157,7 @@
 "property": "flat",
 "kwh": 4500,
 "water_m3": 55,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 1350.3,
@@ -187,7 +187,7 @@
 "property": "flat",
 "kwh": 7300.5,
 "water_m3": 56.4,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 2204.45,
@@ -217,7 +217,7 @@
 "property": "flat",
 "kwh": 12000,
 "water_m3": 180,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 3637.8,
@@ -247,7 +247,7 @@
 "property": "villa",
 "kwh": 0,
 "water_m3": 0,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 0.0,
@@ -277,7 +277,7 @@
 "property": "villa",
 "kwh": 350,
 "water_m3": 6,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 93.8,
@@ -307,7 +307,7 @@
 "property": "villa",
 "kwh": 600,
 "water_m3": 10,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 160.8,
@@ -337,7 +337,7 @@
 "property": "villa",
 "kwh": 2000,
 "water_m3": 27,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 536.0,
@@ -367,7 +367,7 @@
 "property": "villa",
 "kwh": 2001,
 "water_m3": 28,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 536.27,
@@ -397,7 +397,7 @@
 "property": "villa",
 "kwh": 4500,
 "water_m3": 55,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 1206.0,
@@ -427,7 +427,7 @@
 "property": "villa",
 "kwh": 7300.5,
 "water_m3": 56.4,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 2004.65,
@@ -457,7 +457,7 @@
 "property": "villa",
 "kwh": 12000,
 "water_m3": 180,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 3438.0,
@@ -487,7 +487,7 @@
 "property": "flat",
 "kwh": 0,
 "water_m3": 0,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 0.0,
@@ -517,7 +517,7 @@
 "property": "flat",
 "kwh": 350,
 "water_m3": 6,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 23.45,
@@ -547,7 +547,7 @@
 "property": "flat",
 "kwh": 600,
 "water_m3": 10,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 40.2,
@@ -577,7 +577,7 @@
 "property": "flat",
 "kwh": 2000,
 "water_m3": 27,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 142.8,
@@ -607,7 +607,7 @@
 "property": "flat",
 "kwh": 2001,
 "water_m3": 28,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 142.88,
@@ -637,7 +637,7 @@
 "property": "flat",
 "kwh": 4500,
 "water_m3": 55,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 330.3,
@@ -667,7 +667,7 @@
 "property": "flat",
 "kwh": 7300.5,
 "water_m3": 56.4,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 540.34,
@@ -697,7 +697,7 @@
 "property": "flat",
 "kwh": 12000,
 "water_m3": 180,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 892.8,
@@ -727,7 +727,7 @@
 "property": "villa",
 "kwh": 0,
 "water_m3": 0,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 0.0,
@@ -757,7 +757,7 @@
 "property": "villa",
 "kwh": 350,
 "water_m3": 6,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 23.45,
@@ -787,7 +787,7 @@
 "property": "villa",
 "kwh": 600,
 "water_m3": 10,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 40.2,
@@ -817,7 +817,7 @@
 "property": "villa",
 "kwh": 2000,
 "water_m3": 27,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 134.0,
@@ -847,7 +847,7 @@
 "property": "villa",
 "kwh": 2001,
 "water_m3": 28,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 134.07,
@@ -877,7 +877,7 @@
 "property": "villa",
 "kwh": 4500,
 "water_m3": 55,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 301.5,
@@ -907,7 +907,7 @@
 "property": "villa",
 "kwh": 7300.5,
 "water_m3": 56.4,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 489.13,
@@ -937,7 +937,7 @@
 "property": "villa",
 "kwh": 12000,
 "water_m3": 180,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 804.0,
@@ -967,7 +967,7 @@
 "property": "flat",
 "kwh": 0,
 "water_m3": 0,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 0.0,
@@ -1009,7 +1009,7 @@
 "property": "flat",
 "kwh": 350,
 "water_m3": 6,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 101.5,
@@ -1055,7 +1055,7 @@
 "property": "flat",
 "kwh": 600,
 "water_m3": 10,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 174.0,
@@ -1101,7 +1101,7 @@
 "property": "flat",
 "kwh": 2000,
 "water_m3": 27,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 580.0,
@@ -1147,7 +1147,7 @@
 "property": "flat",
 "kwh": 2001,
 "water_m3": 28,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 580.34,
@@ -1193,7 +1193,7 @@
 "property": "flat",
 "kwh": 4500,
 "water_m3": 55,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 1450.0,
@@ -1239,7 +1239,7 @@
 "property": "flat",
 "kwh": 7300.5,
 "water_m3": 56.4,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 2592.22,
@@ -1285,7 +1285,7 @@
 "property": "flat",
 "kwh": 12000,
 "water_m3": 180,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 4660.0,
@@ -1331,7 +1331,7 @@
 "property": "villa",
 "kwh": 0,
 "water_m3": 0,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 0.0,
@@ -1373,7 +1373,7 @@
 "property": "villa",
 "kwh": 350,
 "water_m3": 6,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 101.5,
@@ -1419,7 +1419,7 @@
 "property": "villa",
 "kwh": 600,
 "water_m3": 10,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 174.0,
@@ -1465,7 +1465,7 @@
 "property": "villa",
 "kwh": 2000,
 "water_m3": 27,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 580.0,
@@ -1511,7 +1511,7 @@
 "property": "villa",
 "kwh": 2001,
 "water_m3": 28,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 580.34,
@@ -1557,7 +1557,7 @@
 "property": "villa",
 "kwh": 4500,
 "water_m3": 55,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 1450.0,
@@ -1603,7 +1603,7 @@
 "property": "villa",
 "kwh": 7300.5,
 "water_m3": 56.4,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 2592.22,
@@ -1649,7 +1649,7 @@
 "property": "villa",
 "kwh": 12000,
 "water_m3": 180,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 4660.0,
@@ -1695,9 +1695,28 @@
 "property": "flat",
 "kwh": 0,
 "water_m3": 0,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
-"error": true
+"result": {
+"electricity": 0.0,
+"water": 0.0,
+"vat": 0.0,
+"utility_total": 0.0,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 0.0
+},
+"lines": [
+[
+"dubai.electricity.national",
+0.0
+],
+[
+"dubai.water.national",
+0.0
+]
+],
+"notes": 0
 },
 {
 "input": {
@@ -1706,9 +1725,32 @@
 "property": "flat",
 "kwh": 350,
 "water_m3": 6,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
-"error": true
+"result": {
+"electricity": 26.25,
+"water": 0.0,
+"vat": 1.31,
+"utility_total": 27.56,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 27.56
+},
+"lines": [
+[
+"dubai.electricity.national",
+26.25
+],
+[
+"dubai.water.national",
+0.0
+],
+[
+"dubai.vat",
+1.31
+]
+],
+"notes": 0
 },
 {
 "input": {
@@ -1717,9 +1759,32 @@
 "property": "flat",
 "kwh": 600,
 "water_m3": 10,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
-"error": true
+"result": {
+"electricity": 45.0,
+"water": 0.0,
+"vat": 2.25,
+"utility_total": 47.25,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 47.25
+},
+"lines": [
+[
+"dubai.electricity.national",
+45.0
+],
+[
+"dubai.water.national",
+0.0
+],
+[
+"dubai.vat",
+2.25
+]
+],
+"notes": 0
 },
 {
 "input": {
@@ -1728,9 +1793,32 @@
 "property": "flat",
 "kwh": 2000,
 "water_m3": 27,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
-"error": true
+"result": {
+"electricity": 150.0,
+"water": 0.0,
+"vat": 7.5,
+"utility_total": 157.5,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 157.5
+},
+"lines": [
+[
+"dubai.electricity.national",
+150.0
+],
+[
+"dubai.water.national",
+0.0
+],
+[
+"dubai.vat",
+7.5
+]
+],
+"notes": 0
 },
 {
 "input": {
@@ -1739,9 +1827,32 @@
 "property": "flat",
 "kwh": 2001,
 "water_m3": 28,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
-"error": true
+"result": {
+"electricity": 150.09,
+"water": 0.0,
+"vat": 7.5,
+"utility_total": 157.59,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 157.59
+},
+"lines": [
+[
+"dubai.electricity.national",
+150.09
+],
+[
+"dubai.water.national",
+0.0
+],
+[
+"dubai.vat",
+7.5
+]
+],
+"notes": 0
 },
 {
 "input": {
@@ -1750,9 +1861,32 @@
 "property": "flat",
 "kwh": 4500,
 "water_m3": 55,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
-"error": true
+"result": {
+"electricity": 382.5,
+"water": 0.0,
+"vat": 19.13,
+"utility_total": 401.63,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 401.63
+},
+"lines": [
+[
+"dubai.electricity.national",
+382.5
+],
+[
+"dubai.water.national",
+0.0
+],
+[
+"dubai.vat",
+19.13
+]
+],
+"notes": 0
 },
 {
 "input": {
@@ -1761,9 +1895,32 @@
 "property": "flat",
 "kwh": 7300.5,
 "water_m3": 56.4,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
-"error": true
+"result": {
+"electricity": 702.56,
+"water": 0.0,
+"vat": 35.13,
+"utility_total": 737.69,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 737.69
+},
+"lines": [
+[
+"dubai.electricity.national",
+702.56
+],
+[
+"dubai.water.national",
+0.0
+],
+[
+"dubai.vat",
+35.13
+]
+],
+"notes": 0
 },
 {
 "input": {
@@ -1772,9 +1929,32 @@
 "property": "flat",
 "kwh": 12000,
 "water_m3": 180,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
-"error": true
+"result": {
+"electricity": 1290.0,
+"water": 293.92,
+"vat": 79.2,
+"utility_total": 1663.12,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 1663.12
+},
+"lines": [
+[
+"dubai.electricity.national",
+1290.0
+],
+[
+"dubai.water.national",
+293.92
+],
+[
+"dubai.vat",
+79.2
+]
+],
+"notes": 0
 },
 {
 "input": {
@@ -1783,9 +1963,28 @@
 "property": "villa",
 "kwh": 0,
 "water_m3": 0,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
-"error": true
+"result": {
+"electricity": 0.0,
+"water": 0.0,
+"vat": 0.0,
+"utility_total": 0.0,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 0.0
+},
+"lines": [
+[
+"dubai.electricity.national",
+0.0
+],
+[
+"dubai.water.national",
+0.0
+]
+],
+"notes": 0
 },
 {
 "input": {
@@ -1794,9 +1993,32 @@
 "property": "villa",
 "kwh": 350,
 "water_m3": 6,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
-"error": true
+"result": {
+"electricity": 26.25,
+"water": 0.0,
+"vat": 1.31,
+"utility_total": 27.56,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 27.56
+},
+"lines": [
+[
+"dubai.electricity.national",
+26.25
+],
+[
+"dubai.water.national",
+0.0
+],
+[
+"dubai.vat",
+1.31
+]
+],
+"notes": 0
 },
 {
 "input": {
@@ -1805,9 +2027,32 @@
 "property": "villa",
 "kwh": 600,
 "water_m3": 10,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
-"error": true
+"result": {
+"electricity": 45.0,
+"water": 0.0,
+"vat": 2.25,
+"utility_total": 47.25,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 47.25
+},
+"lines": [
+[
+"dubai.electricity.national",
+45.0
+],
+[
+"dubai.water.national",
+0.0
+],
+[
+"dubai.vat",
+2.25
+]
+],
+"notes": 0
 },
 {
 "input": {
@@ -1816,9 +2061,32 @@
 "property": "villa",
 "kwh": 2000,
 "water_m3": 27,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
-"error": true
+"result": {
+"electricity": 150.0,
+"water": 0.0,
+"vat": 7.5,
+"utility_total": 157.5,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 157.5
+},
+"lines": [
+[
+"dubai.electricity.national",
+150.0
+],
+[
+"dubai.water.national",
+0.0
+],
+[
+"dubai.vat",
+7.5
+]
+],
+"notes": 0
 },
 {
 "input": {
@@ -1827,9 +2095,32 @@
 "property": "villa",
 "kwh": 2001,
 "water_m3": 28,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
-"error": true
+"result": {
+"electricity": 150.09,
+"water": 0.0,
+"vat": 7.5,
+"utility_total": 157.59,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 157.59
+},
+"lines": [
+[
+"dubai.electricity.national",
+150.09
+],
+[
+"dubai.water.national",
+0.0
+],
+[
+"dubai.vat",
+7.5
+]
+],
+"notes": 0
 },
 {
 "input": {
@@ -1838,9 +2129,32 @@
 "property": "villa",
 "kwh": 4500,
 "water_m3": 55,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
-"error": true
+"result": {
+"electricity": 382.5,
+"water": 0.0,
+"vat": 19.13,
+"utility_total": 401.63,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 401.63
+},
+"lines": [
+[
+"dubai.electricity.national",
+382.5
+],
+[
+"dubai.water.national",
+0.0
+],
+[
+"dubai.vat",
+19.13
+]
+],
+"notes": 0
 },
 {
 "input": {
@@ -1849,9 +2163,32 @@
 "property": "villa",
 "kwh": 7300.5,
 "water_m3": 56.4,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
-"error": true
+"result": {
+"electricity": 702.56,
+"water": 0.0,
+"vat": 35.13,
+"utility_total": 737.69,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 737.69
+},
+"lines": [
+[
+"dubai.electricity.national",
+702.56
+],
+[
+"dubai.water.national",
+0.0
+],
+[
+"dubai.vat",
+35.13
+]
+],
+"notes": 0
 },
 {
 "input": {
@@ -1860,9 +2197,32 @@
 "property": "villa",
 "kwh": 12000,
 "water_m3": 180,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
-"error": true
+"result": {
+"electricity": 1290.0,
+"water": 293.92,
+"vat": 79.2,
+"utility_total": 1663.12,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 1663.12
+},
+"lines": [
+[
+"dubai.electricity.national",
+1290.0
+],
+[
+"dubai.water.national",
+293.92
+],
+[
+"dubai.vat",
+79.2
+]
+],
+"notes": 0
 },
 {
 "input": {
@@ -1871,7 +2231,7 @@
 "property": "flat",
 "kwh": 0,
 "water_m3": 0,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 0.0,
@@ -1913,7 +2273,7 @@
 "property": "flat",
 "kwh": 350,
 "water_m3": 6,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 101.5,
@@ -1959,7 +2319,7 @@
 "property": "flat",
 "kwh": 600,
 "water_m3": 10,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 174.0,
@@ -2005,7 +2365,7 @@
 "property": "flat",
 "kwh": 2000,
 "water_m3": 27,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 580.0,
@@ -2051,7 +2411,7 @@
 "property": "flat",
 "kwh": 2001,
 "water_m3": 28,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 580.34,
@@ -2097,7 +2457,7 @@
 "property": "flat",
 "kwh": 4500,
 "water_m3": 55,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 1450.0,
@@ -2143,7 +2503,7 @@
 "property": "flat",
 "kwh": 7300.5,
 "water_m3": 56.4,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 2592.22,
@@ -2189,7 +2549,7 @@
 "property": "flat",
 "kwh": 12000,
 "water_m3": 180,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 4660.0,
@@ -2235,7 +2595,7 @@
 "property": "villa",
 "kwh": 0,
 "water_m3": 0,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 0.0,
@@ -2277,7 +2637,7 @@
 "property": "villa",
 "kwh": 350,
 "water_m3": 6,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 101.5,
@@ -2323,7 +2683,7 @@
 "property": "villa",
 "kwh": 600,
 "water_m3": 10,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 174.0,
@@ -2369,7 +2729,7 @@
 "property": "villa",
 "kwh": 2000,
 "water_m3": 27,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 580.0,
@@ -2415,7 +2775,7 @@
 "property": "villa",
 "kwh": 2001,
 "water_m3": 28,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 580.34,
@@ -2461,7 +2821,7 @@
 "property": "villa",
 "kwh": 4500,
 "water_m3": 55,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 1450.0,
@@ -2507,7 +2867,7 @@
 "property": "villa",
 "kwh": 7300.5,
 "water_m3": 56.4,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 2592.22,
@@ -2553,7 +2913,7 @@
 "property": "villa",
 "kwh": 12000,
 "water_m3": 180,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 4660.0,
@@ -2599,7 +2959,7 @@
 "property": "flat",
 "kwh": 0,
 "water_m3": 0,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 0.0,
@@ -2612,23 +2972,15 @@
 },
 "lines": [
 [
-"sharjah.electricity",
+"sharjah.electricity.national",
 0.0
 ],
 [
-"sharjah.water",
-0.0
-],
-[
-"sharjah.electricity.fuel_surcharge",
-0.0
-],
-[
-"sharjah.water.fuel_surcharge",
+"sharjah.water.national",
 0.0
 ]
 ],
-"notes": 4
+"notes": 3
 },
 {
 "input": {
@@ -2637,40 +2989,32 @@
 "property": "flat",
 "kwh": 350,
 "water_m3": 6,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
-"electricity": 101.5,
-"water": 52.79,
-"vat": 7.71,
-"utility_total": 162.0,
+"electricity": 26.25,
+"water": 19.8,
+"vat": 2.3,
+"utility_total": 48.35,
 "sewerage": 0.0,
 "municipality_fee": 0.0,
-"total": 162.0
+"total": 48.35
 },
 "lines": [
 [
-"sharjah.electricity",
-80.5
+"sharjah.electricity.national",
+26.25
 ],
 [
-"sharjah.water",
-46.19
-],
-[
-"sharjah.electricity.fuel_surcharge",
-21.0
-],
-[
-"sharjah.water.fuel_surcharge",
-6.6
+"sharjah.water.national",
+19.8
 ],
 [
 "sharjah.vat",
-7.71
+2.3
 ]
 ],
-"notes": 4
+"notes": 3
 },
 {
 "input": {
@@ -2679,40 +3023,32 @@
 "property": "flat",
 "kwh": 600,
 "water_m3": 10,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
-"electricity": 174.0,
-"water": 87.99,
-"vat": 13.1,
-"utility_total": 275.09,
+"electricity": 45.0,
+"water": 33.0,
+"vat": 3.9,
+"utility_total": 81.9,
 "sewerage": 0.0,
 "municipality_fee": 0.0,
-"total": 275.09
+"total": 81.9
 },
 "lines": [
 [
-"sharjah.electricity",
-138.0
+"sharjah.electricity.national",
+45.0
 ],
 [
-"sharjah.water",
-76.99
-],
-[
-"sharjah.electricity.fuel_surcharge",
-36.0
-],
-[
-"sharjah.water.fuel_surcharge",
-11.0
+"sharjah.water.national",
+33.0
 ],
 [
 "sharjah.vat",
-13.1
+3.9
 ]
 ],
-"notes": 4
+"notes": 3
 },
 {
 "input": {
@@ -2721,40 +3057,32 @@
 "property": "flat",
 "kwh": 2000,
 "water_m3": 27,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
-"electricity": 580.0,
-"water": 237.57,
-"vat": 40.88,
-"utility_total": 858.45,
+"electricity": 150.0,
+"water": 89.09,
+"vat": 11.95,
+"utility_total": 251.04,
 "sewerage": 0.0,
 "municipality_fee": 0.0,
-"total": 858.45
+"total": 251.04
 },
 "lines": [
 [
-"sharjah.electricity",
-460.0
+"sharjah.electricity.national",
+150.0
 ],
 [
-"sharjah.water",
-207.87
-],
-[
-"sharjah.electricity.fuel_surcharge",
-120.0
-],
-[
-"sharjah.water.fuel_surcharge",
-29.7
+"sharjah.water.national",
+89.09
 ],
 [
 "sharjah.vat",
-40.88
+11.95
 ]
 ],
-"notes": 4
+"notes": 3
 },
 {
 "input": {
@@ -2763,40 +3091,32 @@
 "property": "flat",
 "kwh": 2001,
 "water_m3": 28,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
-"electricity": 580.34,
-"water": 247.17,
-"vat": 41.38,
-"utility_total": 868.89,
+"electricity": 150.08,
+"water": 92.39,
+"vat": 12.12,
+"utility_total": 254.59,
 "sewerage": 0.0,
 "municipality_fee": 0.0,
-"total": 868.89
+"total": 254.59
 },
 "lines": [
 [
-"sharjah.electricity",
-460.28
+"sharjah.electricity.national",
+150.08
 ],
 [
-"sharjah.water",
-216.37
-],
-[
-"sharjah.electricity.fuel_surcharge",
-120.06
-],
-[
-"sharjah.water.fuel_surcharge",
-30.8
+"sharjah.water.national",
+92.39
 ],
 [
 "sharjah.vat",
-41.38
+12.12
 ]
 ],
-"notes": 4
+"notes": 3
 },
 {
 "input": {
@@ -2805,40 +3125,32 @@
 "property": "flat",
 "kwh": 4500,
 "water_m3": 55,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
-"electricity": 1450.0,
-"water": 515.01,
-"vat": 98.25,
-"utility_total": 2063.26,
+"electricity": 337.5,
+"water": 181.47,
+"vat": 25.95,
+"utility_total": 544.92,
 "sewerage": 0.0,
 "municipality_fee": 0.0,
-"total": 2063.26
+"total": 544.92
 },
 "lines": [
 [
-"sharjah.electricity",
-1180.0
+"sharjah.electricity.national",
+337.5
 ],
 [
-"sharjah.water",
-454.52
-],
-[
-"sharjah.electricity.fuel_surcharge",
-270.0
-],
-[
-"sharjah.water.fuel_surcharge",
-60.49
+"sharjah.water.national",
+181.47
 ],
 [
 "sharjah.vat",
-98.25
+25.95
 ]
 ],
-"notes": 4
+"notes": 3
 },
 {
 "input": {
@@ -2847,40 +3159,32 @@
 "property": "flat",
 "kwh": 7300.5,
 "water_m3": 56.4,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
-"electricity": 2592.22,
-"water": 530.72,
-"vat": 156.15,
-"utility_total": 3279.09,
+"electricity": 547.54,
+"water": 186.09,
+"vat": 36.68,
+"utility_total": 770.31,
 "sewerage": 0.0,
 "municipality_fee": 0.0,
-"total": 3279.09
+"total": 770.31
 },
 "lines": [
 [
-"sharjah.electricity",
-2154.19
+"sharjah.electricity.national",
+547.54
 ],
 [
-"sharjah.water",
-468.69
-],
-[
-"sharjah.electricity.fuel_surcharge",
-438.03
-],
-[
-"sharjah.water.fuel_surcharge",
-62.03
+"sharjah.water.national",
+186.09
 ],
 [
 "sharjah.vat",
-156.15
+36.68
 ]
 ],
-"notes": 4
+"notes": 3
 },
 {
 "input": {
@@ -2889,40 +3193,32 @@
 "property": "flat",
 "kwh": 12000,
 "water_m3": 180,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
-"electricity": 4660.0,
-"water": 1917.31,
-"vat": 328.87,
-"utility_total": 6906.18,
+"electricity": 900.0,
+"water": 593.92,
+"vat": 74.7,
+"utility_total": 1568.62,
 "sewerage": 0.0,
 "municipality_fee": 0.0,
-"total": 6906.18
+"total": 1568.62
 },
 "lines": [
 [
-"sharjah.electricity",
-3940.0
+"sharjah.electricity.national",
+900.0
 ],
 [
-"sharjah.water",
-1719.34
-],
-[
-"sharjah.electricity.fuel_surcharge",
-720.0
-],
-[
-"sharjah.water.fuel_surcharge",
-197.97
+"sharjah.water.national",
+593.92
 ],
 [
 "sharjah.vat",
-328.87
+74.7
 ]
 ],
-"notes": 4
+"notes": 3
 },
 {
 "input": {
@@ -2931,7 +3227,7 @@
 "property": "villa",
 "kwh": 0,
 "water_m3": 0,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 0.0,
@@ -2944,23 +3240,15 @@
 },
 "lines": [
 [
-"sharjah.electricity",
+"sharjah.electricity.national",
 0.0
 ],
 [
-"sharjah.water",
-0.0
-],
-[
-"sharjah.electricity.fuel_surcharge",
-0.0
-],
-[
-"sharjah.water.fuel_surcharge",
+"sharjah.water.national",
 0.0
 ]
 ],
-"notes": 4
+"notes": 3
 },
 {
 "input": {
@@ -2969,40 +3257,32 @@
 "property": "villa",
 "kwh": 350,
 "water_m3": 6,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
-"electricity": 101.5,
-"water": 52.79,
-"vat": 7.71,
-"utility_total": 162.0,
+"electricity": 26.25,
+"water": 19.8,
+"vat": 2.3,
+"utility_total": 48.35,
 "sewerage": 0.0,
 "municipality_fee": 0.0,
-"total": 162.0
+"total": 48.35
 },
 "lines": [
 [
-"sharjah.electricity",
-80.5
+"sharjah.electricity.national",
+26.25
 ],
 [
-"sharjah.water",
-46.19
-],
-[
-"sharjah.electricity.fuel_surcharge",
-21.0
-],
-[
-"sharjah.water.fuel_surcharge",
-6.6
+"sharjah.water.national",
+19.8
 ],
 [
 "sharjah.vat",
-7.71
+2.3
 ]
 ],
-"notes": 4
+"notes": 3
 },
 {
 "input": {
@@ -3011,40 +3291,32 @@
 "property": "villa",
 "kwh": 600,
 "water_m3": 10,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
-"electricity": 174.0,
-"water": 87.99,
-"vat": 13.1,
-"utility_total": 275.09,
+"electricity": 45.0,
+"water": 33.0,
+"vat": 3.9,
+"utility_total": 81.9,
 "sewerage": 0.0,
 "municipality_fee": 0.0,
-"total": 275.09
+"total": 81.9
 },
 "lines": [
 [
-"sharjah.electricity",
-138.0
+"sharjah.electricity.national",
+45.0
 ],
 [
-"sharjah.water",
-76.99
-],
-[
-"sharjah.electricity.fuel_surcharge",
-36.0
-],
-[
-"sharjah.water.fuel_surcharge",
-11.0
+"sharjah.water.national",
+33.0
 ],
 [
 "sharjah.vat",
-13.1
+3.9
 ]
 ],
-"notes": 4
+"notes": 3
 },
 {
 "input": {
@@ -3053,40 +3325,32 @@
 "property": "villa",
 "kwh": 2000,
 "water_m3": 27,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
-"electricity": 580.0,
-"water": 237.57,
-"vat": 40.88,
-"utility_total": 858.45,
+"electricity": 150.0,
+"water": 89.09,
+"vat": 11.95,
+"utility_total": 251.04,
 "sewerage": 0.0,
 "municipality_fee": 0.0,
-"total": 858.45
+"total": 251.04
 },
 "lines": [
 [
-"sharjah.electricity",
-460.0
+"sharjah.electricity.national",
+150.0
 ],
 [
-"sharjah.water",
-207.87
-],
-[
-"sharjah.electricity.fuel_surcharge",
-120.0
-],
-[
-"sharjah.water.fuel_surcharge",
-29.7
+"sharjah.water.national",
+89.09
 ],
 [
 "sharjah.vat",
-40.88
+11.95
 ]
 ],
-"notes": 4
+"notes": 3
 },
 {
 "input": {
@@ -3095,40 +3359,32 @@
 "property": "villa",
 "kwh": 2001,
 "water_m3": 28,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
-"electricity": 580.34,
-"water": 247.17,
-"vat": 41.38,
-"utility_total": 868.89,
+"electricity": 150.08,
+"water": 92.39,
+"vat": 12.12,
+"utility_total": 254.59,
 "sewerage": 0.0,
 "municipality_fee": 0.0,
-"total": 868.89
+"total": 254.59
 },
 "lines": [
 [
-"sharjah.electricity",
-460.28
+"sharjah.electricity.national",
+150.08
 ],
 [
-"sharjah.water",
-216.37
-],
-[
-"sharjah.electricity.fuel_surcharge",
-120.06
-],
-[
-"sharjah.water.fuel_surcharge",
-30.8
+"sharjah.water.national",
+92.39
 ],
 [
 "sharjah.vat",
-41.38
+12.12
 ]
 ],
-"notes": 4
+"notes": 3
 },
 {
 "input": {
@@ -3137,40 +3393,32 @@
 "property": "villa",
 "kwh": 4500,
 "water_m3": 55,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
-"electricity": 1450.0,
-"water": 515.01,
-"vat": 98.25,
-"utility_total": 2063.26,
+"electricity": 337.5,
+"water": 181.47,
+"vat": 25.95,
+"utility_total": 544.92,
 "sewerage": 0.0,
 "municipality_fee": 0.0,
-"total": 2063.26
+"total": 544.92
 },
 "lines": [
 [
-"sharjah.electricity",
-1180.0
+"sharjah.electricity.national",
+337.5
 ],
 [
-"sharjah.water",
-454.52
-],
-[
-"sharjah.electricity.fuel_surcharge",
-270.0
-],
-[
-"sharjah.water.fuel_surcharge",
-60.49
+"sharjah.water.national",
+181.47
 ],
 [
 "sharjah.vat",
-98.25
+25.95
 ]
 ],
-"notes": 4
+"notes": 3
 },
 {
 "input": {
@@ -3179,40 +3427,32 @@
 "property": "villa",
 "kwh": 7300.5,
 "water_m3": 56.4,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
-"electricity": 2592.22,
-"water": 530.72,
-"vat": 156.15,
-"utility_total": 3279.09,
+"electricity": 547.54,
+"water": 186.09,
+"vat": 36.68,
+"utility_total": 770.31,
 "sewerage": 0.0,
 "municipality_fee": 0.0,
-"total": 3279.09
+"total": 770.31
 },
 "lines": [
 [
-"sharjah.electricity",
-2154.19
+"sharjah.electricity.national",
+547.54
 ],
 [
-"sharjah.water",
-468.69
-],
-[
-"sharjah.electricity.fuel_surcharge",
-438.03
-],
-[
-"sharjah.water.fuel_surcharge",
-62.03
+"sharjah.water.national",
+186.09
 ],
 [
 "sharjah.vat",
-156.15
+36.68
 ]
 ],
-"notes": 4
+"notes": 3
 },
 {
 "input": {
@@ -3221,40 +3461,32 @@
 "property": "villa",
 "kwh": 12000,
 "water_m3": 180,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
-"electricity": 4660.0,
-"water": 1917.31,
-"vat": 328.87,
-"utility_total": 6906.18,
+"electricity": 900.0,
+"water": 593.92,
+"vat": 74.7,
+"utility_total": 1568.62,
 "sewerage": 0.0,
 "municipality_fee": 0.0,
-"total": 6906.18
+"total": 1568.62
 },
 "lines": [
 [
-"sharjah.electricity",
-3940.0
+"sharjah.electricity.national",
+900.0
 ],
 [
-"sharjah.water",
-1719.34
-],
-[
-"sharjah.electricity.fuel_surcharge",
-720.0
-],
-[
-"sharjah.water.fuel_surcharge",
-197.97
+"sharjah.water.national",
+593.92
 ],
 [
 "sharjah.vat",
-328.87
+74.7
 ]
 ],
-"notes": 4
+"notes": 3
 },
 {
 "input": {
@@ -3263,7 +3495,7 @@
 "property": "flat",
 "kwh": 0,
 "water_m3": 0,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 0.0,
@@ -3297,7 +3529,7 @@
 "property": "flat",
 "kwh": 350,
 "water_m3": 6,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 98.0,
@@ -3335,7 +3567,7 @@
 "property": "flat",
 "kwh": 600,
 "water_m3": 10,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 168.0,
@@ -3373,7 +3605,7 @@
 "property": "flat",
 "kwh": 2000,
 "water_m3": 27,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 560.0,
@@ -3411,7 +3643,7 @@
 "property": "flat",
 "kwh": 2001,
 "water_m3": 28,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 560.33,
@@ -3449,7 +3681,7 @@
 "property": "flat",
 "kwh": 4500,
 "water_m3": 55,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 1405.0,
@@ -3487,7 +3719,7 @@
 "property": "flat",
 "kwh": 7300.5,
 "water_m3": 56.4,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 2519.22,
@@ -3525,7 +3757,7 @@
 "property": "flat",
 "kwh": 12000,
 "water_m3": 180,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 4540.0,
@@ -3563,7 +3795,7 @@
 "property": "villa",
 "kwh": 0,
 "water_m3": 0,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 0.0,
@@ -3597,7 +3829,7 @@
 "property": "villa",
 "kwh": 350,
 "water_m3": 6,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 98.0,
@@ -3635,7 +3867,7 @@
 "property": "villa",
 "kwh": 600,
 "water_m3": 10,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 168.0,
@@ -3673,7 +3905,7 @@
 "property": "villa",
 "kwh": 2000,
 "water_m3": 27,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 560.0,
@@ -3711,7 +3943,7 @@
 "property": "villa",
 "kwh": 2001,
 "water_m3": 28,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 560.33,
@@ -3749,7 +3981,7 @@
 "property": "villa",
 "kwh": 4500,
 "water_m3": 55,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 1405.0,
@@ -3787,7 +4019,7 @@
 "property": "villa",
 "kwh": 7300.5,
 "water_m3": 56.4,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 2519.22,
@@ -3825,7 +4057,7 @@
 "property": "villa",
 "kwh": 12000,
 "water_m3": 180,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 4540.0,
@@ -3863,7 +4095,7 @@
 "property": "flat",
 "kwh": 0,
 "water_m3": 0,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 0.0,
@@ -3893,7 +4125,7 @@
 "property": "flat",
 "kwh": 350,
 "water_m3": 6,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 26.25,
@@ -3927,7 +4159,7 @@
 "property": "flat",
 "kwh": 600,
 "water_m3": 10,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 45.0,
@@ -3961,7 +4193,7 @@
 "property": "flat",
 "kwh": 2000,
 "water_m3": 27,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 150.0,
@@ -3995,7 +4227,7 @@
 "property": "flat",
 "kwh": 2001,
 "water_m3": 28,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 150.08,
@@ -4029,7 +4261,7 @@
 "property": "flat",
 "kwh": 4500,
 "water_m3": 55,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 337.5,
@@ -4063,7 +4295,7 @@
 "property": "flat",
 "kwh": 7300.5,
 "water_m3": 56.4,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 547.54,
@@ -4097,7 +4329,7 @@
 "property": "flat",
 "kwh": 12000,
 "water_m3": 180,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 900.0,
@@ -4131,7 +4363,7 @@
 "property": "villa",
 "kwh": 0,
 "water_m3": 0,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 0.0,
@@ -4161,7 +4393,7 @@
 "property": "villa",
 "kwh": 350,
 "water_m3": 6,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 26.25,
@@ -4195,7 +4427,7 @@
 "property": "villa",
 "kwh": 600,
 "water_m3": 10,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 45.0,
@@ -4229,7 +4461,7 @@
 "property": "villa",
 "kwh": 2000,
 "water_m3": 27,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 150.0,
@@ -4263,7 +4495,7 @@
 "property": "villa",
 "kwh": 2001,
 "water_m3": 28,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 150.08,
@@ -4297,7 +4529,7 @@
 "property": "villa",
 "kwh": 4500,
 "water_m3": 55,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 337.5,
@@ -4331,7 +4563,7 @@
 "property": "villa",
 "kwh": 7300.5,
 "water_m3": 56.4,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 547.54,
@@ -4365,7 +4597,7 @@
 "property": "villa",
 "kwh": 12000,
 "water_m3": 180,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 900.0,
@@ -4399,7 +4631,7 @@
 "property": "flat",
 "kwh": 0,
 "water_m3": 0,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 0.0,
@@ -4433,7 +4665,7 @@
 "property": "flat",
 "kwh": 350,
 "water_m3": 6,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 98.0,
@@ -4471,7 +4703,7 @@
 "property": "flat",
 "kwh": 600,
 "water_m3": 10,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 168.0,
@@ -4509,7 +4741,7 @@
 "property": "flat",
 "kwh": 2000,
 "water_m3": 27,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 560.0,
@@ -4547,7 +4779,7 @@
 "property": "flat",
 "kwh": 2001,
 "water_m3": 28,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 560.33,
@@ -4585,7 +4817,7 @@
 "property": "flat",
 "kwh": 4500,
 "water_m3": 55,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 1405.0,
@@ -4623,7 +4855,7 @@
 "property": "flat",
 "kwh": 7300.5,
 "water_m3": 56.4,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 2519.22,
@@ -4661,7 +4893,7 @@
 "property": "flat",
 "kwh": 12000,
 "water_m3": 180,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 4540.0,
@@ -4699,7 +4931,7 @@
 "property": "villa",
 "kwh": 0,
 "water_m3": 0,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 0.0,
@@ -4733,7 +4965,7 @@
 "property": "villa",
 "kwh": 350,
 "water_m3": 6,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 98.0,
@@ -4771,7 +5003,7 @@
 "property": "villa",
 "kwh": 600,
 "water_m3": 10,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 168.0,
@@ -4809,7 +5041,7 @@
 "property": "villa",
 "kwh": 2000,
 "water_m3": 27,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 560.0,
@@ -4847,7 +5079,7 @@
 "property": "villa",
 "kwh": 2001,
 "water_m3": 28,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 560.33,
@@ -4885,7 +5117,7 @@
 "property": "villa",
 "kwh": 4500,
 "water_m3": 55,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 1405.0,
@@ -4923,7 +5155,7 @@
 "property": "villa",
 "kwh": 7300.5,
 "water_m3": 56.4,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 2519.22,
@@ -4961,7 +5193,7 @@
 "property": "villa",
 "kwh": 12000,
 "water_m3": 180,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 4540.0,
@@ -4999,7 +5231,7 @@
 "property": "flat",
 "kwh": 0,
 "water_m3": 0,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 0.0,
@@ -5029,7 +5261,7 @@
 "property": "flat",
 "kwh": 350,
 "water_m3": 6,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 26.25,
@@ -5063,7 +5295,7 @@
 "property": "flat",
 "kwh": 600,
 "water_m3": 10,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 45.0,
@@ -5097,7 +5329,7 @@
 "property": "flat",
 "kwh": 2000,
 "water_m3": 27,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 150.0,
@@ -5131,7 +5363,7 @@
 "property": "flat",
 "kwh": 2001,
 "water_m3": 28,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 150.08,
@@ -5165,7 +5397,7 @@
 "property": "flat",
 "kwh": 4500,
 "water_m3": 55,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 337.5,
@@ -5199,7 +5431,7 @@
 "property": "flat",
 "kwh": 7300.5,
 "water_m3": 56.4,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 547.54,
@@ -5233,7 +5465,7 @@
 "property": "flat",
 "kwh": 12000,
 "water_m3": 180,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 900.0,
@@ -5267,7 +5499,7 @@
 "property": "villa",
 "kwh": 0,
 "water_m3": 0,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 0.0,
@@ -5297,7 +5529,7 @@
 "property": "villa",
 "kwh": 350,
 "water_m3": 6,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 26.25,
@@ -5331,7 +5563,7 @@
 "property": "villa",
 "kwh": 600,
 "water_m3": 10,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 45.0,
@@ -5365,7 +5597,7 @@
 "property": "villa",
 "kwh": 2000,
 "water_m3": 27,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 150.0,
@@ -5399,7 +5631,7 @@
 "property": "villa",
 "kwh": 2001,
 "water_m3": 28,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 150.08,
@@ -5433,7 +5665,7 @@
 "property": "villa",
 "kwh": 4500,
 "water_m3": 55,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 337.5,
@@ -5467,7 +5699,7 @@
 "property": "villa",
 "kwh": 7300.5,
 "water_m3": 56.4,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 547.54,
@@ -5501,7 +5733,7 @@
 "property": "villa",
 "kwh": 12000,
 "water_m3": 180,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 900.0,
@@ -5535,7 +5767,7 @@
 "property": "flat",
 "kwh": 0,
 "water_m3": 0,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 0.0,
@@ -5569,7 +5801,7 @@
 "property": "flat",
 "kwh": 350,
 "water_m3": 6,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 98.0,
@@ -5607,7 +5839,7 @@
 "property": "flat",
 "kwh": 600,
 "water_m3": 10,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 168.0,
@@ -5645,7 +5877,7 @@
 "property": "flat",
 "kwh": 2000,
 "water_m3": 27,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 560.0,
@@ -5683,7 +5915,7 @@
 "property": "flat",
 "kwh": 2001,
 "water_m3": 28,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 560.33,
@@ -5721,7 +5953,7 @@
 "property": "flat",
 "kwh": 4500,
 "water_m3": 55,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 1405.0,
@@ -5759,7 +5991,7 @@
 "property": "flat",
 "kwh": 7300.5,
 "water_m3": 56.4,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 2519.22,
@@ -5797,7 +6029,7 @@
 "property": "flat",
 "kwh": 12000,
 "water_m3": 180,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 4540.0,
@@ -5835,7 +6067,7 @@
 "property": "villa",
 "kwh": 0,
 "water_m3": 0,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 0.0,
@@ -5869,7 +6101,7 @@
 "property": "villa",
 "kwh": 350,
 "water_m3": 6,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 98.0,
@@ -5907,7 +6139,7 @@
 "property": "villa",
 "kwh": 600,
 "water_m3": 10,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 168.0,
@@ -5945,7 +6177,7 @@
 "property": "villa",
 "kwh": 2000,
 "water_m3": 27,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 560.0,
@@ -5983,7 +6215,7 @@
 "property": "villa",
 "kwh": 2001,
 "water_m3": 28,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 560.33,
@@ -6021,7 +6253,7 @@
 "property": "villa",
 "kwh": 4500,
 "water_m3": 55,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 1405.0,
@@ -6059,7 +6291,7 @@
 "property": "villa",
 "kwh": 7300.5,
 "water_m3": 56.4,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 2519.22,
@@ -6097,7 +6329,7 @@
 "property": "villa",
 "kwh": 12000,
 "water_m3": 180,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 4540.0,
@@ -6135,7 +6367,7 @@
 "property": "flat",
 "kwh": 0,
 "water_m3": 0,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 0.0,
@@ -6165,7 +6397,7 @@
 "property": "flat",
 "kwh": 350,
 "water_m3": 6,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 26.25,
@@ -6199,7 +6431,7 @@
 "property": "flat",
 "kwh": 600,
 "water_m3": 10,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 45.0,
@@ -6233,7 +6465,7 @@
 "property": "flat",
 "kwh": 2000,
 "water_m3": 27,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 150.0,
@@ -6267,7 +6499,7 @@
 "property": "flat",
 "kwh": 2001,
 "water_m3": 28,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 150.08,
@@ -6301,7 +6533,7 @@
 "property": "flat",
 "kwh": 4500,
 "water_m3": 55,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 337.5,
@@ -6335,7 +6567,7 @@
 "property": "flat",
 "kwh": 7300.5,
 "water_m3": 56.4,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 547.54,
@@ -6369,7 +6601,7 @@
 "property": "flat",
 "kwh": 12000,
 "water_m3": 180,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 900.0,
@@ -6403,7 +6635,7 @@
 "property": "villa",
 "kwh": 0,
 "water_m3": 0,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 0.0,
@@ -6433,7 +6665,7 @@
 "property": "villa",
 "kwh": 350,
 "water_m3": 6,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 26.25,
@@ -6467,7 +6699,7 @@
 "property": "villa",
 "kwh": 600,
 "water_m3": 10,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 45.0,
@@ -6501,7 +6733,7 @@
 "property": "villa",
 "kwh": 2000,
 "water_m3": 27,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 150.0,
@@ -6535,7 +6767,7 @@
 "property": "villa",
 "kwh": 2001,
 "water_m3": 28,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 150.08,
@@ -6569,7 +6801,7 @@
 "property": "villa",
 "kwh": 4500,
 "water_m3": 55,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 337.5,
@@ -6603,7 +6835,7 @@
 "property": "villa",
 "kwh": 7300.5,
 "water_m3": 56.4,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 547.54,
@@ -6637,7 +6869,7 @@
 "property": "villa",
 "kwh": 12000,
 "water_m3": 180,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 900.0,
@@ -6671,7 +6903,7 @@
 "property": "flat",
 "kwh": 0,
 "water_m3": 0,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 0.0,
@@ -6705,7 +6937,7 @@
 "property": "flat",
 "kwh": 350,
 "water_m3": 6,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 98.0,
@@ -6743,7 +6975,7 @@
 "property": "flat",
 "kwh": 600,
 "water_m3": 10,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 168.0,
@@ -6781,7 +7013,7 @@
 "property": "flat",
 "kwh": 2000,
 "water_m3": 27,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 560.0,
@@ -6819,7 +7051,7 @@
 "property": "flat",
 "kwh": 2001,
 "water_m3": 28,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 560.33,
@@ -6857,7 +7089,7 @@
 "property": "flat",
 "kwh": 4500,
 "water_m3": 55,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 1405.0,
@@ -6895,7 +7127,7 @@
 "property": "flat",
 "kwh": 7300.5,
 "water_m3": 56.4,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 2519.22,
@@ -6933,7 +7165,7 @@
 "property": "flat",
 "kwh": 12000,
 "water_m3": 180,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 4540.0,
@@ -6971,7 +7203,7 @@
 "property": "villa",
 "kwh": 0,
 "water_m3": 0,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 0.0,
@@ -7005,7 +7237,7 @@
 "property": "villa",
 "kwh": 350,
 "water_m3": 6,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 98.0,
@@ -7043,7 +7275,7 @@
 "property": "villa",
 "kwh": 600,
 "water_m3": 10,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 168.0,
@@ -7081,7 +7313,7 @@
 "property": "villa",
 "kwh": 2000,
 "water_m3": 27,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 560.0,
@@ -7119,7 +7351,7 @@
 "property": "villa",
 "kwh": 2001,
 "water_m3": 28,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 560.33,
@@ -7157,7 +7389,7 @@
 "property": "villa",
 "kwh": 4500,
 "water_m3": 55,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 1405.0,
@@ -7195,7 +7427,7 @@
 "property": "villa",
 "kwh": 7300.5,
 "water_m3": 56.4,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 2519.22,
@@ -7233,7 +7465,7 @@
 "property": "villa",
 "kwh": 12000,
 "water_m3": 180,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 4540.0,
@@ -7271,7 +7503,7 @@
 "property": "flat",
 "kwh": 0,
 "water_m3": 0,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 0.0,
@@ -7301,7 +7533,7 @@
 "property": "flat",
 "kwh": 350,
 "water_m3": 6,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 26.25,
@@ -7335,7 +7567,7 @@
 "property": "flat",
 "kwh": 600,
 "water_m3": 10,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 45.0,
@@ -7369,7 +7601,7 @@
 "property": "flat",
 "kwh": 2000,
 "water_m3": 27,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 150.0,
@@ -7403,7 +7635,7 @@
 "property": "flat",
 "kwh": 2001,
 "water_m3": 28,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 150.08,
@@ -7437,7 +7669,7 @@
 "property": "flat",
 "kwh": 4500,
 "water_m3": 55,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 337.5,
@@ -7471,7 +7703,7 @@
 "property": "flat",
 "kwh": 7300.5,
 "water_m3": 56.4,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 547.54,
@@ -7505,7 +7737,7 @@
 "property": "flat",
 "kwh": 12000,
 "water_m3": 180,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 900.0,
@@ -7539,7 +7771,7 @@
 "property": "villa",
 "kwh": 0,
 "water_m3": 0,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 0.0,
@@ -7569,7 +7801,7 @@
 "property": "villa",
 "kwh": 350,
 "water_m3": 6,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 26.25,
@@ -7603,7 +7835,7 @@
 "property": "villa",
 "kwh": 600,
 "water_m3": 10,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 45.0,
@@ -7637,7 +7869,7 @@
 "property": "villa",
 "kwh": 2000,
 "water_m3": 27,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 150.0,
@@ -7671,7 +7903,7 @@
 "property": "villa",
 "kwh": 2001,
 "water_m3": 28,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 150.08,
@@ -7705,7 +7937,7 @@
 "property": "villa",
 "kwh": 4500,
 "water_m3": 55,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 337.5,
@@ -7739,7 +7971,7 @@
 "property": "villa",
 "kwh": 7300.5,
 "water_m3": 56.4,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 547.54,
@@ -7773,7 +8005,7 @@
 "property": "villa",
 "kwh": 12000,
 "water_m3": 180,
-"on": "2026-12-23"
+"on": "2026-12-24"
 },
 "result": {
 "electricity": 900.0,
@@ -7799,6 +8031,362 @@
 ]
 ],
 "notes": 4
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2010-12-31"
+},
+"result": {
+"electricity": 390.0,
+"water": 68.2,
+"vat": 0.0,
+"utility_total": 458.2,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 458.2
+},
+"lines": [
+[
+"abudhabi.electricity.expatriate.any",
+390.0
+],
+[
+"abudhabi.water.expatriate.any",
+68.2
+]
+],
+"notes": 1
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2010-12-31",
+"customer": "national",
+"property": "villa"
+},
+"result": {
+"electricity": 130.0,
+"water": 0.0,
+"vat": 0.0,
+"utility_total": 130.0,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 130.0
+},
+"lines": [
+[
+"abudhabi.electricity.national.any",
+130.0
+],
+[
+"abudhabi.water.national.any",
+0.0
+]
+],
+"notes": 1
+},
+{
+"input": {
+"emirate": "Dubai",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2010-12-31"
+},
+"error": true
+},
+{
+"input": {
+"emirate": "Dubai",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2010-12-31",
+"customer": "national"
+},
+"error": true
+},
+{
+"input": {
+"emirate": "Sharjah",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2010-12-31",
+"customer": "national"
+},
+"result": {
+"electricity": 195.0,
+"water": 102.29,
+"vat": 0.0,
+"utility_total": 297.29,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 297.29
+},
+"lines": [
+[
+"sharjah.electricity.national",
+195.0
+],
+[
+"sharjah.water.national",
+102.29
+]
+],
+"notes": 3
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2011-06-01"
+},
+"result": {
+"electricity": 390.0,
+"water": 68.2,
+"vat": 0.0,
+"utility_total": 458.2,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 458.2
+},
+"lines": [
+[
+"abudhabi.electricity.expatriate.any",
+390.0
+],
+[
+"abudhabi.water.expatriate.any",
+68.2
+]
+],
+"notes": 1
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2011-06-01",
+"customer": "national",
+"property": "villa"
+},
+"result": {
+"electricity": 130.0,
+"water": 0.0,
+"vat": 0.0,
+"utility_total": 130.0,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 130.0
+},
+"lines": [
+[
+"abudhabi.electricity.national.any",
+130.0
+],
+[
+"abudhabi.water.national.any",
+0.0
+]
+],
+"notes": 1
+},
+{
+"input": {
+"emirate": "Dubai",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2011-06-01"
+},
+"error": true
+},
+{
+"input": {
+"emirate": "Dubai",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2011-06-01",
+"customer": "national"
+},
+"result": {
+"electricity": 204.0,
+"water": 0.0,
+"vat": 0.0,
+"utility_total": 204.0,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 204.0
+},
+"lines": [
+[
+"dubai.electricity.national",
+204.0
+],
+[
+"dubai.water.national",
+0.0
+]
+],
+"notes": 0
+},
+{
+"input": {
+"emirate": "Sharjah",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2011-06-01",
+"customer": "national"
+},
+"result": {
+"electricity": 195.0,
+"water": 102.29,
+"vat": 0.0,
+"utility_total": 297.29,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 297.29
+},
+"lines": [
+[
+"sharjah.electricity.national",
+195.0
+],
+[
+"sharjah.water.national",
+102.29
+]
+],
+"notes": 3
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2011-10-01"
+},
+"result": {
+"electricity": 390.0,
+"water": 68.2,
+"vat": 0.0,
+"utility_total": 458.2,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 458.2
+},
+"lines": [
+[
+"abudhabi.electricity.expatriate.any",
+390.0
+],
+[
+"abudhabi.water.expatriate.any",
+68.2
+]
+],
+"notes": 1
+},
+{
+"input": {
+"emirate": "Abu Dhabi",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2011-10-01",
+"customer": "national",
+"property": "villa"
+},
+"result": {
+"electricity": 130.0,
+"water": 0.0,
+"vat": 0.0,
+"utility_total": 130.0,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 130.0
+},
+"lines": [
+[
+"abudhabi.electricity.national.any",
+130.0
+],
+[
+"abudhabi.water.national.any",
+0.0
+]
+],
+"notes": 1
+},
+{
+"input": {
+"emirate": "Dubai",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2011-10-01"
+},
+"error": true
+},
+{
+"input": {
+"emirate": "Dubai",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2011-10-01",
+"customer": "national"
+},
+"result": {
+"electricity": 204.0,
+"water": 0.0,
+"vat": 0.0,
+"utility_total": 204.0,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 204.0
+},
+"lines": [
+[
+"dubai.electricity.national",
+204.0
+],
+[
+"dubai.water.national",
+0.0
+]
+],
+"notes": 0
+},
+{
+"input": {
+"emirate": "Sharjah",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2011-10-01",
+"customer": "national"
+},
+"result": {
+"electricity": 195.0,
+"water": 102.29,
+"vat": 0.0,
+"utility_total": 297.29,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 297.29
+},
+"lines": [
+[
+"sharjah.electricity.national",
+195.0
+],
+[
+"sharjah.water.national",
+102.29
+]
+],
+"notes": 3
 },
 {
 "input": {
@@ -7869,6 +8457,64 @@
 },
 {
 "input": {
+"emirate": "Dubai",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2014-06-01",
+"customer": "national"
+},
+"result": {
+"electricity": 204.0,
+"water": 0.0,
+"vat": 0.0,
+"utility_total": 204.0,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 204.0
+},
+"lines": [
+[
+"dubai.electricity.national",
+204.0
+],
+[
+"dubai.water.national",
+0.0
+]
+],
+"notes": 0
+},
+{
+"input": {
+"emirate": "Sharjah",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2014-06-01",
+"customer": "national"
+},
+"result": {
+"electricity": 195.0,
+"water": 102.29,
+"vat": 0.0,
+"utility_total": 297.29,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 297.29
+},
+"lines": [
+[
+"sharjah.electricity.national",
+195.0
+],
+[
+"sharjah.water.national",
+102.29
+]
+],
+"notes": 3
+},
+{
+"input": {
 "emirate": "Abu Dhabi",
 "kwh": 2600,
 "water_m3": 31,
@@ -7933,6 +8579,64 @@
 "on": "2015-06-01"
 },
 "error": true
+},
+{
+"input": {
+"emirate": "Dubai",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2015-06-01",
+"customer": "national"
+},
+"result": {
+"electricity": 204.0,
+"water": 0.0,
+"vat": 0.0,
+"utility_total": 204.0,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 204.0
+},
+"lines": [
+[
+"dubai.electricity.national",
+204.0
+],
+[
+"dubai.water.national",
+0.0
+]
+],
+"notes": 0
+},
+{
+"input": {
+"emirate": "Sharjah",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2015-06-01",
+"customer": "national"
+},
+"result": {
+"electricity": 195.0,
+"water": 102.29,
+"vat": 0.0,
+"utility_total": 297.29,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 297.29
+},
+"lines": [
+[
+"sharjah.electricity.national",
+195.0
+],
+[
+"sharjah.water.national",
+102.29
+]
+],
+"notes": 3
 },
 {
 "input": {
@@ -8003,6 +8707,64 @@
 },
 {
 "input": {
+"emirate": "Dubai",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2016-06-01",
+"customer": "national"
+},
+"result": {
+"electricity": 204.0,
+"water": 0.0,
+"vat": 0.0,
+"utility_total": 204.0,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 204.0
+},
+"lines": [
+[
+"dubai.electricity.national",
+204.0
+],
+[
+"dubai.water.national",
+0.0
+]
+],
+"notes": 0
+},
+{
+"input": {
+"emirate": "Sharjah",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2016-06-01",
+"customer": "national"
+},
+"result": {
+"electricity": 195.0,
+"water": 102.29,
+"vat": 0.0,
+"utility_total": 297.29,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 297.29
+},
+"lines": [
+[
+"sharjah.electricity.national",
+195.0
+],
+[
+"sharjah.water.national",
+102.29
+]
+],
+"notes": 3
+},
+{
+"input": {
 "emirate": "Abu Dhabi",
 "kwh": 2600,
 "water_m3": 31,
@@ -8070,6 +8832,64 @@
 },
 {
 "input": {
+"emirate": "Dubai",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2017-06-01",
+"customer": "national"
+},
+"result": {
+"electricity": 204.0,
+"water": 0.0,
+"vat": 0.0,
+"utility_total": 204.0,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 204.0
+},
+"lines": [
+[
+"dubai.electricity.national",
+204.0
+],
+[
+"dubai.water.national",
+0.0
+]
+],
+"notes": 0
+},
+{
+"input": {
+"emirate": "Sharjah",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2017-06-01",
+"customer": "national"
+},
+"result": {
+"electricity": 195.0,
+"water": 102.29,
+"vat": 0.0,
+"utility_total": 297.29,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 297.29
+},
+"lines": [
+[
+"sharjah.electricity.national",
+195.0
+],
+[
+"sharjah.water.national",
+102.29
+]
+],
+"notes": 3
+},
+{
+"input": {
 "emirate": "Abu Dhabi",
 "kwh": 2600,
 "water_m3": 31,
@@ -8134,6 +8954,72 @@
 "on": "2018-01-01"
 },
 "error": true
+},
+{
+"input": {
+"emirate": "Dubai",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2018-01-01",
+"customer": "national"
+},
+"result": {
+"electricity": 204.0,
+"water": 0.0,
+"vat": 10.2,
+"utility_total": 214.2,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 214.2
+},
+"lines": [
+[
+"dubai.electricity.national",
+204.0
+],
+[
+"dubai.water.national",
+0.0
+],
+[
+"dubai.vat",
+10.2
+]
+],
+"notes": 0
+},
+{
+"input": {
+"emirate": "Sharjah",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2018-01-01",
+"customer": "national"
+},
+"result": {
+"electricity": 195.0,
+"water": 102.29,
+"vat": 14.86,
+"utility_total": 312.15,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 312.15
+},
+"lines": [
+[
+"sharjah.electricity.national",
+195.0
+],
+[
+"sharjah.water.national",
+102.29
+],
+[
+"sharjah.vat",
+14.86
+]
+],
+"notes": 3
 },
 {
 "input": {
@@ -8239,6 +9125,72 @@
 },
 {
 "input": {
+"emirate": "Dubai",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2019-12-31",
+"customer": "national"
+},
+"result": {
+"electricity": 204.0,
+"water": 0.0,
+"vat": 10.2,
+"utility_total": 214.2,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 214.2
+},
+"lines": [
+[
+"dubai.electricity.national",
+204.0
+],
+[
+"dubai.water.national",
+0.0
+],
+[
+"dubai.vat",
+10.2
+]
+],
+"notes": 0
+},
+{
+"input": {
+"emirate": "Sharjah",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2019-12-31",
+"customer": "national"
+},
+"result": {
+"electricity": 195.0,
+"water": 102.29,
+"vat": 14.86,
+"utility_total": 312.15,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 312.15
+},
+"lines": [
+[
+"sharjah.electricity.national",
+195.0
+],
+[
+"sharjah.water.national",
+102.29
+],
+[
+"sharjah.vat",
+14.86
+]
+],
+"notes": 3
+},
+{
+"input": {
 "emirate": "Abu Dhabi",
 "kwh": 2600,
 "water_m3": 31,
@@ -8338,6 +9290,72 @@
 ]
 ],
 "notes": 0
+},
+{
+"input": {
+"emirate": "Dubai",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2021-03-01",
+"customer": "national"
+},
+"result": {
+"electricity": 204.0,
+"water": 0.0,
+"vat": 10.2,
+"utility_total": 214.2,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 214.2
+},
+"lines": [
+[
+"dubai.electricity.national",
+204.0
+],
+[
+"dubai.water.national",
+0.0
+],
+[
+"dubai.vat",
+10.2
+]
+],
+"notes": 0
+},
+{
+"input": {
+"emirate": "Sharjah",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2021-03-01",
+"customer": "national"
+},
+"result": {
+"electricity": 195.0,
+"water": 102.29,
+"vat": 14.86,
+"utility_total": 312.15,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 312.15
+},
+"lines": [
+[
+"sharjah.electricity.national",
+195.0
+],
+[
+"sharjah.water.national",
+102.29
+],
+[
+"sharjah.vat",
+14.86
+]
+],
+"notes": 3
 },
 {
 "input": {
@@ -8443,6 +9461,72 @@
 },
 {
 "input": {
+"emirate": "Dubai",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2023-01-01",
+"customer": "national"
+},
+"result": {
+"electricity": 204.0,
+"water": 0.0,
+"vat": 10.2,
+"utility_total": 214.2,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 214.2
+},
+"lines": [
+[
+"dubai.electricity.national",
+204.0
+],
+[
+"dubai.water.national",
+0.0
+],
+[
+"dubai.vat",
+10.2
+]
+],
+"notes": 0
+},
+{
+"input": {
+"emirate": "Sharjah",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2023-01-01",
+"customer": "national"
+},
+"result": {
+"electricity": 195.0,
+"water": 102.29,
+"vat": 14.86,
+"utility_total": 312.15,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 312.15
+},
+"lines": [
+[
+"sharjah.electricity.national",
+195.0
+],
+[
+"sharjah.water.national",
+102.29
+],
+[
+"sharjah.vat",
+14.86
+]
+],
+"notes": 3
+},
+{
+"input": {
 "emirate": "Abu Dhabi",
 "kwh": 2600,
 "water_m3": 31,
@@ -8542,6 +9626,72 @@
 ]
 ],
 "notes": 0
+},
+{
+"input": {
+"emirate": "Dubai",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2025-02-28",
+"customer": "national"
+},
+"result": {
+"electricity": 204.0,
+"water": 0.0,
+"vat": 10.2,
+"utility_total": 214.2,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 214.2
+},
+"lines": [
+[
+"dubai.electricity.national",
+204.0
+],
+[
+"dubai.water.national",
+0.0
+],
+[
+"dubai.vat",
+10.2
+]
+],
+"notes": 0
+},
+{
+"input": {
+"emirate": "Sharjah",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2025-02-28",
+"customer": "national"
+},
+"result": {
+"electricity": 195.0,
+"water": 102.29,
+"vat": 14.86,
+"utility_total": 312.15,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 312.15
+},
+"lines": [
+[
+"sharjah.electricity.national",
+195.0
+],
+[
+"sharjah.water.national",
+102.29
+],
+[
+"sharjah.vat",
+14.86
+]
+],
+"notes": 3
 },
 {
 "input": {
@@ -8647,6 +9797,72 @@
 },
 {
 "input": {
+"emirate": "Dubai",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2025-03-01",
+"customer": "national"
+},
+"result": {
+"electricity": 204.0,
+"water": 0.0,
+"vat": 10.2,
+"utility_total": 214.2,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 214.2
+},
+"lines": [
+[
+"dubai.electricity.national",
+204.0
+],
+[
+"dubai.water.national",
+0.0
+],
+[
+"dubai.vat",
+10.2
+]
+],
+"notes": 0
+},
+{
+"input": {
+"emirate": "Sharjah",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2025-03-01",
+"customer": "national"
+},
+"result": {
+"electricity": 195.0,
+"water": 102.29,
+"vat": 14.86,
+"utility_total": 312.15,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 312.15
+},
+"lines": [
+[
+"sharjah.electricity.national",
+195.0
+],
+[
+"sharjah.water.national",
+102.29
+],
+[
+"sharjah.vat",
+14.86
+]
+],
+"notes": 3
+},
+{
+"input": {
 "emirate": "Abu Dhabi",
 "kwh": 2600,
 "water_m3": 31,
@@ -8746,6 +9962,72 @@
 ]
 ],
 "notes": 0
+},
+{
+"input": {
+"emirate": "Dubai",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2025-12-31",
+"customer": "national"
+},
+"result": {
+"electricity": 204.0,
+"water": 0.0,
+"vat": 10.2,
+"utility_total": 214.2,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 214.2
+},
+"lines": [
+[
+"dubai.electricity.national",
+204.0
+],
+[
+"dubai.water.national",
+0.0
+],
+[
+"dubai.vat",
+10.2
+]
+],
+"notes": 0
+},
+{
+"input": {
+"emirate": "Sharjah",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2025-12-31",
+"customer": "national"
+},
+"result": {
+"electricity": 195.0,
+"water": 102.29,
+"vat": 14.86,
+"utility_total": 312.15,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 312.15
+},
+"lines": [
+[
+"sharjah.electricity.national",
+195.0
+],
+[
+"sharjah.water.national",
+102.29
+],
+[
+"sharjah.vat",
+14.86
+]
+],
+"notes": 3
 },
 {
 "input": {
@@ -8851,6 +10133,72 @@
 },
 {
 "input": {
+"emirate": "Dubai",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2026-01-01",
+"customer": "national"
+},
+"result": {
+"electricity": 204.0,
+"water": 0.0,
+"vat": 10.2,
+"utility_total": 214.2,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 214.2
+},
+"lines": [
+[
+"dubai.electricity.national",
+204.0
+],
+[
+"dubai.water.national",
+0.0
+],
+[
+"dubai.vat",
+10.2
+]
+],
+"notes": 0
+},
+{
+"input": {
+"emirate": "Sharjah",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2026-01-01",
+"customer": "national"
+},
+"result": {
+"electricity": 195.0,
+"water": 102.29,
+"vat": 14.86,
+"utility_total": 312.15,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 312.15
+},
+"lines": [
+[
+"sharjah.electricity.national",
+195.0
+],
+[
+"sharjah.water.national",
+102.29
+],
+[
+"sharjah.vat",
+14.86
+]
+],
+"notes": 3
+},
+{
+"input": {
 "emirate": "Abu Dhabi",
 "kwh": 2600,
 "water_m3": 31,
@@ -8950,6 +10298,72 @@
 ]
 ],
 "notes": 0
+},
+{
+"input": {
+"emirate": "Dubai",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2027-01-01",
+"customer": "national"
+},
+"result": {
+"electricity": 204.0,
+"water": 0.0,
+"vat": 10.2,
+"utility_total": 214.2,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 214.2
+},
+"lines": [
+[
+"dubai.electricity.national",
+204.0
+],
+[
+"dubai.water.national",
+0.0
+],
+[
+"dubai.vat",
+10.2
+]
+],
+"notes": 0
+},
+{
+"input": {
+"emirate": "Sharjah",
+"kwh": 2600,
+"water_m3": 31,
+"on": "2027-01-01",
+"customer": "national"
+},
+"result": {
+"electricity": 195.0,
+"water": 102.29,
+"vat": 14.86,
+"utility_total": 312.15,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 312.15
+},
+"lines": [
+[
+"sharjah.electricity.national",
+195.0
+],
+[
+"sharjah.water.national",
+102.29
+],
+[
+"sharjah.vat",
+14.86
+]
+],
+"notes": 3
 },
 {
 "input": {
@@ -9059,7 +10473,7 @@
 "kwh": 900,
 "water_m3": 25,
 "days": 31,
-"on": "2026-12-23",
+"on": "2026-12-24",
 "annual_rent": 120000
 },
 "result": {
@@ -9093,7 +10507,7 @@
 "kwh": 900,
 "water_m3": 25,
 "days": 28,
-"on": "2026-12-23",
+"on": "2026-12-24",
 "abu_dhabi_vat": "on_top"
 },
 "result": {
@@ -9127,7 +10541,7 @@
 "customer": "national",
 "kwh": 900,
 "water_m3": 25,
-"on": "2026-12-23",
+"on": "2026-12-24",
 "annual_rent": 120000
 },
 "result": {
@@ -9238,11 +10652,55 @@
 },
 {
 "input": {
+"emirate": "Dubai",
+"customer": "national",
+"property": "villa",
+"kwh": 9000,
+"water_m3": 140,
+"on": "2026-12-24",
+"include_meter_charges": true,
+"annual_rent": 250000
+},
+"result": {
+"electricity": 920.0,
+"water": 166.93,
+"vat": 54.35,
+"utility_total": 1141.28,
+"sewerage": 0.0,
+"municipality_fee": 0.0,
+"total": 1141.28
+},
+"lines": [
+[
+"dubai.electricity.national",
+915.0
+],
+[
+"dubai.water.national",
+161.93
+],
+[
+"dubai.electricity.meter_charge",
+5.0
+],
+[
+"dubai.water.meter_charge",
+5.0
+],
+[
+"dubai.vat",
+54.35
+]
+],
+"notes": 1
+},
+{
+"input": {
 "emirate": "Fujairah",
 "customer": "national",
 "kwh": 8000,
 "water_m3": 70,
-"on": "2026-12-23",
+"on": "2026-12-24",
 "annual_rent": 60000
 },
 "result": {
