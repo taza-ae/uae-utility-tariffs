@@ -58,5 +58,32 @@
    "fee_on_rent_aed": "A twelfth of the yearly fee on the example rent, AED",
    "total_aed": "Everything, AED"
   }
+ },
+ "SOURCES.md": {
+  "description": "Every official page behind the figures, with the date it was read"
+ },
+ "DATA.md": {
+  "description": "Every column explained"
+ },
+ "GAPS.md": {
+  "description": "What is not here and what is uncertain"
+ },
+ "HISTORY.md": {
+  "description": "How the tariffs changed, as official pages document it"
+ },
+ "LICENSE.md": {
+  "description": "Licence terms"
+ },
+ "NOTICE": {
+  "description": "Source and credit notice"
+ },
+ "CHANGELOG.md": {
+  "description": "Changes by release"
+ },
+ "CITATION.cff": {
+  "description": "How to cite"
+ },
+ "llms.txt": {
+  "description": "Short summary for AI assistants"
  }
 }
