@@ -1,4 +1,4 @@
-<p align="center"><a href="https://taza.ae/"><img src="img/cover.webp" alt="UAE utility tariffs: electricity and water rates of the seven emirates side by side, each figure with its official page. By Taza." width="100%"></a></p>
+<p align="center"><a href="https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=uae-utility-tariffs&utm_content=readme-cover"><img src="img/cover.webp" alt="UAE utility tariffs: electricity and water rates of the seven emirates side by side, each figure with its official page. By Taza." width="100%"></a></p>
 
 # UAE utility tariffs
 
@@ -19,7 +19,7 @@ see the same month in all seven emirates.
 > on rent; tariffs as published on 24 December 2026. Dubai's rates for nationals were set by a decision of 2011, the
 > federal tables repeat them up to 2023, and we found no later decision.
 
-Written by [Taza](https://taza.ae/), a Dubai company that makes a free map of Dubai homes and publishes open data
+Written by [Taza](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=uae-utility-tariffs&utm_content=readme), a Dubai company that makes a free map of Dubai homes and publishes open data
 about the city and the country around it. Whoever compares a home in Dubai with one in Sharjah or Abu Dhabi ends up
 comparing bills too; this is the table we wanted for that. The repository also has the history of the tariffs, a
 function that computes a bill (Python and JavaScript, one shared test suite) and a weekly check of the official pages.
@@ -212,4 +212,4 @@ The official pages stay their publishers'; this repository states their figures 
   rent rises and notice side by side, each with its source
 - [Dubai climate at home](https://github.com/taza-ae/dubai-climate): balcony evenings, hot nights and humidity by
   month since 1940
-- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
+- [All open data and tools from Taza](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=uae-utility-tariffs&utm_content=readme), also on [GitHub](https://github.com/taza-ae)

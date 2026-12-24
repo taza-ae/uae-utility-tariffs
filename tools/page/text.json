@@ -49,7 +49,7 @@
    "In the four northern emirates sewerage is billed by other bodies and is not counted here. EtihadWE's page does not mention VAT; 5% is added as the general rule."
   ],
   "sources": "Every rate, its page and the day it was read: <a href=\"https://github.com/taza-ae/uae-utility-tariffs\">uae-utility-tariffs on GitHub</a>, with the same calculation in Python and JavaScript. What air conditioning adds to a Dubai bill, month by month: <a href=\"https://taza-ae.github.io/dubai-cooling-costs/\">Dubai cooling cost calculator</a>.",
-  "foot": "Made by <a href=\"https://taza.ae/\">Taza</a>, a free map of Dubai homes with what they sell and rent for. Tariffs checked on {date}. Information from public sources, not advice; your own bill prevails. The sums run in your browser and nothing you enter is sent anywhere.",
+  "foot": "Made by <a href=\"https://taza.ae/?utm_source=github&amp;utm_medium=pages&amp;utm_campaign=uae-utility-tariffs\">Taza</a>, a free map of Dubai homes with what they sell and rent for. Tariffs checked on {date}. Information from public sources, not advice; your own bill prevails. The sums run in your browser and nothing you enter is sent anywhere.",
   "date": "24 December 2026"
  },
  "ar": {
@@ -102,7 +102,7 @@
    "في الإمارات الشمالية الأربع تُحصّل رسوم الصرف الصحي جهات أخرى وليست محسوبة هنا. صفحة الاتحاد للماء والكهرباء لا تذكر ضريبة القيمة المضافة، فأضفنا 5% وفق القاعدة العامة."
   ],
   "sources": "كل سعر ومصدره وتاريخ قراءته في <a href=\"https://github.com/taza-ae/uae-utility-tariffs\">uae-utility-tariffs على GitHub</a>، مع الحساب نفسه بلغتي Python وJavaScript. وما يضيفه التكييف إلى فاتورة دبي شهراً بشهر في <a href=\"https://taza-ae.github.io/dubai-cooling-costs/ar/\">حاسبة تكلفة التبريد في دبي</a>.",
-  "foot": "من إعداد <a href=\"https://taza.ae/\">Taza</a>، خريطة مجانية لمنازل دبي وأسعار بيعها وإيجارها. تاريخ التحقق من التعرفات: {date}. معلومات من مصادر عامة وليست استشارة، وفاتورتك هي المرجع. الحساب يجري في متصفحك ولا يُرسل أي شيء تدخله.",
+  "foot": "من إعداد <a href=\"https://taza.ae/?utm_source=github&amp;utm_medium=pages&amp;utm_campaign=uae-utility-tariffs\">Taza</a>، خريطة مجانية لمنازل دبي وأسعار بيعها وإيجارها. تاريخ التحقق من التعرفات: {date}. معلومات من مصادر عامة وليست استشارة، وفاتورتك هي المرجع. الحساب يجري في متصفحك ولا يُرسل أي شيء تدخله.",
   "date": "24 ديسمبر 2026"
  }
 }
