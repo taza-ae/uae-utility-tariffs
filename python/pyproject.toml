@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "uae-utility-tariffs"
-version = "1.0.0"
+version = "1.0.1"
 description = "Residential electricity and water tariffs of the seven emirates of the UAE with a bill function, each figure with its official source."
 readme = "README.md"
 license = {text = "MIT (code); CC BY 4.0 (data)"}

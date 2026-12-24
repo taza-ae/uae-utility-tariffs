@@ -163,7 +163,9 @@ federal utility, with one tariff for the four.
 and Electricity, whose page does not mention VAT. Abu Dhabi's tariff page states
 its rates with VAT inside; pass `abu_dhabi_vat="on_top"` to see the other reading, explained in [GAPS.md](GAPS.md).
 
-**What about cooling?** District cooling is billed by separate companies and is not a utility tariff.
+**What about cooling?** District cooling is billed by separate companies and is not a utility tariff. What
+cooling adds to a Dubai bill month by month, on own units or on district cooling, is in
+[dubai-cooling-costs](https://github.com/taza-ae/dubai-cooling-costs).
 
 ## How to credit
 
