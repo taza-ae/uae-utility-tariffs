@@ -1,7 +1,7 @@
 {
   "name": "uae-utility-tariffs",
   "github": "taza-ae/uae-utility-tariffs",
-  "doi": "",
+  "doi": "10.5281/zenodo.25604639",
   "title": "UAE Utility Tariffs with Official Sources",
   "subtitle": "Electricity and water rates of the seven emirates side by side",
   "pretty_name": "UAE utility tariffs",
@@ -80,5 +80,6 @@
     "beginner",
     "pandas"
   ],
+  "update_frequency": "annually",
   "sources": "Tariff pages and decisions of the bodies that set or bill them: Dubai Electricity and Water Authority (DEWA), TAQA Distribution and the Abu Dhabi Department of Energy, Sharjah Electricity, Water and Gas Authority (SEWA), Etihad Water and Electricity (EtihadWE), Dubai Municipality, the Dubai Legislation Portal, the federal statistics portal UAE.Stat, the UAE Ministry of Finance, the UAE Government portal (https://u.ae/) and the Emirates News Agency WAM, with two newspaper reports quoting the authorities; withdrawn pages are cited from dated copies in the Internet Archive. Every figure names its page and the place on it; SOURCES.md lists them all."
 }

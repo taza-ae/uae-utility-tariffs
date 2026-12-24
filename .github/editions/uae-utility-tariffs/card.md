@@ -1,5 +1,7 @@
 <!--hf-->
 <p align="center"><a href="https://github.com/taza-ae/uae-utility-tariffs"><img src="img/cover.png" alt="UAE utility tariffs: electricity and water rates of the seven emirates side by side, each figure with its official page. By Taza." width="100%"></a></p>
+
+[![DOI](https://zenodo.org/badge/DOI/{{DOI}}.svg)](https://doi.org/{{DOI}})
 <!--/hf-->
 
 # UAE utility tariffs
@@ -17,6 +19,7 @@ tables repeat them up to 2023, and we found no later decision.
 **[Bill calculator](https://taza-ae.github.io/uae-utility-tariffs/)** ·
 [Map of Dubai homes](https://taza.ae/) ·
 [GitHub]({{GITHUB_URL}}) (bill function in Python and JavaScript, weekly check of the official pages) ·
+[DOI {{DOI}}](https://doi.org/{{DOI}}) ·
 <!--hf-->[Kaggle edition](https://www.kaggle.com/datasets/{{KAGGLE_ID}}/uae-utility-tariffs)<!--/hf--><!--kaggle-->[Hugging Face edition](https://huggingface.co/datasets/{{HF_ID}}/uae-utility-tariffs)<!--/kaggle-->
 
 *Information from public sources, not advice. A utility's own page and your own bill prevail.*
@@ -35,3 +38,17 @@ or uncertain (whether Sharjah adds its fuel surcharge for UAE nationals, among o
 > Source: Taza (https://taza.ae), uae-utility-tariffs
 
 Data and text CC BY 4.0. The official pages stay their publishers'; `SOURCES.md` lists each with its terms.
+
+To cite: Taza, "UAE utility tariffs: electricity and water rates of the seven emirates, with official sources",
+{{GITHUB_URL}}, doi:{{DOI}}.
+
+```bibtex
+@misc{taza_uae_utility_tariffs,
+  author       = {{Taza}},
+  title        = {UAE utility tariffs: electricity and water rates of the seven emirates, with official sources},
+  year         = {2026},
+  howpublished = {\url{https://github.com/taza-ae/uae-utility-tariffs}},
+  doi          = {{{DOI}}},
+  note         = {Source: Taza (https://taza.ae), uae-utility-tariffs}
+}
+```

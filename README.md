@@ -2,6 +2,8 @@
 
 # UAE utility tariffs
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25604639.svg)](https://doi.org/10.5281/zenodo.25604639)
+
 What electricity and water cost at home in **Dubai (DEWA), Abu Dhabi (ADDC, now TAQA Distribution), Sharjah (SEWA),
 Ajman, Umm Al Quwain, Ras Al Khaimah and Fujairah (EtihadWE)**: the residential tariffs side by side, for expatriates
 and for UAE nationals, with fuel surcharges, VAT, sewerage fees and the fees charged on rent. Each figure has the page
@@ -189,11 +191,14 @@ cooling adds to a Dubai bill month by month, on own units or on district cooling
 
 > Source: Taza (https://taza.ae), uae-utility-tariffs
 
+In a paper, please cite the DOI: https://doi.org/10.5281/zenodo.25604639
+
 Records, tables, charts and text: CC BY 4.0. Code: MIT. See [LICENSE.md](LICENSE.md) and [CITATION.cff](CITATION.cff).
 The official pages stay their publishers'; this repository states their figures and links them.
 
 ## Also on
 
+[Zenodo](https://doi.org/10.5281/zenodo.25604639) ·
 [Hugging Face](https://huggingface.co/datasets/taza-ae/uae-utility-tariffs) ·
 [Kaggle](https://www.kaggle.com/datasets/tazaae/uae-utility-tariffs)
 
