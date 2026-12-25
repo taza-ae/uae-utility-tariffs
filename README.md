@@ -193,6 +193,17 @@ cooling adds to a Dubai bill month by month, on own units or on district cooling
 
 In a paper, please cite the DOI: https://doi.org/10.5281/zenodo.25604639
 
+```bibtex
+@misc{taza_uae_utility_tariffs,
+  author       = {{Taza}},
+  title        = {UAE utility tariffs: electricity and water rates of the seven emirates, with official sources},
+  year         = {2026},
+  howpublished = {\url{https://github.com/taza-ae/uae-utility-tariffs}},
+  doi          = {10.5281/zenodo.25604639},
+  note         = {Source: Taza (https://taza.ae), uae-utility-tariffs}
+}
+```
+
 Records, tables, charts and text: CC BY 4.0. Code: MIT. See [LICENSE.md](LICENSE.md) and [CITATION.cff](CITATION.cff).
 The official pages stay their publishers'; this repository states their figures and links them.
 
