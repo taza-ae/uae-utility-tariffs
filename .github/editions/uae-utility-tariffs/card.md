@@ -33,6 +33,12 @@ Synced from GitHub release [{{REF}}]({{RELEASE_URL}}). {{ROWS:tariffs.csv}} reco
 Gallons are imperial gallons, 219.969 to the cubic metre. Abu Dhabi's bands are daily allowances. What is missing
 or uncertain (whether Sharjah adds its fuel surcharge for UAE nationals, among others) is in `GAPS.md`.
 
+## About Taza
+
+Taza built the best map of Dubai property in the world: open, free, with an AI chat, on every sale and lease registered in Dubai. **[Open the map](https://taza.ae/)**
+
+Nobody knows Dubai property better. We find the right home, buy it with you, handle payment, mortgage and visas, then furnish, let and manage it. Thousands of clients since 2019. **[What we do for you](https://taza.ae/about/)**
+
 ## How to credit
 
 > Source: Taza (https://taza.ae), uae-utility-tariffs
