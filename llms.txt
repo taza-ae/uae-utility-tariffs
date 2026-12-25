@@ -26,3 +26,4 @@ This is information from public sources, not advice; the utility's own page and 
 
 - [Taza](https://taza.ae/): a free map of Dubai homes with prices and rents
 - [dubai-home-running-costs](https://github.com/taza-ae/dubai-home-running-costs), [dubai-cooling-costs](https://github.com/taza-ae/dubai-cooling-costs), [uae-emirates-property-rules](https://github.com/taza-ae/uae-emirates-property-rules)
+- [All open data and tools from Taza](https://taza.ae/open-data/)
